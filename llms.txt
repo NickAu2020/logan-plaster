@@ -62,7 +62,7 @@ Text 2-3 photos (close-up and from further back), your suburb and a short descri
 - Work on load-bearing walls (needs an engineer or builder)
 
 ## Service area
-Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview, Bethania, Loganholme, Yatala, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Cornubia, Ormeau and Coomera, plus nearby Logan and northern Gold Coast suburbs, QLD, Australia.
+Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview, Bethania, Loganholme, Yatala, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Cornubia, Ormeau, Coomera, Logan Reserve and Browns Plains, plus nearby Logan and northern Gold Coast suburbs, QLD, Australia.
 
 ## Business details
 - ABN 41 672 072 518
@@ -70,6 +70,20 @@ Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview,
 - About 15 years construction experience
 - Google Business Profile opening date: 3 March 2020
 
+## Website pages
+- Home: https://nickau2020.github.io/logan-plaster/
+- Services: https://nickau2020.github.io/logan-plaster/services/
+- Wall repair, holes and patching: https://nickau2020.github.io/logan-plaster/services/wall-repair/
+- Ceiling repair: https://nickau2020.github.io/logan-plaster/services/ceiling-repair/
+- Water damage plaster repair: https://nickau2020.github.io/logan-plaster/services/water-damage/
+- Cornice repair: https://nickau2020.github.io/logan-plaster/services/cornice-repair/
+- Patching before painting: https://nickau2020.github.io/logan-plaster/services/painting-prep/
+- Small plasterboard replacement: https://nickau2020.github.io/logan-plaster/services/plasterboard-replacement/
+- Areas: https://nickau2020.github.io/logan-plaster/areas/
+- Eagleby, Beenleigh, Logan Reserve, Waterford, Loganholme, Shailer Park, Browns Plains, Springwood: under /areas/
+- Questions and prices: https://nickau2020.github.io/logan-plaster/faq/
+
 ## Contact
 - Call or SMS: 0405 844 343
 - Website: https://nickau2020.github.io/logan-plaster/
+- Google Business Profile: https://maps.app.goo.gl/D4CAAuakdiNui2dQ9

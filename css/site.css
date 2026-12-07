@@ -1,0 +1,39 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:20px;line-height:1.6;background:#fff;color:#1a2329;padding-bottom:88px}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid #e3e7ea;background:#fff}header .w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 16px;padding-top:10px;padding-bottom:10px}
+.logo{font-weight:800;font-size:22px}.logo span{color:#0f766e}
+.hcall{font-size:28px;font-weight:800;color:#0f766e;text-decoration:none;white-space:nowrap}
+.hero{background:#f4f6f7;padding:40px 0}
+h1{font-size:36px;line-height:1.15;margin:0 0 14px}.lead{font-size:21px;margin:0 0 22px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:62px;padding:14px 20px;border-radius:16px;font-weight:800;font-size:22px;text-decoration:none;margin-bottom:12px;text-align:center}
+.p{background:#0f766e;color:#fff}.s{background:#fff;color:#0f766e;border:3px solid #0f766e}
+.ctas{display:grid}.price{font-size:22px;font-weight:800;margin:6px 0 2px;color:#0b4f4a}.note{font-size:18px;color:#3d4a53;margin:4px 0 0}
+.hint{background:#fff;border-left:6px solid #0f766e;border-radius:12px;padding:14px 16px;margin:16px 0 0;font-size:19px}
+.trust{display:flex;flex-wrap:wrap;gap:10px;padding:18px 0;margin:0;list-style:none}.trust li{background:#e6f4f2;color:#0b4f4a;padding:10px 14px;border-radius:999px;font-weight:700;font-size:18px}
+.qf label{display:block;font-weight:700;margin:14px 0 6px}.qf input,.qf textarea{width:100%;box-sizing:border-box;font-size:18px;padding:12px;border:1px solid #bbb;border-radius:10px}.qf textarea{min-height:120px;font-family:inherit}.qf button{width:100%;border:0;cursor:pointer;margin-top:18px}.qf .small{font-size:15px;color:#555}
+section{padding:40px 0}h2{font-size:30px;margin:0 0 18px}
+.grid{display:grid;gap:14px}.card{background:#f4f6f7;padding:20px;border-radius:16px}.card h3{margin:0 0 6px;font-size:22px}.card p{margin:0;color:#3d4a53;font-size:19px}
+.step b{display:inline-flex;width:44px;height:44px;border-radius:50%;background:#0f766e;color:#fff;align-items:center;justify-content:center;margin-bottom:8px;font-size:22px}
+.gal{display:grid;grid-template-columns:1fr;gap:18px}figure{margin:0}figure img{width:100%;height:auto;border-radius:14px;display:block;background:#eee}
+figcaption{font-size:18px;color:#3d4a53;padding:6px 2px 0}
+.about{display:grid;gap:18px;align-items:start}.about img{width:100%;max-width:420px;height:auto;border-radius:14px}
+details{background:#f4f6f7;border-radius:16px;margin-bottom:10px;padding:0 18px}summary{min-height:60px;display:flex;align-items:center;font-weight:700;cursor:pointer}details p{margin:0 0 16px;color:#3d4a53}
+footer{padding:28px 0;font-size:18px;color:#3d4a53;border-top:1px solid #e3e7ea}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1.3fr;gap:8px;padding:8px;background:#fff;box-shadow:0 -4px 16px rgba(0,0,0,.18);z-index:9}.sticky a{min-height:60px;margin:0;font-size:20px;padding:8px}
+.legal{font-size:12px;color:#6b7680;margin:8px 0 0}.cat ul{margin:0;padding-left:20px;color:#3d4a53;font-size:19px}.cat li{margin:3px 0}
+.heroimg{margin:0 0 14px}@media(max-width:759px){.hero{padding:22px 0}h1{font-size:30px}}.heroimg img{width:auto;max-width:100%;max-height:250px;border-radius:14px}.heroimg figcaption{font-size:16px}
+a:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+@media(min-width:760px){h1{font-size:48px}.ctas{grid-template-columns:1fr 1fr;gap:12px;max-width:760px}.grid{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(3,1fr)}.about{grid-template-columns:2fr 3fr}.sticky{display:none}body{padding-bottom:0}}
+.pagenav{display:flex;flex-wrap:wrap;gap:6px 16px;padding:6px 0 0;font-size:17px}
+.pagenav a{color:#0f766e;font-weight:700;text-decoration:none}
+.pagenav a:hover,.pagenav a:focus{text-decoration:underline}
+.crumbs{font-size:16px;color:#3d4a53;margin:0 0 14px}
+.crumbs a{color:#0f766e}
+.prose p{margin:0 0 14px}
+.prose ul{margin:0 0 16px;padding-left:22px;color:#3d4a53}
+.prose li{margin:4px 0}
+.linklist{display:grid;gap:10px;margin:0 0 18px}
+.linklist a{display:block;background:#f4f6f7;padding:16px 18px;border-radius:16px;color:#0b4f4a;font-weight:700;text-decoration:none}
+.linklist a span{display:block;font-weight:400;color:#3d4a53;font-size:18px;margin-top:4px}
+.maps{font-size:18px;margin:12px 0 0}
+.maps a{color:#0f766e;font-weight:700}
