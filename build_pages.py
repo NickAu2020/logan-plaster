@@ -19,7 +19,7 @@ SMS_HREF = f"sms:{PHONE_SMS}?&body={SMS_BODY}"
 ABN = "ABN 41 672 072 518. Insured."
 PRICE = "Small hole in a wall from $350, materials included."
 PAINT_LINE = "Need painting after the repair? I can pass on the number of a local painter I trust."
-EXAMPLE_CAPTION = "Example photo (not our job). Our own photos coming soon."
+EXAMPLE_CAPTION = "Example photo."
 
 BIZ_DESC = (
     "Plasterer in Logan, QLD: plaster patching and hole in wall repair, water-damaged and sagging ceilings, "
@@ -193,8 +193,8 @@ SERVICES = [
         "photos": [
             {
                 "src": "examples/example-end-of-lease-nails.jpg",
-                "alt": "Example photo of nails left in a painted wall, not from one of our jobs",
-                "caption": "Example photo (not our job). Our own photos coming soon.",
+                "alt": "Example photo of nails left in a painted wall",
+                "caption": "Example photo.",
                 "w": 1000,
                 "h": 1333,
                 "example": True,
@@ -274,8 +274,8 @@ SERVICES = [
         "photos": [
             {
                 "src": "examples/example-water-damage-wall.jpg",
-                "alt": "Example photo of peeling paint on a wall, not from one of our jobs",
-                "caption": "Example photo (not our job). Our own photos coming soon.",
+                "alt": "Example photo of peeling paint on a wall",
+                "caption": "Example photo.",
                 "w": 1200,
                 "h": 1200,
                 "example": True,
