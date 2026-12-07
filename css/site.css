@@ -37,3 +37,12 @@ a:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
 .linklist a span{display:block;font-weight:400;color:#3d4a53;font-size:18px;margin-top:4px}
 .maps{font-size:18px;margin:12px 0 0}
 .maps a{color:#0f766e;font-weight:700}
+
+.svcgrid{display:grid;gap:12px}
+.svccard{display:block;background:#f4f6f7;padding:20px 18px;border-radius:16px;text-decoration:none;color:inherit;min-height:96px}
+.svccard h3{margin:0 0 6px;font-size:23px;color:#0b4f4a;line-height:1.25}
+.svccard p{margin:0;color:#3d4a53;font-size:18px}
+.pagephoto{margin:0 0 18px}
+.pagephoto img{width:100%;height:auto;border-radius:14px;display:block;background:#eee}
+.pagephoto figcaption{font-size:17px;color:#3d4a53;padding:6px 2px 0}
+@media(min-width:760px){.svcgrid{grid-template-columns:repeat(2,1fr)}}

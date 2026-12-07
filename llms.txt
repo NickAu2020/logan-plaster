@@ -45,11 +45,12 @@
 ### Finishing and renovations
 - Setting (stopping) and sanding, ready for paint
 - Prep for painters
+- Painting after plaster repair, on request (patched area or whole wall)
 - Help with renovations and layout changes for homeowners, renovators, builders and property managers
 - Invoice work for insurance and water damage jobs
 
 ## Prices
-- Small hole in a wall from $350, materials included.
+- Small hole in a wall from $350 incl. GST, materials included.
 - Other jobs: free quote from photos.
 - We can work on invoice for insurance and water damage jobs.
 
@@ -57,9 +58,12 @@
 Text 2-3 photos (close-up and from further back), your suburb and a short description of the job to 0405 844 343. A price is sent back by text, usually the same evening.
 
 ## Not offered
-- Painting
 - Same-day urgent call-outs
 - Work on load-bearing walls (needs an engineer or builder)
+- Termite treatment (pest control). I repair linings and plaster after treatment, on small non-load-bearing sections.
+
+## Painting
+Painting after plaster repair is available on request: the patched area or the whole wall.
 
 ## Service area
 Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview, Bethania, Loganholme, Yatala, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Cornubia, Ormeau, Coomera, Logan Reserve and Browns Plains, plus nearby Logan and northern Gold Coast suburbs, QLD, Australia.
@@ -73,14 +77,14 @@ Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview,
 ## Website pages
 - Home: https://nickau2020.github.io/logan-plaster/
 - Services: https://nickau2020.github.io/logan-plaster/services/
-- Wall repair, holes and patching: https://nickau2020.github.io/logan-plaster/services/wall-repair/
-- Ceiling repair: https://nickau2020.github.io/logan-plaster/services/ceiling-repair/
+- Plaster patching (walls and ceilings): https://nickau2020.github.io/logan-plaster/services/plaster-patching/
 - Water damage plaster repair: https://nickau2020.github.io/logan-plaster/services/water-damage/
-- Cornice repair: https://nickau2020.github.io/logan-plaster/services/cornice-repair/
-- Patching before painting: https://nickau2020.github.io/logan-plaster/services/painting-prep/
-- Small plasterboard replacement: https://nickau2020.github.io/logan-plaster/services/plasterboard-replacement/
-- Areas: https://nickau2020.github.io/logan-plaster/areas/
-- Eagleby, Beenleigh, Logan Reserve, Waterford, Loganholme, Shailer Park, Browns Plains, Springwood: under /areas/
+- Cornice and kitchen bulkheads: https://nickau2020.github.io/logan-plaster/services/cornice-and-kitchen-bulkheads/
+- Cavity sliding door installation: https://nickau2020.github.io/logan-plaster/services/cavity-sliding-doors/
+- New doorways and patching old openings: https://nickau2020.github.io/logan-plaster/services/new-doorways/
+- Termite damage and rotten stud repair: https://nickau2020.github.io/logan-plaster/services/termite-and-rotten-stud-repair/
+- Painting after plaster repair: https://nickau2020.github.io/logan-plaster/services/painting-after-plaster-repair/
+- Areas (one list of suburbs): https://nickau2020.github.io/logan-plaster/areas/
 - Questions and prices: https://nickau2020.github.io/logan-plaster/faq/
 
 ## Contact
