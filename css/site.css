@@ -46,3 +46,5 @@ a:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
 .pagephoto img{width:100%;height:auto;border-radius:14px;display:block;background:#eee}
 .pagephoto figcaption{font-size:17px;color:#3d4a53;padding:6px 2px 0}
 @media(min-width:760px){.svcgrid{grid-template-columns:repeat(2,1fr)}}
+
+.pagevideo video{width:100%;height:auto;border-radius:14px;display:block;background:#111;max-height:80vh}
