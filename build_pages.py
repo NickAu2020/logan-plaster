@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import shutil
 from pathlib import Path
 
 SITE = "https://nickau2020.github.io/logan-plaster"
@@ -17,6 +18,14 @@ SMS_BODY = (
 SMS_HREF = f"sms:{PHONE_SMS}?&body={SMS_BODY}"
 ABN = "ABN 41 672 072 518. Insured."
 PRICE = "Small hole in a wall from $350 incl. GST, materials included."
+PAINT_LINE = "Need painting after the repair? I can pass on the number of a local painter I trust."
+BIZ_DESC = (
+    "Plasterer in Logan, QLD: plaster patching and hole in wall repair, water-damaged and sagging ceilings, "
+    "water damage wall repairs, patching after electricians, plumbers and aircon installers, inspection holes, "
+    "end of lease and pre-sale plaster repairs, cornice and kitchen bulkheads, new doorways, and termite and "
+    "rotten stud repairs on small non-load-bearing sections. Small hole in a wall from $350 incl. GST, "
+    "materials included. Free quote from photos."
+)
 
 AREA_SERVED = [
     "Eagleby, QLD",
@@ -49,131 +58,62 @@ AREA_LIST_TEXT = (
     "and Browns Plains, plus nearby Logan and northern Gold Coast suburbs."
 )
 
-# Photos are paths relative to the site root, used from depth=2 service pages as ../../assets/...
+# Homepage and services index use this order (conversion first, then trade and property leads).
 SERVICES = [
-    {
-        "slug": "termite-and-rotten-stud-repair",
-        "nav": "Termite and rotten stud repair",
-        "card_blurb": "Small non-load-bearing wall sections after termites or rot: lining, studs and plaster, then set and sanded.",
-        "h1": "Termite damage and rotten stud repair in Logan",
-        "title": "Termite damage and rotten stud repair in Logan | Logan Plaster Repairs",
-        "description": "Repair of wall linings, studs and plaster after termites or rot in Logan, on small non-load-bearing sections. I do not treat termites. Quote from photos: 0405 844 343.",
-        "service_name": "Termite damage and rotten stud repair",
-        "og": "Wall linings and plaster repaired after termites or rot, on small non-load-bearing sections. Text photos: 0405 844 343.",
-        "photos": [],
-        "faqs": [
-            (
-                "Do you treat termites?",
-                "No. Termite treatment is pest control, not plastering. I come in after a pest controller has treated the area, or after you already know the rot is dry, and I repair the wall lining and the damaged timber in a small non-load-bearing section.",
-            ),
-            (
-                "Can you repair a load-bearing wall?",
-                "No. I only open up and repair non-load-bearing walls. If the wall is holding up the house, you need an engineer or a builder first.",
-            ),
-            (
-                "What photos should I send?",
-                "Send 2–3 photos of the damaged wall, including any open section if the lining is already off, your suburb, and a short note if a pest report has been done. Text them to 0405 844 343.",
-            ),
-        ],
-        "body": """
-<p>If a wall feels soft, the bottom looks swollen, or a pest controller has already opened a section, the next job is often the lining and the timber behind it. I repair wall linings, studs and plaster after termites or rot, on small non-load-bearing sections.</p>
-<p>I do not treat termites and I do not do pest inspections. That work stays with a pest controller. Once the timber is dry and the infestation has been treated, I open up a small section of the wall, replace the damaged bottom plate, studs or boards as needed, then re-sheet, set and sand so the wall is even again. Painting after the plaster work is available on request.</p>
-<p>This is small repair work, not a whole-house restump or a structural rebuild. If the wall is load-bearing, I will tell you to get an engineer or a builder before anyone opens it up.</p>
-<p>There is no published price for this, because the size of the damaged section changes the job. Other work starts from a small hole in a wall at $350 incl. GST, materials included. For termite or rot damage, text 2–3 photos (one close-up, one from further back), your suburb and a short description to 0405 844 343 and I will send a quote by text, usually the same evening.</p>
-""",
-    },
-    {
-        "slug": "new-doorways",
-        "nav": "New doorways and old openings",
-        "card_blurb": "New doorways, closing old openings, or moving a doorway in a non-load-bearing wall.",
-        "h1": "New doorways and patching old door openings in Logan",
-        "title": "New doorways and patching old door openings in Logan | Logan Plaster Repairs",
-        "description": "New doorways, closing old door openings and moving a doorway in non-load-bearing walls in Logan. Framed, sheeted, set and sanded. Quote from photos: 0405 844 343.",
-        "service_name": "New doorways and patching old door openings",
-        "og": "New doorways and old openings patched in non-load-bearing walls. Text photos: 0405 844 343.",
-        "photos": [
-            {
-                "src": "new-wall-wide-opening.jpg",
-                "alt": "New plasterboard wall with a wide opening through to the next room, sheeted and set",
-                "caption": "New wall with a wide opening, sheeted and set.",
-                "w": 915,
-                "h": 1200,
-            }
-        ],
-        "faqs": [
-            (
-                "Can you open or close a doorway in any wall?",
-                "Only in non-load-bearing walls. If the wall is holding up the house, you need an engineer or a builder first. I can then do the plaster work once that is settled.",
-            ),
-            (
-                "Can you close up an old doorway?",
-                "Yes. I frame the old opening, sheet it, set and sand it so the wall reads as one surface, ready for paint. Painting after the plaster work is available on request.",
-            ),
-            (
-                "What photos should I send?",
-                "Send photos of both sides of the wall, the existing doorway or the place you want a new one, your suburb and a short description to 0405 844 343.",
-            ),
-        ],
-        "body": """
-<p>A new doorway, an old opening that needs to be closed, or a doorway that has to move is plaster and framing work, not a full renovation. I do this in non-load-bearing walls only: frame the opening or close the old one, sheet it, set the joints and sand so the wall is ready for paint.</p>
-<p>That includes creating a new doorway, patching an old door opening so the wall is solid again, and moving a doorway along the same wall. If you also want a cavity sliding door in the new opening, that is a separate page — I frame the sliding unit into the wall as well.</p>
-<p>I do not open or remove load-bearing walls. If you are not sure whether the wall is load-bearing, say so when you send photos and I will tell you honestly if it needs an engineer or a builder first.</p>
-<p>There is no single published price, because the size of the opening and whether an old doorway has to be closed as well all change the work. A small hole in a wall starts from $350 incl. GST, materials included. For a doorway job, text photos of both sides of the wall, your suburb and a short description to 0405 844 343.</p>
-""",
-    },
-    {
-        "slug": "cavity-sliding-doors",
-        "nav": "Cavity sliding doors",
-        "card_blurb": "Cavity sliding door units framed into the wall, then sheeted, set and sanded.",
-        "h1": "Cavity sliding door installation in Logan",
-        "title": "Cavity sliding door installation in Logan | Logan Plaster Repairs",
-        "description": "Cavity sliding door units installed in Logan: framed into a non-load-bearing wall, sheeted, set and sanded. Quote from photos: 0405 844 343.",
-        "service_name": "Cavity sliding door unit installation",
-        "og": "Cavity sliding door framed into the wall, sheeted and set. Text photos: 0405 844 343.",
-        "photos": [
-            {
-                "src": "new-doorway-before-after.jpg",
-                "alt": "Two photos stacked: top shows a new doorway with a cavity sliding door frame installed in a bedroom wall next to ducting; bottom shows the same doorway sheeted with plasterboard, set smooth, with skirting fitted",
-                "caption": "Cavity sliding door framed into the wall, then sheeted, set and sanded.",
-                "w": 1080,
-                "h": 1350,
-            }
-        ],
-        "faqs": [
-            (
-                "What is a cavity sliding door?",
-                "It is a sliding door that disappears into a pocket in the wall, instead of swinging into the room. I frame the factory unit into a non-load-bearing wall, then sheet, set and sand the plaster around it.",
-            ),
-            (
-                "Do I need to buy the door unit first?",
-                "You can buy the cavity unit yourself, or ask me when you send photos and I will tell you what I need on site. Send photos of both sides of the wall and say whether you already have the unit.",
-            ),
-            (
-                "Can this go in a load-bearing wall?",
-                "No. I only install cavity units in non-load-bearing walls. A load-bearing wall needs an engineer or a builder first.",
-            ),
-        ],
-        "body": """
-<p>A cavity sliding door slides into a pocket inside the wall, so it does not swing into the room. I install the cavity unit in a non-load-bearing wall: frame it in, sheet both sides, set the joints and sand the plaster so the wall is ready for paint or for the door to be hung and finished.</p>
-<p>This is the same kind of work as a new doorway, with the extra step of fitting the sliding unit into the frame. I do not install cavity units in load-bearing walls. If the wall has ducting, wiring or plumbing in the way, send photos of both sides so I can see whether there is room for the pocket.</p>
-<p>Painting after the plaster work is available on request. The photo above is one of my jobs: the unit framed in, then the wall sheeted, set and sanded, with skirting fitted.</p>
-<p>There is no published price for a cavity unit, because the wall, the size of the door and whether you already have the unit all change the job. Text 2–3 photos of both sides of the wall, your suburb and a short description to 0405 844 343 and I will send a quote by text, usually the same evening.</p>
-""",
-    },
     {
         "slug": "plaster-patching",
         "nav": "Plaster patching",
         "card_blurb": "Holes, cracks and dents in walls and ceilings, set and sanded. From $350 incl. GST.",
-        "h1": "Plaster patching for walls and ceilings in Logan",
-        "title": "Plaster patching for walls and ceilings in Logan | Logan Plaster Repairs",
-        "description": "Plaster patching in Logan for holes, cracks and dents in walls and ceilings. Small hole from $350 incl. GST, materials included. Call or text photos: 0405 844 343.",
-        "service_name": "Plaster patching for walls and ceilings",
-        "og": "Holes, cracks and dents patched, set and sanded. Small hole from $350 incl. GST. Text photos: 0405 844 343.",
+        "h1": "Plaster patching and hole in wall repair in Logan",
+        "title": "Plaster patching and hole in wall repair in Logan | Logan Plaster Repairs",
+        "description": "Plaster patching and hole in wall repair in Logan. A small hole starts from $350 incl. GST, materials included. Other jobs: free quote from photos. Call 0405 844 343.",
+        "service_name": "Plaster patching and hole in wall repair",
+        "og": "Plaster patching and hole in wall repair in Logan. Quote from photos: 0405 844 343.",
+        "photos": [
+            {
+                "src": "wall-sanding-work.jpg",
+                "alt": "Nick sanding a plastered wall section on a ladder, wearing a respirator",
+                "caption": "Sanding a plastered section so it is even and ready for paint.",
+                "w": 750,
+                "h": 1000,
+            }
+        ],
+        "faqs": [
+            (
+                "How much does a plaster repair cost?",
+                "A small hole in a wall starts from $350 incl. GST, materials included. Larger patches, several holes, or ceiling work are quoted from photos, also incl. GST.",
+            ),
+            (
+                "Do you patch ceilings as well as walls?",
+                "Yes. Holes, cracks and damaged sections in ceilings are cut back, patched or have a new piece of plasterboard fitted, then set and sanded. If the ceiling is water-stained or sagging, that is a different job — see the water-damaged ceiling page.",
+            ),
+            (
+                "How do I get a plaster repair quote?",
+                "Text 2–3 photos (one close-up, one from further back), your suburb and a short description to 0405 844 343. I send a quote by text, usually the same evening.",
+            ),
+        ],
+        "body": """
+<p>A hole from a door handle, a crack in a corner, a dent, or a plaster patch after a shelf came off: this is the plaster repair I do most often around Logan. I cut back to sound plasterboard (also called gyprock), patch the hole, then set and sand so the wall or ceiling is even.</p>
+<h2>How much does a plaster repair cost?</h2>
+<p>A small hole in a wall starts from $350 incl. GST, materials included. Several holes, a larger cut-out or a ceiling patch are quoted from photos — I do not publish one price for those, because the size of the damage changes the work. Text 2–3 photos, your suburb and a short description to 0405 844 343 and I will send a quote by text, usually the same evening. If the job is a straightforward patch, I can often book it in the same week when the diary allows. I do not do same-day urgent call-outs.</p>
+<h2>How the job runs</h2>
+<p>I protect the floor, cut back to a clean edge, fit a patch or a new piece of board if the hole is large, then set the joints and sand them flush. Small jobs are welcome: one hole, a few cracks, or a list of patches around the house in one visit. For holes left by an electrician, plumber or aircon installer, or for end of lease and pre-sale work, there are separate pages so you can send the right photos first time.</p>
+""",
+    },
+    {
+        "slug": "after-electricians-plumbers-aircon",
+        "nav": "After electricians, plumbers and aircon",
+        "card_blurb": "Downlight holes, power points, cable runs, pipe holes, and aircon pipe or bracket holes, patched and sanded.",
+        "h1": "Plaster patching after electricians, plumbers and aircon installers in Logan",
+        "title": "Plaster patching after electricians, plumbers and aircon installers in Logan | Logan Plaster Repairs",
+        "description": "Patch downlight holes, power points, cable runs, pipe holes and aircon openings in Logan, for trades and their clients. Quote from photos or a call: 0405 844 343. Work on invoice for trades.",
+        "service_name": "Plaster patching after electricians, plumbers and aircon installers",
+        "og": "Downlight holes, pipe holes and aircon openings patched in Logan. Call or text photos: 0405 844 343.",
         "photos": [
             {
                 "src": "ceiling-hole-before.jpg",
-                "alt": "Open hole in a plasterboard ceiling with timber, ducting and wiring visible above",
-                "caption": "A ceiling opening before it is patched.",
+                "alt": "Open hole in a plasterboard ceiling with timber, wiring and ducting visible above",
+                "caption": "A ceiling opened for access to wiring and ducting, before it is patched.",
                 "w": 750,
                 "h": 1000,
             },
@@ -184,44 +124,173 @@ SERVICES = [
                 "w": 750,
                 "h": 1000,
             },
-            {
-                "src": "wall-sanding-work.jpg",
-                "alt": "Nick sanding a plastered wall section on a ladder, wearing a respirator",
-                "caption": "Sanding a plastered section so it is even and ready for paint.",
-                "w": 750,
-                "h": 1000,
-            },
         ],
         "faqs": [
             (
-                "How much does a small hole cost?",
-                "A small hole in a wall starts from $350 incl. GST, materials included. Larger patches, several holes, or ceiling work are quoted from photos.",
+                "Can you come the same day?",
+                "I do not promise same-day call-outs. Call or text photos and I reply quickly, usually the same evening. Straightforward patches can often be booked in the same week when the diary allows.",
             ),
             (
-                "Do you patch ceilings as well as walls?",
-                "Yes. Holes, cracks and damaged sections in ceilings are cut back, patched or have a new piece of plasterboard fitted, then set and sanded.",
+                "Do you invoice electricians, plumbers and aircon installers?",
+                "Yes. I can work on invoice for trades, and I also take jobs from their clients. Send photos or call 0405 844 343 and I will send a written quote.",
             ),
             (
-                "What photos should I send?",
-                "Send 2–3 photos: one close-up of the hole, crack or dent, and one from further back so I can see the wall or ceiling. Add your suburb and a short description, and text them to 0405 844 343.",
+                "The downlight hole is too big, or in the wrong place. Can you patch that?",
+                "Yes. I close a downlight hole that was cut too big or in the wrong place, and I also patch power point cut-outs, cable runs, pipe holes, and aircon pipe or bracket holes. Send a close-up and a wider photo so I can quote.",
             ),
         ],
         "body": """
-<p>A hole from a door handle, a crack in a corner, a dent in the wall, or a patch after an electrician or plumber has been in: this is the plaster repair I do most often. I cut back to sound plasterboard, patch it, then set and sand so the surface is even.</p>
-<p>This covers holes, dents and cracks in walls and ceilings, door handle holes, and patching after other trades. If a larger section of board is broken, I cut that piece out and replace it rather than filling over damaged board. Ceilings are the same process, just slower, because the finish has to stay flat overhead.</p>
-<p>A small hole in a wall starts from $350 incl. GST, materials included. Several holes, a ceiling patch, or a larger cut-out are quoted from photos. Painting after the plaster work — just the patched area, or the whole wall — is available on request.</p>
-<p>Text 2–3 photos (one close-up, one from further back), your suburb and a short description to 0405 844 343. I send a price back by text, usually the same evening. I do not do same-day urgent call-outs.</p>
+<p>When an electrician, plumber or aircon installer has been in, they often leave a hole that still needs a plasterer: a downlight hole in the wrong place, a downlight hole cut too big, a power point opening, a cable run, a pipe hole, or an aircon pipe and bracket hole. I patch those holes in Logan for the trades themselves and for their clients.</p>
+<h2>What I patch after other trades</h2>
+<p>For a ceiling opening I cut back to a sound edge, fit a backing piece or a new section of plasterboard, then set and sand so the surface is flat. Wall pipe holes and power point cut-outs are the same idea at a smaller scale. If the trade still has to finish a fitting, tell me when you send photos so I leave the right opening.</p>
+<h2>Quotes, call-outs and invoices for trades</h2>
+<p>Call or text photos to 0405 844 343. I reply quickly, usually the same evening, and I can work on invoice for trades. I do not promise same-day call-outs. A small hole in a wall starts from $350 incl. GST, materials included. Several holes or a larger ceiling opening are quoted from the photos you send.</p>
+""",
+    },
+    {
+        "slug": "inspection-holes",
+        "nav": "Inspection holes",
+        "card_blurb": "Closing holes left by building, pest and structural inspectors, then set and sanded.",
+        "h1": "Inspection hole plaster repair in Logan",
+        "title": "Inspection hole plaster repair in Logan | Logan Plaster Repairs",
+        "description": "Plaster repair of inspection holes in Logan after building, pest and structural inspectors. Quote from photos: 0405 844 343.",
+        "service_name": "Inspection hole plaster repair",
+        "og": "Inspection holes patched after building, pest or structural inspections in Logan. Text photos: 0405 844 343.",
+        "photos": [],
+        "faqs": [
+            (
+                "Do you do the inspection itself?",
+                "No. Building, pest and structural inspections stay with the inspector. I come in afterwards and close the hole they made.",
+            ),
+            (
+                "Can you make the wall look even again?",
+                "Yes. I back or frame the opening if needed, sheet it, set the joints and sand so the wall or ceiling is even and ready for paint.",
+            ),
+            (
+                "What should I send for a quote?",
+                "Send 2–3 photos of the inspection hole, one close-up and one from further back, your suburb, and a note on whether the inspector has finished, to 0405 844 343.",
+            ),
+        ],
+        "body": """
+<p>Building, pest and structural inspectors sometimes cut a hole to look at the frame, the subfloor or a wet area. Once they have finished, that inspection hole still needs a plasterer. I close those openings in Logan: back or frame the patch if needed, sheet it, set the joints and sand so the wall or ceiling is even again.</p>
+<h2>What I do, and what I do not do</h2>
+<p>I do not carry out the inspection, and I do not treat termites or write a pest report. If an inspector has opened a wall to check for termite or rot damage and the timber then needs a small repair, that is a separate page. This page is only the hole they left behind.</p>
+<h2>How to get a quote</h2>
+<p>Text photos of the hole, your suburb and a short description to 0405 844 343. I send a quote by text, usually the same evening. A small hole in a wall starts from $350 incl. GST, materials included. A larger cut-out is quoted from the photos. I do not do same-day urgent call-outs.</p>
+""",
+    },
+    {
+        "slug": "end-of-lease-and-pre-sale",
+        "nav": "End of lease and pre-sale",
+        "card_blurb": "Plaster repairs for tenants moving out, real estate agents, property managers, landlords and owners before a sale.",
+        "h1": "End of lease and pre-sale plaster repairs in Logan",
+        "title": "End of lease and pre-sale plaster repairs in Logan | Logan Plaster Repairs",
+        "description": "End of lease and pre-sale plaster repairs in Logan for real estate agents, property managers, landlords, tenants moving out and owners before a sale. Quote from photos: 0405 844 343.",
+        "service_name": "End of lease and pre-sale plaster repairs",
+        "og": "End of tenancy and pre-sale plaster repairs in Logan. Text photos: 0405 844 343.",
+        "photos": [],
+        "faqs": [
+            (
+                "Can a real estate agent or property manager book this?",
+                "Yes. Agents, property managers and landlords can send photos for a written quote, and I can work on invoice. Tenants moving out, and owners getting a house ready for sale, are welcome to contact me directly as well.",
+            ),
+            (
+                "I am moving out soon. How quickly can you come?",
+                "I do not promise same-day call-outs. Text photos and I reply, usually the same evening. Straightforward end of tenancy patches can often be booked in the same week when the diary allows.",
+            ),
+            (
+                "What photos should I send?",
+                "Send 2–3 photos of each damaged wall or ceiling, your suburb, and a short note on the handover or sale date, to 0405 844 343.",
+            ),
+        ],
+        "body": """
+<p>End of lease repairs and pre-sale plaster work are usually a list of small jobs: picture-hook holes, a door-handle hole, dents, or a patch after a TV or shelf came off. Real estate agents, property managers, landlords, tenants moving out and owners preparing a house for sale all use this kind of work so the walls look tidy for an exit inspection or a viewing.</p>
+<h2>Who this is for</h2>
+<p>If you manage rentals in Logan, send photos and I will send a written quote you can keep on file. If you are a tenant getting the place ready to hand back, or an owner getting a house ready to sell, the same process applies. I patch the plaster and leave it set and sanded. I do not give advice on bonds or fair wear and tear — that stays between you, the agent and the tenancy rules.</p>
+<h2>Cost and timing</h2>
+<p>A small hole in a wall starts from $350 incl. GST, materials included. A list of patches around the house is quoted from photos, as one visit is usually cheaper than booking each hole on its own. Text 2–3 photos, your suburb and the handover or sale date to 0405 844 343. I reply by text, usually the same evening.</p>
+""",
+    },
+    {
+        "slug": "ceiling-water-damage",
+        "nav": "Water-damaged and sagging ceilings",
+        "card_blurb": "Water stains, soft or sagging ceilings repaired once the leak is fixed, often by replacing the sheet.",
+        "h1": "Water-damaged and sagging ceiling repair in Logan",
+        "title": "Water-damaged and sagging ceiling repair in Logan | Logan Plaster Repairs",
+        "description": "Water-damaged and sagging ceiling repair in Logan after the leak is fixed. Written quotes and invoices for insurance claims. Your insurer decides cover. Call 0405 844 343.",
+        "service_name": "Water-damaged and sagging ceiling repair",
+        "og": "Water stain, sagging or water-damaged ceiling repair in Logan. Quote from photos: 0405 844 343.",
+        "photos": [
+            {
+                "src": "living-room-ceiling-resheeted.jpg",
+                "alt": "A living room ceiling resheeted with new plasterboard and set at the joints and screws",
+                "caption": "A living room ceiling resheeted and set, the usual finish after damaged sheets are replaced.",
+                "w": 912,
+                "h": 1200,
+            }
+        ],
+        "faqs": [
+            (
+                "Can you patch the ceiling if the leak is still going?",
+                "No. If water is still getting in, a new sheet will fail. The leak needs to be fixed first. Then I cut out the damaged plasterboard, replace it, and set and sand it.",
+            ),
+            (
+                "Will insurance cover a water-damaged ceiling?",
+                "I cannot promise that, and I do not decide your claim. I can send a written quote from photos and work on invoice for an insurance claim. Cover stays with your insurer and your policy — sudden damage is often treated differently from a slow leak you could have noticed.",
+            ),
+            (
+                "Is a sagging ceiling dangerous?",
+                "It can be. A wet ceiling sheet can sag under its own weight, and it may come down. If the ceiling is bulging or sagging, keep people out of the room and send photos to 0405 844 343. A flat water stain is less urgent, but the board behind it may still need to be replaced.",
+            ),
+        ],
+        "body": """
+<p>A brown water stain on the ceiling, a soft or bubbling patch, or a sagging ceiling usually means the plasterboard has taken on water. This is a different job from a water-damaged wall. A wet ceiling sheet can sag under its own weight, so it usually cannot just be filled. The damaged board is cut out and a new sheet is fitted, and wet insulation above often has to come out as well. A water stain can also show through paint if the damaged board is left in place.</p>
+<h2>How the repair runs, after the leak is fixed</h2>
+<p>I only start once the leak itself has been repaired. Then I cut back to a sound edge, replace the damaged plasterboard, set the joints and sand the ceiling flat. If the ceiling is visibly sagging or bulging, keep people out of the room and send photos first so I can tell you what I see.</p>
+<h2>Insurance quotes and invoices</h2>
+<p>I can send a written quote from photos and work on invoice for an insurance claim. I do not decide, and I cannot promise, that the insurer will pay — that stays with your insurer and your policy. There is no published price for a water-damaged ceiling, because the size of the damaged area changes the job. A small hole in a wall starts from $350 incl. GST, materials included, as a guide for smaller work. For a water stain or a sagging ceiling, text 2–3 photos, your suburb, and a note on whether the leak has already been fixed, to 0405 844 343.</p>
+""",
+    },
+    {
+        "slug": "water-damage",
+        "nav": "Water damage wall repair",
+        "card_blurb": "Water-damaged walls repaired once the leak is fixed, then set and sanded.",
+        "h1": "Water damage wall repair in Logan",
+        "title": "Water damage wall repair in Logan | Logan Plaster Repairs",
+        "description": "Water damage wall repair in Logan after the leak is fixed. Written quotes and invoices for insurance claims. Your insurer decides cover. Call 0405 844 343.",
+        "service_name": "Water damage wall repair",
+        "og": "Water-damaged walls repaired in Logan once the leak is fixed. Quote from photos: 0405 844 343.",
+        "photos": [],
+        "faqs": [
+            (
+                "Can you patch the wall if the leak is still going?",
+                "No. If water is still getting in, a new patch will fail. The leak needs to be fixed first. Then I cut out the damaged plasterboard, replace it, and set and sand it.",
+            ),
+            (
+                "Can you invoice for an insurance claim?",
+                "Yes. I can send a written quote from photos and work on invoice for insurance and water damage jobs. I cannot promise that the insurer will pay — your insurer decides cover.",
+            ),
+            (
+                "What if the damage is on the ceiling?",
+                "A wet ceiling is a different job, because the sheet can sag and usually has to be replaced. That is on the water-damaged and sagging ceiling page. Send photos if you are not sure which you have.",
+            ),
+        ],
+        "body": """
+<p>Bubbling paint, a soft or swollen patch, or a stain on a wall after a leak or a burst pipe usually means a section of plasterboard has to come out, not just be painted over. I repair water-damaged walls in Logan once the leak itself has been fixed: the damaged board is cut back to a sound edge, a new piece is fitted, and the joints are set and sanded.</p>
+<p>This page is for walls. A water-stained, soft or sagging ceiling is a different repair, because a wet ceiling sheet can sag under its own weight and usually needs a new sheet, sometimes with the insulation replaced as well. That work is on the <a href="../ceiling-water-damage/">water-damaged and sagging ceiling</a> page.</p>
+<h2>Insurance quotes and invoices</h2>
+<p>I can send a written quote from photos and work on invoice for an insurance claim. I do not decide, and I cannot promise, that the insurer will pay. There is no published price for water damage, because the size of the damaged area changes the job. A small hole in a wall starts from $350 incl. GST, materials included. Text 2–3 photos, your suburb, and a note on whether the leak has already been fixed, to 0405 844 343. I reply by text, usually the same evening. No same-day urgent call-outs.</p>
 """,
     },
     {
         "slug": "cornice-and-kitchen-bulkheads",
         "nav": "Cornice and kitchen bulkheads",
-        "card_blurb": "New cornice, cornice repairs, and bulkheads over kitchens, laundries and cupboards.",
-        "h1": "Cornice and kitchen bulkheads in Logan",
-        "title": "Cornice and kitchen bulkheads in Logan | Logan Plaster Repairs",
-        "description": "Cornice installation and kitchen bulkheads in Logan: new cornice, repairs, and bulkheads over kitchens, laundries and cupboards. Quote from photos: 0405 844 343.",
-        "service_name": "Cornice and kitchen bulkheads",
-        "og": "Cornice and bulkheads for new kitchens, laundries and cupboards. Text photos: 0405 844 343.",
+        "card_blurb": "Cornice repairs, new cornice, and bulkheads over kitchens, laundries and cupboards.",
+        "h1": "Cornice repair and kitchen bulkheads in Logan",
+        "title": "Cornice repair and kitchen bulkheads in Logan | Logan Plaster Repairs",
+        "description": "Cornice repair, new cornice and kitchen bulkheads in Logan, set and sanded. Quote from photos: 0405 844 343. A small hole in a wall starts from $350 incl. GST.",
+        "service_name": "Cornice repair and kitchen bulkheads",
+        "og": "Cornice repair and kitchen bulkheads in Logan. Text photos: 0405 844 343.",
         "photos": [
             {
                 "src": "laundry-bulkhead-before-after.jpg",
@@ -247,91 +316,95 @@ SERVICES = [
         ],
         "faqs": [
             (
-                "Do you build bulkheads as well as fit cornice?",
+                "How much does cornice repair cost?",
+                "There is no single published price, because the length, the profile and whether a short piece can be matched all change the job. Send photos and I will send a quote, incl. GST. A small hole in a wall starts from $350 incl. GST, materials included, as a guide for smaller plaster work.",
+            ),
+            (
+                "Do you build kitchen bulkheads as well as fit cornice?",
                 "Yes. I can build the timber frame, sheet it with plasterboard, fit the cornice, then set and sand the whole thing, including bulkheads over kitchens, laundries and cupboards, and bulkheads around ducts.",
             ),
             (
                 "Can you match existing cornice?",
                 "A short damaged length can often be cut out and replaced if that profile is still available. Send a clear photo of the existing cornice and the damaged section and I will tell you what is possible.",
             ),
-            (
-                "What photos should I send?",
-                "Send photos of the kitchen, laundry or cupboard run, the ceiling line where the bulkhead or cornice will go, your suburb and a short description to 0405 844 343.",
-            ),
         ],
         "body": """
-<p>Cornice is the trim between the wall and the ceiling. A bulkhead is a boxed-down section of plaster, often built over a new kitchen, a laundry or a row of cupboards, or around a duct. I install new cornice, repair or replace damaged lengths, and build bulkheads from the timber frame through to set and sanded plaster.</p>
-<p>On a new kitchen this usually means the bulkhead is built to the cupboards, the plasterboard is sheeted, the cornice is fitted, and the joints are set and sanded so a painter can go straight over it. Painting after the plaster work is available on request.</p>
-<p>There is no single published price, because the length of cornice, the size of the bulkhead and whether a frame has to be built all change the job. A small hole in a wall starts from $350 incl. GST, materials included. For cornice or a bulkhead, text photos of the room, your suburb and a short description to 0405 844 343.</p>
+<p>Cornice is the trim between the wall and the ceiling. A cracked or missing length is a cornice repair; a new run is often needed on a bulkhead. A bulkhead is a boxed-down section of plaster, commonly built over a new kitchen, a laundry or a row of cupboards, or around a duct. I repair and replace cornice in Logan, and I build kitchen bulkheads from the timber frame through to set and sanded plaster.</p>
+<h2>Cornice repair cost, and how to get a quote</h2>
+<p>There is no single published cornice repair cost, and no published price to replace a longer run, because the length, the profile and whether a frame has to be built all change the work. A small hole in a wall starts from $350 incl. GST, materials included, as a guide for smaller plaster jobs. For cornice or a kitchen bulkhead, text photos of the room, your suburb and a short description to 0405 844 343 and I will send a quote by text, usually the same evening.</p>
+<h2>How the job runs</h2>
+<p>On a new kitchen the bulkhead is built to the cupboards, the plasterboard is sheeted, the cornice is fitted, and the joints are set and sanded so a painter can go straight over it. A short damaged length of existing cornice can often be cut out and replaced if that profile is still available.</p>
 """,
     },
     {
-        "slug": "water-damage",
-        "nav": "Water damage plaster repair",
-        "card_blurb": "Water-damaged walls and ceilings repaired once the leak is fixed, then set and sanded.",
-        "h1": "Water damage plaster repair in Logan",
-        "title": "Water damage plaster repair in Logan | Logan Plaster Repairs",
-        "description": "Water damage plaster repair in Logan for walls and ceilings, once the leak is fixed. Damaged plasterboard is cut out, replaced, set and sanded. Invoice work available. Call 0405 844 343.",
-        "service_name": "Water damage plaster repair",
-        "og": "Water-damaged walls and ceilings repaired once the leak is fixed. Text photos: 0405 844 343.",
-        "photos": [],
-        "faqs": [
-            (
-                "Can you patch it if the leak is still going?",
-                "No. If water is still getting in, a new patch will fail. The leak needs to be fixed first. Then I cut out the damaged plasterboard, replace it, and set and sand it ready for paint.",
-            ),
-            (
-                "Can you invoice for insurance?",
-                "Yes. I can work on invoice for insurance and water damage jobs. Send photos first and you get a written price.",
-            ),
-            (
-                "What photos should I send?",
-                "Send 2–3 photos of the stain or the damaged board, one close-up and one from further back, your suburb, and a note on whether the leak has already been fixed, to 0405 844 343.",
-            ),
-        ],
-        "body": """
-<p>A brown stain on the ceiling, soft plasterboard, or a bubbling patch of paint usually means the board has to come out, not just be painted over. I repair water-damaged walls and ceilings once the leak itself has been fixed.</p>
-<p>The damaged plasterboard is cut back to a sound edge, the wet or mould-damaged section is replaced, and the joints are set and sanded. That can be a small patch or a larger section, depending on how far the water has travelled. Painting after the plaster work is available on request.</p>
-<p>I can work on invoice for insurance and water damage jobs. Send photos first and you get a written price. I do not do mould treatment as a separate service. If the leak is not yet repaired, say so when you text — I will tell you if it is too early to patch.</p>
-<p>There is no published price for water damage, because the size of the damaged area changes the job. A small hole in a wall starts from $350 incl. GST, materials included. For a water stain or a soft ceiling, text 2–3 photos, your suburb and a short description to 0405 844 343. I reply by text, usually the same evening. No same-day urgent call-outs.</p>
-""",
-    },
-    {
-        "slug": "painting-after-plaster-repair",
-        "nav": "Painting after plaster repair",
-        "card_blurb": "Painting the patched area or the whole wall, on request, after my plaster work.",
-        "h1": "Painting after plaster repair in Logan",
-        "title": "Painting after plaster repair in Logan | Logan Plaster Repairs",
-        "description": "Painting after plaster repair in Logan, on request: the patched area or the whole wall, after the plaster is set and sanded. Quote from photos: 0405 844 343.",
-        "service_name": "Painting after plaster repair",
-        "og": "Painting the patched area or the whole wall after plaster repair, on request. Text photos: 0405 844 343.",
+        "slug": "new-doorways",
+        "nav": "New doorways and old openings",
+        "card_blurb": "New doorways, closing old openings, or moving a doorway in a non-load-bearing wall.",
+        "h1": "New doorways and patching old door openings in Logan",
+        "title": "New doorways and patching old door openings in Logan | Logan Plaster Repairs",
+        "description": "New doorways, closing old door openings and moving a doorway in non-load-bearing walls in Logan. Framed, sheeted, set and sanded. Quote from photos: 0405 844 343.",
+        "service_name": "New doorways and patching old door openings",
+        "og": "New doorways and old openings patched in non-load-bearing walls in Logan. Text photos: 0405 844 343.",
         "photos": [
             {
-                "src": "bulkhead-painted.jpg",
-                "alt": "A plaster bulkhead and ceiling painted, with the door and floor protected",
-                "caption": "Bulkhead and ceiling painted after the plaster work was set and sanded.",
-                "w": 1200,
-                "h": 900,
+                "src": "new-wall-wide-opening.jpg",
+                "alt": "New plasterboard wall with a wide opening through to the next room, sheeted and set",
+                "caption": "New wall with a wide opening, sheeted and set.",
+                "w": 915,
+                "h": 1200,
             }
         ],
         "faqs": [
             (
-                "Do you paint as a standalone service?",
-                "I paint on request after my plaster work: the patched area, or the whole wall, so the new plaster does not show. I am not a general house painter for rooms I have not plastered.",
+                "Can you open or close a doorway in any wall?",
+                "Only in non-load-bearing walls. If the wall is holding up the house, you need an engineer or a builder first. I can then do the plaster work once that is settled.",
             ),
             (
-                "Should you paint only the patch or the whole wall?",
-                "A patch on its own can still show, even with a careful colour match, because the sheen is different. Painting the whole wall, from corner to corner, usually gives a cleaner result. Send photos and I will say what I recommend.",
+                "Can you close up an old doorway?",
+                "Yes. I frame the old opening, sheet it, set and sand it so the wall reads as one surface, ready for paint.",
             ),
             (
-                "What should I send for a quote?",
-                "Send photos of the plaster work or the wall to be painted, your suburb, and say whether you want just the patched area or the whole wall. Text them to 0405 844 343.",
+                "What photos should I send?",
+                "Send photos of both sides of the wall, the existing doorway or the place you want a new one, your suburb and a short description to 0405 844 343.",
             ),
         ],
         "body": """
-<p>After a patch, a new doorway or a bulkhead, the plaster is set and sanded first. Painting can come next, on request: just the patched area, or the whole wall from corner to corner, so the repair does not show once it is dry.</p>
-<p>A fresh patch often needs a sealer on the new compound before the colour coats, otherwise the spot can flash when the light hits it. I can colour-match at the trade counter from a sample of the existing paint. I do not advertise house painting as a separate business — this is painting after my plaster work, when you ask for it.</p>
-<p>There is no published painting price, because the size of the wall and whether it is one patch or the whole surface change the job. A small hole in a wall, for the plaster work itself, starts from $350 incl. GST, materials included. For painting after a repair, text photos, your suburb and a short description to 0405 844 343 and I will quote the painting as well.</p>
+<p>A new doorway, an old opening that needs to be closed, or a doorway that has to move is plaster and framing work, not a full renovation. I do this in non-load-bearing walls only, around Logan: frame the opening or close the old one, sheet it, set the joints and sand so the wall is ready for paint.</p>
+<p>That includes creating a new doorway, patching an old door opening so the wall is solid again, and moving a doorway along the same wall. I do not open or remove load-bearing walls. If you are not sure whether the wall is load-bearing, say so when you send photos and I will tell you honestly if it needs an engineer or a builder first.</p>
+<h2>How to get a quote</h2>
+<p>There is no single published price, because the size of the opening and whether an old doorway has to be closed as well all change the work. A small hole in a wall starts from $350 incl. GST, materials included. For a doorway job, text photos of both sides of the wall, your suburb and a short description to 0405 844 343. I send a quote by text, usually the same evening.</p>
+""",
+    },
+    {
+        "slug": "termite-and-rotten-stud-repair",
+        "nav": "Termite and rotten stud repair",
+        "card_blurb": "Small non-load-bearing wall sections after termites or rot: lining, studs and plaster, then set and sanded.",
+        "h1": "Termite damage and rotten stud repair in Logan",
+        "title": "Termite damage and rotten stud repair in Logan | Logan Plaster Repairs",
+        "description": "Termite damage wall repair and rotten stud repair in Logan, on small non-load-bearing sections. I do not treat termites. Quote from photos: 0405 844 343.",
+        "service_name": "Termite damage and rotten stud repair",
+        "og": "Termite damage to plaster walls and rotten studs repaired on small non-load-bearing sections in Logan. Text photos: 0405 844 343.",
+        "photos": [],
+        "faqs": [
+            (
+                "Do you treat termites?",
+                "No. Termite treatment is pest control, not plastering. I come in after a pest controller has treated the area, or after you already know the rot is dry, and I repair the wall lining and the damaged timber in a small non-load-bearing section.",
+            ),
+            (
+                "Can termite damage in a wall be repaired?",
+                "Often yes, if the damage is in a small non-load-bearing section: the damaged lining comes off, damaged studs or a bottom plate are replaced as needed, then the wall is re-sheeted, set and sanded. If the wall is load-bearing, you need an engineer or a builder first.",
+            ),
+            (
+                "What photos should I send?",
+                "Send 2–3 photos of the damaged wall, including any open section if the lining is already off, your suburb, and a short note if a pest report has been done. Text them to 0405 844 343.",
+            ),
+        ],
+        "body": """
+<p>If a wall feels soft, the bottom looks swollen, or a pest controller has already opened a section, the next job is often the lining and the timber behind it. I do termite damage wall repair and rotten stud repair in Logan on small non-load-bearing sections: the damaged plaster walls come off, damaged studs or a bottom plate are replaced as needed, then the wall is re-sheeted, set and sanded.</p>
+<h2>What I repair, and what stays with a pest controller</h2>
+<p>I do not treat termites and I do not do pest inspections. That work stays with a pest controller. Once the timber is dry and the infestation has been treated, I open up a small section of the wall, replace the damaged timber as needed, then re-sheet and set so the wall is even again. This is small repair work, not a whole-house restump or a structural rebuild. If the wall is load-bearing, I will tell you to get an engineer or a builder before anyone opens it up.</p>
+<h2>How to get a quote</h2>
+<p>There is no published price for this, because the size of the damaged section changes the job. Other work starts from a small hole in a wall at $350 incl. GST, materials included. For termite or rot damage, text 2–3 photos (one close-up, one from further back), your suburb and a short description to 0405 844 343 and I will send a quote by text, usually the same evening.</p>
 """,
     },
 ]
@@ -339,43 +412,47 @@ SERVICES = [
 FAQ = [
     (
         "How much does a plaster repair cost?",
-        "A small hole in a wall starts from $350 incl. GST, materials included. Other jobs are quoted from photos, because size, height and access change the work. Text 2–3 photos (one close-up, one from further back), your suburb and a short description to 0405 844 343 and you get a price back by text.",
+        "A small hole in a wall starts from $350 incl. GST, materials included. Other jobs are quoted from photos, also incl. GST. Text 2–3 photos (one close-up, one from further back), your suburb and a short description to 0405 844 343 and I send a quote by text, usually the same evening.",
     ),
     (
-        "Do prices include GST?",
-        "Yes. Prices on this site include GST. A small hole in a wall starts from $350 incl. GST, materials included. Other jobs are quoted from photos, also incl. GST.",
+        "Do you fix water-damaged ceilings and walls?",
+        "Yes, once the leak is fixed. A water-stained, soft or sagging ceiling usually needs the sheet replaced, and wet insulation may have to come out as well. A water-damaged wall is often a smaller cut-out. They are quoted separately from photos.",
     ),
     (
-        "Do you fix water damaged ceilings and walls?",
-        "Yes. Once the leak is fixed, the damaged plasterboard is cut out and replaced, from a small patch to a larger section, then set and sanded. Painting after the plaster work is available on request.",
-    ),
-    (
-        "Can you invoice for an insurance or water damage job?",
-        "Yes. I can work on invoice for insurance and water damage jobs. Send photos first and you get a written price.",
+        "Can you provide a quote or invoice for an insurance claim?",
+        "Yes. I can send a written quote from photos and work on invoice for insurance and water damage jobs. I cannot promise that the insurer will pay — your insurer decides whether the claim is covered.",
     ),
     (
         "Can you move or remove a wall, or build a new one?",
         "Yes, for non-load-bearing walls: new stud walls, moving or removing a non-load-bearing wall, closing up or creating a doorway. Load-bearing walls need an engineer or a builder.",
     ),
     (
-        "Do you install cornice and kitchen bulkheads?",
-        "Yes. New cornice and cornice repairs, and bulkheads over kitchens, laundries and cupboards, from the timber frame to plasterboard, set and sanded.",
+        "How much does cornice repair cost?",
+        "There is no single published price, because the length and the profile change the job. Send photos and I will send a quote, incl. GST. I also build kitchen bulkheads and fit new cornice.",
     ),
     (
-        "Do you paint?",
-        "Yes, on request, after my plaster work: the patched area or the whole wall. I am not a general house painter for rooms I have not plastered. Send photos and I will quote the painting with the plaster work.",
+        "Do you paint after the repair?",
+        PAINT_LINE,
     ),
     (
         "Do you treat termites?",
         "No. Termite treatment is pest control. After the area has been treated, I can repair the wall lining, damaged studs and plaster on a small non-load-bearing section.",
     ),
     (
+        "Do you patch holes left by other trades or inspectors?",
+        "Yes. I patch downlight holes, power points, cable runs, pipe holes and aircon openings for electricians, plumbers, aircon installers and their clients, and I close inspection holes after building, pest or structural inspections. I also do end of lease and pre-sale plaster repairs.",
+    ),
+    (
         "Do you do urgent same-day call-outs?",
-        "No same-day urgent call-outs. Send photos and you will get a reply, usually the same evening.",
+        "No same-day urgent call-outs. Send photos and you will get a reply, usually the same evening. Straightforward patches can often be booked in the same week when the diary allows.",
     ),
     (
         "Are you insured?",
         "Yes, insured. ABN 41 672 072 518.",
+    ),
+    (
+        "Do prices include GST?",
+        "Yes. Prices on this site include GST. A small hole in a wall starts from $350 incl. GST, materials included. Other jobs are quoted from photos, also incl. GST.",
     ),
     (
         "Which suburbs do you cover?",
@@ -401,7 +478,7 @@ def business_ld(page_url: str) -> dict:
         "url": SITE + "/",
         "telephone": PHONE_TEL,
         "image": f"{SITE}/assets/media-wall-fireplace-tv-niche.jpg",
-        "description": "Plasterer in Logan, QLD: plaster patching, water damage, cornice and kitchen bulkheads, cavity sliding doors, new doorways, termite and rotten stud repairs on small non-load-bearing sections, and painting after plaster repair on request. Small hole in a wall from $350 incl. GST, materials included. Free quote from photos.",
+        "description": BIZ_DESC,
         "priceRange": "From $350 incl. GST",
         "foundingDate": "2020-03-03",
         "taxID": "41672072518",
@@ -568,23 +645,25 @@ def more_services(current: str) -> str:
     return "<p>Related services: " + " &middot; ".join(links) + ' &middot; <a href="../../areas/">Areas</a></p>'
 
 
-def service_index() -> str:
-    url = SITE + "/services/"
+def service_cards(href_prefix: str) -> str:
     items = "\n".join(
-        f'<a class="svccard" href="{s["slug"]}/"><h3>{s["nav"]}</h3><p>{s["card_blurb"]}</p></a>'
+        f'<a class="svccard" href="{href_prefix}{s["slug"]}/"><h3>{s["nav"]}</h3><p>{s["card_blurb"]}</p></a>'
         for s in SERVICES
     )
+    return f'<div class="svcgrid">\n{items}\n</div>'
+
+
+def service_index() -> str:
+    url = SITE + "/services/"
     inner = f"""<p>{PRICE} Other jobs: free quote from photos. You deal with me, Nick, from the first photo to the finished job.</p>
-<div class="svcgrid">
-{items}
-</div>
+{service_cards("")}
 <p><a href="../areas/">Suburbs I cover</a> &middot; <a href="../faq/">Questions and prices</a></p>
 """
     crumbs = '<p class="crumbs"><a href="../">Home</a> &rsaquo; Services</p>\n'
     return page(
         "/services/",
         "Plastering services in Logan | Logan Plaster Repairs",
-        "Plaster patching, water damage, cornice and kitchen bulkheads, cavity sliding doors, new doorways, termite and rot repairs, and painting after plaster work in Logan. From $350 incl. GST. Call 0405 844 343.",
+        "Plasterer in Logan: plaster patching, water-damaged ceilings, wall repairs, work after trades, end of lease and pre-sale repairs, cornice and kitchen bulkheads. From $350 incl. GST. Call 0405 844 343.",
         "Plastering services in Logan. Text photos for a quote: 0405 844 343.",
         1,
         crumbs,
@@ -601,7 +680,7 @@ def areas_page() -> str:
     svc_links = " &middot; ".join(
         f'<a href="../services/{s["slug"]}/">{s["nav"]}</a>' for s in SERVICES
     )
-    inner = f"""<p>Logan Plaster Repairs is based in Eagleby, in Logan City, south of Brisbane. I travel to jobs across Logan and nearby northern Gold Coast suburbs. You deal with me, Nick, and the work is the same wherever it is: plastering, then set and sanded, with painting after the repair available on request.</p>
+    inner = f"""<p>Looking for a plasterer near you in Logan? Logan Plaster Repairs is based in Eagleby, south of Brisbane. I take jobs across Logan and nearby northern Gold Coast suburbs, including Loganholme. You deal with me, Nick, and the work is the same wherever it is: plastering, then set and sanded.</p>
 <p>Suburbs I cover: {listed}. I also take nearby Logan and northern Gold Coast jobs when they are a sensible drive from Eagleby.</p>
 <p>{PRICE} Other jobs: free quote from photos, sent to {PHONE_SHOW}.</p>
 <p>Services: {svc_links}</p>
@@ -609,8 +688,8 @@ def areas_page() -> str:
     crumbs = '<p class="crumbs"><a href="../">Home</a> &rsaquo; Areas</p>\n'
     return page(
         "/areas/",
-        "Plasterer in Logan suburbs | Logan Plaster Repairs",
-        "Plasterer based in Eagleby, covering Beenleigh, Logan Reserve, Waterford, Loganholme, Shailer Park, Browns Plains, Springwood and nearby Logan suburbs. Call 0405 844 343.",
+        "Plasterer in Logan and nearby suburbs | Logan Plaster Repairs",
+        "Plasterer in Logan, based in Eagleby, covering Beenleigh, Loganholme, Logan Reserve, Waterford, Shailer Park, Browns Plains, Springwood and nearby suburbs. Call 0405 844 343.",
         "Plasterer in Logan suburbs, based in Eagleby. Text photos: 0405 844 343.",
         1,
         crumbs,
@@ -622,15 +701,15 @@ def areas_page() -> str:
 
 def faq_page() -> str:
     url = SITE + "/faq/"
-    inner = f"""<p>Short answers about price, GST, what I repair, and how to get a quote. If your question is about a specific job, send photos to {PHONE_SHOW}.</p>
+    inner = f"""<p>Short answers about plaster repair cost, GST, water damage, insurance quotes, and how to get a quote from photos. If your question is about a specific job, send photos to {PHONE_SHOW}.</p>
 {faq_html(FAQ)}
 <p class="maps">Find Logan Plaster Repairs on <a href="{MAPS}">Google</a>.</p>
 """
     crumbs = '<p class="crumbs"><a href="../">Home</a> &rsaquo; Questions</p>\n'
     return page(
         "/faq/",
-        "Questions and prices | Logan Plaster Repairs",
-        "Prices and questions for Logan Plaster Repairs: small hole from $350 incl. GST, materials included, suburbs, insurance work, painting after plaster repair. Call 0405 844 343.",
+        "Plaster repair cost, insurance quotes and questions | Logan Plaster Repairs",
+        "Plaster repair cost in Logan: small hole from $350 incl. GST, materials included. Insurance quotes and invoices, suburbs, and how to get a quote from photos. Call 0405 844 343.",
         "Questions and prices for plaster repairs in Logan. Text photos: 0405 844 343.",
         1,
         crumbs,
@@ -640,7 +719,123 @@ def faq_page() -> str:
     )
 
 
+def write_sitemap() -> None:
+    paths = ["/", "/services/"] + [f"/services/{s['slug']}/" for s in SERVICES] + ["/areas/", "/faq/", "/llms.txt"]
+    rows = "\n".join(f"<url><loc>{SITE}{p}</loc><lastmod>2026-12-07</lastmod></url>" for p in paths)
+    write(
+        "sitemap.xml",
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f"{rows}\n"
+        "</urlset>\n",
+    )
+
+
+def write_llms() -> None:
+    page_lines = "\n".join(
+        f"- {s['nav']}: {SITE}/services/{s['slug']}/" for s in SERVICES
+    )
+    content = f"""# Logan Plaster Repairs
+
+> Plasterer based in Eagleby, QLD (Logan City, south of Brisbane). Owner: Nick Prozorovskiy. Call or SMS: 0405 844 343 (+61405844343). Fastest contact: SMS photos or call.
+
+## Services
+
+### Plaster and plasterboard repairs
+- Holes, dents and cracks in walls and ceilings (plaster patching, including gyprock)
+- Door handle holes and hole in wall repair
+- Patching after electricians, plumbers and aircon installers: downlight holes, power points, cable runs, pipe holes, aircon pipe and bracket holes
+- Inspection holes after building, pest and structural inspectors
+- End of lease and pre-sale plaster repairs for real estate agents, property managers, landlords, tenants moving out and owners before a sale
+
+### Water damage
+- Water-damaged and sagging ceiling repair, after the leak is fixed (sheet replacement, wet insulation, water stains)
+- Water damage wall repair, after the leak is fixed
+- Written quotes and invoices for insurance claims. The insurer decides whether a claim is covered.
+
+### Ceilings and wall lining
+- Ceiling resheeting
+- Wall resheeting and relining
+- Villaboard installation in bathrooms and wet areas
+- Square set ceilings and corners
+- VJ panelling on internal walls (supply and install)
+
+### Cornice and bulkheads
+- Cornice repair and replacement
+- Cornice on new bulkheads around kitchens
+- Kitchen bulkheads, and bulkheads over laundries and cupboards
+- Bulkheads around ducts
+
+### Walls, doorways and openings
+- New stud walls and partitions
+- Rotten or termite-damaged wall frame repair (non-load-bearing): wall opened up, bottom plate, studs and boards replaced, then re-sheeted and set
+- Moving or removing non-load-bearing walls
+- Closing up old doorways
+- New doorways and openings
+- Moving a doorway
+- Shaped and curved openings, e.g. a ceiling opening for a home lift
+- Removing old plaster cupboards or structures, then patching walls and fitting cornice
+
+### Feature work
+- Media walls and TV niches
+- Fireplace surrounds
+- VJ boards (VJ panelling) installed or replaced
+
+### Finishing
+- Setting (stopping) and sanding, ready for paint
+- Prep for painters
+- Help with renovations and layout changes for homeowners, renovators, builders and property managers
+
+## Prices
+- {PRICE}
+- Other jobs: free quote from photos.
+- Written quotes and invoices for insurance and water damage jobs. The insurer decides cover.
+
+## How to get a quote
+Text 2-3 photos (close-up and from further back), your suburb and a short description of the job to 0405 844 343. A price is sent back by text, usually the same evening. Straightforward patches can often be booked in the same week when the diary allows.
+
+## Not offered
+- Same-day urgent call-outs
+- Work on load-bearing walls (needs an engineer or builder)
+- Termite treatment (pest control). I repair linings and plaster after treatment, on small non-load-bearing sections.
+
+## Painting
+{PAINT_LINE}
+
+## Service area
+Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview, Bethania, Loganholme, Yatala, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Cornubia, Ormeau, Coomera, Logan Reserve and Browns Plains, plus nearby Logan and northern Gold Coast suburbs, QLD, Australia.
+
+## Business details
+- ABN 41 672 072 518
+- Insured
+- About 15 years construction experience
+- Google Business Profile opening date: 3 March 2020
+
+## Website pages
+- Home: {SITE}/
+- Services: {SITE}/services/
+{page_lines}
+- Areas (one list of suburbs): {SITE}/areas/
+- Questions and prices: {SITE}/faq/
+
+## Contact
+- Call or SMS: 0405 844 343
+- Website: {SITE}/
+- Google Business Profile: {MAPS}
+"""
+    write("llms.txt", content)
+
+
+def cleanup_removed_services() -> None:
+    for slug in ("cavity-sliding-doors", "painting-after-plaster-repair"):
+        path = Path("services") / slug
+        if path.exists():
+            shutil.rmtree(path)
+            print("removed", path)
+
+
 def main() -> None:
+    cleanup_removed_services()
     write("services/index.html", service_index())
     write("areas/index.html", areas_page())
     write("faq/index.html", faq_page())
@@ -648,7 +843,14 @@ def main() -> None:
         url = f"{SITE}/services/{s['slug']}/"
         crumbs = f'<p class="crumbs"><a href="../../">Home</a> &rsaquo; <a href="../">Services</a> &rsaquo; {s["nav"]}</p>\n'
         faqs = s["faqs"]
-        inner = s["body"] + "<h2>Questions</h2>\n" + faq_html(faqs) + "\n" + more_services(s["slug"])
+        inner = (
+            s["body"]
+            + f"<p>{PAINT_LINE}</p>\n"
+            + "<h2>Questions</h2>\n"
+            + faq_html(faqs)
+            + "\n"
+            + more_services(s["slug"])
+        )
         html = page(
             f"/services/{s['slug']}/",
             s["title"],
@@ -662,6 +864,8 @@ def main() -> None:
             photos=s["photos"],
         )
         write(f"services/{s['slug']}/index.html", html)
+    write_sitemap()
+    write_llms()
 
 
 if __name__ == "__main__":

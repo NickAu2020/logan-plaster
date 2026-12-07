@@ -5,13 +5,16 @@
 ## Services
 
 ### Plaster and plasterboard repairs
-- Holes, dents and cracks in walls and ceilings
-- Door handle holes
-- Ceiling patches and sagging ceiling repair
-- Water damage repairs to walls and ceilings
-- Mould-damaged plasterboard replaced
-- Larger damaged sections cut out and replaced
-- Patching after electricians, plumbers and aircon installers
+- Holes, dents and cracks in walls and ceilings (plaster patching, including gyprock)
+- Door handle holes and hole in wall repair
+- Patching after electricians, plumbers and aircon installers: downlight holes, power points, cable runs, pipe holes, aircon pipe and bracket holes
+- Inspection holes after building, pest and structural inspectors
+- End of lease and pre-sale plaster repairs for real estate agents, property managers, landlords, tenants moving out and owners before a sale
+
+### Water damage
+- Water-damaged and sagging ceiling repair, after the leak is fixed (sheet replacement, wet insulation, water stains)
+- Water damage wall repair, after the leak is fixed
+- Written quotes and invoices for insurance claims. The insurer decides whether a claim is covered.
 
 ### Ceilings and wall lining
 - Ceiling resheeting
@@ -21,9 +24,9 @@
 - VJ panelling on internal walls (supply and install)
 
 ### Cornice and bulkheads
-- Cornice installation and replacement
+- Cornice repair and replacement
 - Cornice on new bulkheads around kitchens
-- Bulkheads over kitchens, laundries and cupboards
+- Kitchen bulkheads, and bulkheads over laundries and cupboards
 - Bulkheads around ducts
 
 ### Walls, doorways and openings
@@ -33,7 +36,6 @@
 - Closing up old doorways
 - New doorways and openings
 - Moving a doorway
-- Cavity sliding doors framed, sheeted and set
 - Shaped and curved openings, e.g. a ceiling opening for a home lift
 - Removing old plaster cupboards or structures, then patching walls and fitting cornice
 
@@ -42,20 +44,18 @@
 - Fireplace surrounds
 - VJ boards (VJ panelling) installed or replaced
 
-### Finishing and renovations
+### Finishing
 - Setting (stopping) and sanding, ready for paint
 - Prep for painters
-- Painting after plaster repair, on request (patched area or whole wall)
 - Help with renovations and layout changes for homeowners, renovators, builders and property managers
-- Invoice work for insurance and water damage jobs
 
 ## Prices
 - Small hole in a wall from $350 incl. GST, materials included.
 - Other jobs: free quote from photos.
-- We can work on invoice for insurance and water damage jobs.
+- Written quotes and invoices for insurance and water damage jobs. The insurer decides cover.
 
 ## How to get a quote
-Text 2-3 photos (close-up and from further back), your suburb and a short description of the job to 0405 844 343. A price is sent back by text, usually the same evening.
+Text 2-3 photos (close-up and from further back), your suburb and a short description of the job to 0405 844 343. A price is sent back by text, usually the same evening. Straightforward patches can often be booked in the same week when the diary allows.
 
 ## Not offered
 - Same-day urgent call-outs
@@ -63,7 +63,7 @@ Text 2-3 photos (close-up and from further back), your suburb and a short descri
 - Termite treatment (pest control). I repair linings and plaster after treatment, on small non-load-bearing sections.
 
 ## Painting
-Painting after plaster repair is available on request: the patched area or the whole wall.
+Need painting after the repair? I can pass on the number of a local painter I trust.
 
 ## Service area
 Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview, Bethania, Loganholme, Yatala, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Cornubia, Ormeau, Coomera, Logan Reserve and Browns Plains, plus nearby Logan and northern Gold Coast suburbs, QLD, Australia.
@@ -77,13 +77,15 @@ Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview,
 ## Website pages
 - Home: https://nickau2020.github.io/logan-plaster/
 - Services: https://nickau2020.github.io/logan-plaster/services/
-- Plaster patching (walls and ceilings): https://nickau2020.github.io/logan-plaster/services/plaster-patching/
-- Water damage plaster repair: https://nickau2020.github.io/logan-plaster/services/water-damage/
+- Plaster patching: https://nickau2020.github.io/logan-plaster/services/plaster-patching/
+- After electricians, plumbers and aircon: https://nickau2020.github.io/logan-plaster/services/after-electricians-plumbers-aircon/
+- Inspection holes: https://nickau2020.github.io/logan-plaster/services/inspection-holes/
+- End of lease and pre-sale: https://nickau2020.github.io/logan-plaster/services/end-of-lease-and-pre-sale/
+- Water-damaged and sagging ceilings: https://nickau2020.github.io/logan-plaster/services/ceiling-water-damage/
+- Water damage wall repair: https://nickau2020.github.io/logan-plaster/services/water-damage/
 - Cornice and kitchen bulkheads: https://nickau2020.github.io/logan-plaster/services/cornice-and-kitchen-bulkheads/
-- Cavity sliding door installation: https://nickau2020.github.io/logan-plaster/services/cavity-sliding-doors/
-- New doorways and patching old openings: https://nickau2020.github.io/logan-plaster/services/new-doorways/
-- Termite damage and rotten stud repair: https://nickau2020.github.io/logan-plaster/services/termite-and-rotten-stud-repair/
-- Painting after plaster repair: https://nickau2020.github.io/logan-plaster/services/painting-after-plaster-repair/
+- New doorways and old openings: https://nickau2020.github.io/logan-plaster/services/new-doorways/
+- Termite and rotten stud repair: https://nickau2020.github.io/logan-plaster/services/termite-and-rotten-stud-repair/
 - Areas (one list of suburbs): https://nickau2020.github.io/logan-plaster/areas/
 - Questions and prices: https://nickau2020.github.io/logan-plaster/faq/
 

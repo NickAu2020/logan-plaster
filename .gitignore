@@ -1,3 +1,4 @@
 shot_*.png
 part_*.jpg
 *.png
+__pycache__/
