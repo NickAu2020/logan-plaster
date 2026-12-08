@@ -80,6 +80,21 @@ SERVICES = [
                 "h": 1000,
             }
         ],
+        "video": {
+            "src": "wall-hole-patch-logan.mp4",
+            "poster": "wall-hole-patch-logan.jpg",
+            "caption": "Wall hole patch in Logan: cut out, new plasterboard, set and sanded \u2014 28 s.",
+            "title": "Plaster wall repair, hole in wall patch in Logan: cut out, new plasterboard, set and sanded (28 s video)",
+            "narrow": True,
+            "w": 720,
+            "h": 1280,
+            "ld": {
+                "name": "Wall hole patch in Logan: plaster wall repair process",
+                "description": "28-second video of a plaster wall repair in Logan: a hole in a plaster wall is cut out, a new plasterboard piece is fitted, then base coat and tape, topcoat, hand sanding and vacuum clean-up, leaving a smooth finished wall.",
+                "uploadDate": "2026-12-08",
+                "duration": "PT28S",
+            },
+        },
         "faqs": [
             (
                 "How much does a plaster repair cost?",
@@ -639,9 +654,11 @@ def video_block(video: dict | None, depth: int) -> str:
     if not video:
         return ""
     p = "../" * depth
+    title = f' title="{video["title"]}" aria-label="{video["title"]}"' if video.get("title") else ""
+    cls = "pagephoto pagevideo" + (" narrow" if video.get("narrow") else "")
     return (
-        f'<figure class="pagephoto pagevideo">'
-        f'<video controls muted playsinline preload="none" poster="{p}assets/videos/{video["poster"]}" '
+        f'<figure class="{cls}">'
+        f'<video controls muted playsinline preload="none" poster="{p}assets/videos/{video["poster"]}"{title} '
         f'width="{video["w"]}" height="{video["h"]}">'
         f'<source src="{p}assets/videos/{video["src"]}" type="video/mp4">'
         f'</video>'
@@ -677,6 +694,24 @@ def page(path: str, title: str, description: str, og: str, depth: int, crumbs: s
         + tracking()
         + "</body></html>\n"
     )
+
+
+def video_ld(video: dict | None) -> list:
+    if not video or not video.get("ld"):
+        return []
+    ld = video["ld"]
+    return [
+        {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": ld["name"],
+            "description": ld["description"],
+            "thumbnailUrl": f"{SITE}/assets/videos/{video['poster']}",
+            "uploadDate": ld["uploadDate"],
+            "contentUrl": f"{SITE}/assets/videos/{video['src']}",
+            "duration": ld["duration"],
+        }
+    ]
 
 
 def write(rel: str, content: str) -> None:
@@ -910,7 +945,7 @@ def main() -> None:
             crumbs,
             s["h1"],
             inner,
-            [business_ld(url), service_ld(s, url), faq_ld(faqs)],
+            [business_ld(url), service_ld(s, url), faq_ld(faqs)] + video_ld(s.get("video")),
             photos=s["photos"],
             video=s.get("video"),
         )
