@@ -11,6 +11,12 @@ PHONE_TEL = "+61405844343"
 PHONE_SMS = "0405844343"
 PHONE_SHOW = "0405 844 343"
 MAPS = "https://maps.app.goo.gl/D4CAAuakdiNui2dQ9"
+SAME_AS_PROFILES = [
+    "https://www.localsearch.com.au/profile/logan-plaster-repairs/cmvxg36dh000102jmg88w4phr",
+    "https://firmania.biz/eagleby/logan-plaster-repairs-2049160",
+    "https://www.hotfrog.com.au/company/AaGVt8sjcW-V1d1v82iaAQ/logan-plaster-repairs/eagleby/painting-plastering",
+    "https://www.cylex-australia.com/company/logan-plaster-repairs-25191137.html",
+]
 SMS_BODY = (
     "Hi Nick, can I get a quote for some plaster work please?%0A"
     "Suburb:%20%0AJob:%20%0APhotos%20attached."
@@ -541,7 +547,7 @@ def business_ld(page_url: str) -> dict:
         },
         "areaServed": area_ld(),
         "hasMap": MAPS,
-        "sameAs": [MAPS],
+        "sameAs": [MAPS] + SAME_AS_PROFILES,
         "mainEntityOfPage": page_url,
     }
 
@@ -806,7 +812,7 @@ def faq_page() -> str:
 
 def write_sitemap() -> None:
     paths = ["/", "/services/"] + [f"/services/{s['slug']}/" for s in SERVICES] + ["/areas/", "/faq/", "/llms.txt"]
-    rows = "\n".join(f"<url><loc>{SITE}{p}</loc><lastmod>2026-12-07</lastmod></url>" for p in paths)
+    rows = "\n".join(f"<url><loc>{SITE}{p}</loc><lastmod>2026-12-13</lastmod></url>" for p in paths)
     write(
         "sitemap.xml",
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -823,6 +829,9 @@ def write_llms() -> None:
     content = f"""# Logan Plaster Repairs
 
 > Plasterer based in Eagleby, QLD (Logan City, south of Brisbane). Owner: Nick Prozorovskiy. Call or SMS: 0405 844 343 (+61405844343). Fastest contact: SMS photos or call.
+
+## Wall and ceiling patching
+Wall patching, ceiling patching, gyprock and plasterboard patching, and hole in wall repair (door handle holes, dents, cracks) in Eagleby, Beenleigh, Loganholme, Shailer Park, Marsden and nearby Logan suburbs, QLD. Details: {SITE}/services/plaster-patching/
 
 ## Services
 
@@ -907,6 +916,15 @@ Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview,
 - Call or SMS: 0405 844 343
 - Website: {SITE}/
 - Google Business Profile: {MAPS}
+
+## Reviews
+- Google Business Profile: 5.0 rating from 12 Google reviews (as of 7 December 2026)
+
+## Other listings
+- Localsearch: https://www.localsearch.com.au/profile/logan-plaster-repairs/cmvxg36dh000102jmg88w4phr
+- Firmania: https://firmania.biz/eagleby/logan-plaster-repairs-2049160
+- Hotfrog: https://www.hotfrog.com.au/company/AaGVt8sjcW-V1d1v82iaAQ/logan-plaster-repairs/eagleby/painting-plastering
+- Cylex: https://www.cylex-australia.com/company/logan-plaster-repairs-25191137.html
 """
     write("llms.txt", content)
 
