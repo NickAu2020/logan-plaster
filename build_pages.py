@@ -57,13 +57,25 @@ AREA_SERVED = [
     "Coomera, QLD",
     "Logan Reserve, QLD",
     "Browns Plains, QLD",
+    "Rochedale, QLD",
+    "Rochedale South, QLD",
+    "Eight Mile Plains, QLD",
+    "Wishart, QLD",
+    "Mansfield, QLD",
+    "Sunnybank, QLD",
+    "Sunnybank Hills, QLD",
+    "Runcorn, QLD",
+    "Kuraby, QLD",
+    "Underwood, QLD",
+    "Slacks Creek, QLD",
+    "South Brisbane, QLD",
 ]
 
 AREA_LIST_TEXT = (
     "Eagleby, Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview, "
     "Bethania, Loganholme, Yatala, Waterford, Loganlea, Marsden, Logan Central, "
     "Springwood, Shailer Park, Daisy Hill, Cornubia, Ormeau, Coomera, Logan Reserve "
-    "and Browns Plains, plus nearby Logan and northern Gold Coast suburbs."
+    "and Browns Plains, plus South Brisbane suburbs Rochedale, Rochedale South, Eight Mile Plains, Wishart, Mansfield, Sunnybank, Sunnybank Hills, Runcorn, Kuraby, Underwood and Slacks Creek, and nearby Logan and northern Gold Coast suburbs."
 )
 
 # Homepage and services index use this order (conversion first, then trade and property leads).
@@ -744,11 +756,28 @@ def service_cards(href_prefix: str) -> str:
     return f'<div class="svcgrid">\n{items}\n</div>'
 
 
+WISHART_LINK_SLUGS = {
+    "plaster-patching",
+    "after-electricians-plumbers-aircon",
+    "inspection-holes",
+}
+
+
+def wishart_link(slug: str, prefix: str) -> str:
+    """Internal link to the Wishart 5-stage case study from relevant pages."""
+    if slug not in WISHART_LINK_SLUGS and slug != "services-index":
+        return ""
+    return (
+        f'<p class="recentexample">Recent example: <a href="{prefix}projects/plaster-repair-wishart/">'
+        "Plasterboard wall repair after plumbing work in Wishart (all 5 stages) &rarr;</a></p>\n"
+    )
+
+
 def service_index() -> str:
     url = SITE + "/services/"
     inner = f"""<p>{PRICE} Other jobs: free quote from photos. You deal with me, Nick, from the first photo to the finished job.</p>
 {service_cards("")}
-<p><a href="../areas/">Suburbs I cover</a> &middot; <a href="../faq/">Questions and prices</a></p>
+{wishart_link("services-index", "../")}<p><a href="../areas/">Suburbs I cover</a> &middot; <a href="../faq/">Questions and prices</a></p>
 """
     crumbs = '<p class="crumbs"><a href="../">Home</a> &rsaquo; Services</p>\n'
     return page(
@@ -766,12 +795,12 @@ def service_index() -> str:
 
 def areas_page() -> str:
     url = SITE + "/areas/"
-    names = [n.replace(", QLD", "") for n in AREA_SERVED]
+    names = [n.replace(", QLD", "") for n in AREA_SERVED if n != "South Brisbane, QLD"]
     listed = ", ".join(names[:-1]) + " and " + names[-1]
     svc_links = " &middot; ".join(
         f'<a href="../services/{s["slug"]}/">{s["nav"]}</a>' for s in SERVICES
     )
-    inner = f"""<p>Looking for a plasterer near you in Logan? Logan Plaster Repairs is based in Eagleby, south of Brisbane. I take jobs across Logan and nearby northern Gold Coast suburbs, including Loganholme. You deal with me, Nick, and the work is the same wherever it is: plastering, then set and sanded.</p>
+    inner = f"""<p>Looking for a plasterer near you in Logan or South Brisbane? Logan Plaster Repairs is based in Eagleby, south of Brisbane. I take jobs across Logan, South Brisbane and nearby northern Gold Coast suburbs, including Loganholme. You deal with me, Nick, and the work is the same wherever it is: plastering, then set and sanded.</p>
 <p>Suburbs I cover: {listed}. I also take nearby Logan and northern Gold Coast jobs when they are a sensible drive from Eagleby.</p>
 <p>{PRICE} Other jobs: free quote from photos, sent to {PHONE_SHOW}.</p>
 <p>Services: {svc_links}</p>
@@ -779,12 +808,12 @@ def areas_page() -> str:
     crumbs = '<p class="crumbs"><a href="../">Home</a> &rsaquo; Areas</p>\n'
     return page(
         "/areas/",
-        "Plasterer in Logan and nearby suburbs | Logan Plaster Repairs",
-        "Plasterer in Logan, based in Eagleby, covering Beenleigh, Loganholme, Logan Reserve, Waterford, Shailer Park, Browns Plains, Springwood and nearby suburbs. Call 0405 844 343.",
-        "Plasterer in Logan suburbs, based in Eagleby. Text photos: 0405 844 343.",
+        "Plasterer in Logan and South Brisbane suburbs | Logan Plaster Repairs",
+        "Plasterer in Logan and South Brisbane, based in Eagleby, covering Beenleigh, Springwood, Browns Plains, Rochedale, Wishart, Sunnybank and nearby suburbs. Call 0405 844 343.",
+        "Plasterer in Logan and South Brisbane suburbs, based in Eagleby. Text photos: 0405 844 343.",
         1,
         crumbs,
-        "Where I work in Logan",
+        "Where I work in Logan and South Brisbane",
         inner,
         [business_ld(url)],
     )
@@ -811,8 +840,11 @@ def faq_page() -> str:
 
 
 def write_sitemap() -> None:
-    paths = ["/", "/services/"] + [f"/services/{s['slug']}/" for s in SERVICES] + ["/areas/", "/faq/", "/llms.txt"]
-    rows = "\n".join(f"<url><loc>{SITE}{p}</loc><lastmod>2026-12-13</lastmod></url>" for p in paths)
+    paths = ["/", "/services/"] + [f"/services/{s['slug']}/" for s in SERVICES] + ["/areas/", "/faq/", "/projects/plaster-repair-wishart/", "/llms.txt"]
+    rows = "\n".join(
+        f"<url><loc>{SITE}{p}</loc><lastmod>{'2026-12-22' if p == '/projects/plaster-repair-wishart/' else '2026-12-13'}</lastmod></url>"
+        for p in paths
+    )
     write(
         "sitemap.xml",
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -897,7 +929,7 @@ Text 2-3 photos (close-up and from further back), your suburb and a short descri
 {PAINT_LINE}
 
 ## Service area
-Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview, Bethania, Loganholme, Yatala, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Cornubia, Ormeau, Coomera, Logan Reserve and Browns Plains, plus nearby Logan and northern Gold Coast suburbs, QLD, Australia.
+Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview, Bethania, Loganholme, Yatala, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Cornubia, Ormeau, Coomera, Logan Reserve and Browns Plains, plus South Brisbane suburbs Rochedale, Rochedale South, Eight Mile Plains, Wishart, Mansfield, Sunnybank, Sunnybank Hills, Runcorn, Kuraby, Underwood and Slacks Creek, and nearby Logan and northern Gold Coast suburbs, QLD, Australia.
 
 ## Business details
 - ABN 41 672 072 518
@@ -948,6 +980,7 @@ def main() -> None:
         faqs = s["faqs"]
         inner = (
             s["body"]
+            + wishart_link(s["slug"], "../../")
             + f"<p>{PAINT_LINE}</p>\n"
             + "<h2>Questions</h2>\n"
             + faq_html(faqs)

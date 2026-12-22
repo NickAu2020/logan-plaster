@@ -52,3 +52,78 @@ a:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
 /* 9:16 work video, phone-sized and centred */
 .pagevideo.narrow{max-width:360px;margin-left:auto;margin-right:auto}
 .pagevideo.narrow figcaption{text-align:center}
+
+/* Wishart before/after showcase + Google review bar (preview, pending approval) */
+.jobshow{padding:26px 0 6px}
+.jobshow .eyebrow{margin:0 0 12px;font-size:18px;font-weight:800;color:#0b4f4a;line-height:1.35}
+.jobgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.jobgrid figure{margin:0}
+.jobgrid img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;display:block;background:#eee}
+.jobgrid figcaption{font-size:17px;font-weight:700;color:#1a2329;text-align:center;padding:6px 0 0;line-height:1.3}
+.greview{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:16px;padding:14px 18px;background:#f4f6f7;border:1px solid #e3e7ea;border-radius:16px;text-decoration:none;color:#1a2329}
+.greview .gstars{color:#f5a623;font-size:26px;letter-spacing:2px;line-height:1}
+.greview .gscore{font-weight:800;font-size:19px}
+.greview .gwho{font-size:17px;color:#3d4a53;flex:1 1 220px}
+.greview .gquote{flex:1 1 100%;margin:2px 0 0;font-size:18px;color:#1a2329;font-style:italic}
+.greview .gbtn{font-weight:800;color:#0f766e;white-space:nowrap;font-size:18px}
+.greview:hover .gbtn{text-decoration:underline}
+@media(max-width:759px){
+.jobshow{padding:20px 0 4px}
+.jobshow .eyebrow{font-size:16px;margin-bottom:10px}
+.jobgrid{gap:7px}
+.jobgrid img{border-radius:10px}
+.jobgrid figcaption{font-size:13px;padding-top:5px}
+.greview{padding:12px 14px;gap:4px 10px}
+.greview .gstars{font-size:22px}
+.greview .gscore{font-size:17px}
+.greview .gwho{font-size:15px;flex-basis:100%}
+.greview .gquote{font-size:16px}
+.greview .gbtn{font-size:16px}
+}
+
+/* v2 hero: 2 columns on desktop, trust up top (preview, pending approval) */
+.herogrid{display:grid;gap:18px}
+.hero .sub{font-size:21px;margin:0 0 10px;color:#1a2329}
+.hero .price{font-size:22px;margin:0 0 16px}
+.ctas.hero2{grid-template-columns:1fr;gap:0}
+.ctas.hero2 .btn{margin-bottom:12px}
+.grate{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;margin:4px 0 0;padding:8px 14px;background:#fff;border:1px solid #e3e7ea;border-radius:999px;color:#1a2329;text-decoration:none;font-weight:800;font-size:18px}
+.grate .gstars{color:#f5a623;font-size:22px;letter-spacing:2px;line-height:1}
+.grate:hover span:last-child{text-decoration:underline}
+.hero .trust{padding:12px 0 0;gap:8px}
+.hero .trust li{background:#e6f4f2;font-size:16px;padding:8px 12px}
+.herogrid .heroimg{margin:0}
+.herogrid .heroimg img{width:100%;max-width:320px;max-height:none;height:auto;border-radius:14px;display:block}
+.jobmore{margin:12px 0 6px;font-weight:800}
+.jobmore a{color:#0f766e}
+@media(max-width:767px){
+.hero .sub{font-size:19px}
+.herogrid .heroimg{display:flex;flex-direction:column;align-items:center}
+.herogrid .heroimg img{max-width:220px}
+.herogrid .heroimg figcaption{text-align:center}
+}
+@media(min-width:768px){
+.herogrid{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:36px;align-items:center}
+.ctas.hero2{grid-template-columns:1fr 1fr;gap:12px;max-width:none}
+.herogrid .heroimg img{max-width:100%;width:100%}
+.herogrid .heroimg figcaption{text-align:center}
+}
+/* project page: 5 stages */
+.stages{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:0 0 18px}
+.stages figure{margin:0}
+.stages img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block;background:#eee}
+.stages figcaption{font-size:16px;font-weight:700;color:#1a2329;text-align:center;padding:6px 0 0;line-height:1.3}
+.stages figcaption span{display:block;font-weight:400;color:#3d4a53;font-size:15px}
+@media(min-width:760px){.stages{grid-template-columns:repeat(5,1fr);gap:12px}}
+.prose .greview{margin:8px 0 18px}
+
+/* mobile fix: Google rating pill (nowrap) widened the hero grid past the viewport */
+.herogrid > *{min-width:0}
+.grate{max-width:100%}
+@media(max-width:420px){
+.grate{gap:8px;padding:8px 12px;font-size:16px}
+.grate .gstars{font-size:19px;letter-spacing:1px}
+}
+@media(max-width:359px){
+.grate{white-space:normal;flex-wrap:wrap}
+}
