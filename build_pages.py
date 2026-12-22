@@ -18,8 +18,8 @@ SAME_AS_PROFILES = [
     "https://www.cylex-australia.com/company/logan-plaster-repairs-25191137.html",
 ]
 SMS_BODY = (
-    "Hi Nick, can I get a quote for some plaster work please?%0A"
-    "Suburb:%20%0AJob:%20%0APhotos%20attached."
+    "Hi%20Nick%2C%20I%20need%20a%20plaster%20repair%20in%20%5Bsuburb%5D.%20Job%20details%3A%20%5Bbrief%20description%5D."
+    "%20%28Please%20attach%202-3%20photos%20of%20the%20damage%29"
 )
 SMS_HREF = f"sms:{PHONE_SMS}?&body={SMS_BODY}"
 ABN = "ABN 41 672 072 518. Insured."
