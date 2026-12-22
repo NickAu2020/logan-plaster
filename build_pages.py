@@ -772,6 +772,8 @@ def wishart_link(slug: str, prefix: str) -> str:
         "Plasterboard wall repair after plumbing work in Wishart (all 5 stages) &rarr;</a></p>\n"
         f'<p class="recentexample">Recent example: <a href="{prefix}projects/wall-patch-repair-logan-reserve/">'
         "Wall patch repair in Logan Reserve (all 5 stages) &rarr;</a></p>\n"
+        f'<p class="recentexample">Recent example: <a href="{prefix}projects/patch-and-paint-loganholme/">'
+        "Patch and paint repair in Loganholme (all 5 stages) &rarr;</a></p>\n"
     )
 
 
@@ -842,9 +844,9 @@ def faq_page() -> str:
 
 
 def write_sitemap() -> None:
-    paths = ["/", "/services/"] + [f"/services/{s['slug']}/" for s in SERVICES] + ["/areas/", "/faq/", "/projects/plaster-repair-wishart/", "/projects/wall-patch-repair-logan-reserve/", "/llms.txt"]
+    paths = ["/", "/services/"] + [f"/services/{s['slug']}/" for s in SERVICES] + ["/areas/", "/faq/", "/projects/plaster-repair-wishart/", "/projects/wall-patch-repair-logan-reserve/", "/projects/patch-and-paint-loganholme/", "/llms.txt"]
     rows = "\n".join(
-        f"<url><loc>{SITE}{p}</loc><lastmod>2026-12-22</lastmod></url>"
+        f"<url><loc>{SITE}{p}</loc><lastmod>2026-12-23</lastmod></url>"
         for p in paths
     )
     write(
