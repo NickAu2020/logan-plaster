@@ -842,7 +842,7 @@ def faq_page() -> str:
 def write_sitemap() -> None:
     paths = ["/", "/services/"] + [f"/services/{s['slug']}/" for s in SERVICES] + ["/areas/", "/faq/", "/projects/plaster-repair-wishart/", "/llms.txt"]
     rows = "\n".join(
-        f"<url><loc>{SITE}{p}</loc><lastmod>{'2026-12-22' if p == '/projects/plaster-repair-wishart/' else '2026-12-13'}</lastmod></url>"
+        f"<url><loc>{SITE}{p}</loc><lastmod>2026-12-22</lastmod></url>"
         for p in paths
     )
     write(
