@@ -258,12 +258,12 @@ SERVICES = [
     {
         "slug": "ceiling-water-damage",
         "nav": "Water-damaged and sagging ceilings",
-        "card_blurb": "Water stains, soft or sagging ceilings repaired once the leak is fixed, often by replacing the sheet.",
+        "card_blurb": "Water stains, soft or sagging ceilings, storm damage and mould-affected plasterboard, repaired once the leak is fixed, often by replacing the sheet.",
         "h1": "Water-damaged and sagging ceiling repair in Logan",
         "title": "Water-damaged and sagging ceiling repair in Logan | Logan Plaster Repairs",
-        "description": "Water-damaged and sagging ceiling repair in Logan after the leak is fixed. Written quotes and invoices for insurance claims. Your insurer decides cover. Call 0405 844 343.",
+        "description": "Water-damaged and sagging ceiling repair in Logan: storm, roof, pipe and aircon leaks, glue failure, mould-affected plasterboard. Leak fixed first. Call 0405 844 343.",
         "service_name": "Water-damaged and sagging ceiling repair",
-        "og": "Water stain, sagging or water-damaged ceiling repair in Logan. Quote from photos: 0405 844 343.",
+        "og": "Water stain, sagging or water-damaged ceiling repair in Logan, including storm damage and glue failure. Quote from photos: 0405 844 343.",
         "photos": [
             {
                 "src": "living-room-ceiling-resheeted.jpg",
@@ -286,11 +286,37 @@ SERVICES = [
                 "Is a sagging ceiling dangerous?",
                 "It can be. A wet ceiling sheet can sag under its own weight, and it may come down. If the ceiling is bulging or sagging, keep people out of the room and send photos to 0405 844 343. A flat water stain is less urgent, but the board behind it may still need to be replaced.",
             ),
+            (
+                "Can a ceiling sag without a leak?",
+                "Yes. Older plasterboard ceilings were often glued to the timber, and the glue can fail over time, so the sheet drops away from the joists or trusses. Popped nails can show at the fixing points. I check whether the sheets can be fixed back or need replacing, and I can replace cornice that has come away with them.",
+            ),
+            (
+                "Do you repair ceilings damaged by storms?",
+                "Yes, the plasterboard part. Once the roof is repaired and the ceiling is dry, I cut out and replace the storm-damaged plasterboard and cornice, then set and sand it ready for paint. Roof repairs stay with a roofer.",
+            ),
+            (
+                "Do you replace mould-affected ceiling plasterboard?",
+                "Yes, once the leak or damp problem is fixed. I cut out and replace the mould-affected plasterboard and leave it set and sanded, ready for paint. I do not do mould remediation, mould testing or mould treatment.",
+            ),
+            (
+                "Which suburbs do you cover for ceiling repairs?",
+                "I am based in Eagleby and repair ceilings across Logan and South Brisbane, including Beenleigh, Loganholme, Bethania, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Logan Reserve and Browns Plains, plus Rochedale, Wishart, Sunnybank and nearby suburbs.",
+            ),
         ],
         "body": """
 <p>A brown water stain on the ceiling, a soft or bubbling patch, or a sagging ceiling usually means the plasterboard has taken on water. This is a different job from a water-damaged wall. A wet ceiling sheet can sag under its own weight, so it usually cannot just be filled. The damaged board is cut out and a new sheet is fitted, and wet insulation above often has to come out as well. A water stain can also show through paint if the damaged board is left in place.</p>
 <h2>How the repair runs, after the leak is fixed</h2>
 <p>I only start once the leak itself has been repaired. Then I cut back to a sound edge, replace the damaged plasterboard, set the joints and sand the ceiling flat. If the ceiling is visibly sagging or bulging, keep people out of the room and send photos first so I can tell you what I see.</p>
+<h2>Where the water comes from</h2>
+<p>Water usually reaches a ceiling from a roof leak, often after a storm, from a leaking pipe or bathroom upstairs, or from an air conditioning unit. I do not repair roofs, plumbing or air conditioning. Once the leak is fixed, I replace the water-damaged plasterboard and any damaged cornice, and leave the ceiling set and sanded, ready for paint.</p>
+<h2>Sagging ceilings from glue failure and popped nails</h2>
+<p>Not every sagging ceiling is caused by water. Older plasterboard ceilings were often glued to the underside of the ceiling joists or the bottom chord of the roof trusses, and over time that glue can fail, so the sheet drops away from the timber. Popped nails can show at the fixing points, and the cornice can crack or pull away where it meets the wall. If the sheets are still sound, they may be able to be fixed back. If they are soft, broken or will not hold, they are replaced, and cornice that has come away is replaced as well. Send photos of the sagging area and of any popped nails, and I will tell you what I see.</p>
+<h2>Mould-affected ceiling plasterboard</h2>
+<p>After a leak, plasterboard can show mould. Once the leak or damp problem is fixed, I cut out and replace the mould-affected plasterboard. I do not do mould remediation, mould testing or mould treatment.</p>
+<h2>Storm-damaged ceilings</h2>
+<p>Storms can damage a ceiling through a roof leak or broken roof tiles. Once the roof is repaired and the ceiling is dry, I cut out and replace the damaged plasterboard and cornice, then set and sand it ready for paint. Roof repairs stay with a roofer.</p>
+<h2>Ceiling repairs around Logan</h2>
+<p>I am based in Eagleby and repair water-damaged and sagging ceilings across Logan and South Brisbane, including Beenleigh, Loganholme, Bethania, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Logan Reserve and Browns Plains, plus Rochedale, Wishart, Sunnybank and nearby suburbs. The full list is on the <a href="../../areas/">areas</a> page.</p>
 <h2>Insurance quotes and invoices</h2>
 <p>I can send a written quote from photos and work on invoice for an insurance claim. I do not decide, and I cannot promise, that the insurer will pay — that stays with your insurer and your policy. There is no published price for a water-damaged ceiling, because the size of the damaged area changes the job. A small hole in a wall starts from $350, materials included, as a guide for smaller work. For a water stain or a sagging ceiling, text 2–3 photos, your suburb, and a note on whether the leak has already been fixed, to 0405 844 343.</p>
 """,
@@ -843,10 +869,19 @@ def faq_page() -> str:
     )
 
 
+SITEMAP_LASTMOD = {
+    "/": "2026-12-30",
+    "/services/plaster-patching/": "2026-12-30",
+    "/services/": "2026-12-30",
+    "/services/ceiling-water-damage/": "2026-12-30",
+    "/llms.txt": "2026-12-30",
+}
+
+
 def write_sitemap() -> None:
     paths = ["/", "/services/"] + [f"/services/{s['slug']}/" for s in SERVICES] + ["/areas/", "/faq/", "/projects/plaster-repair-wishart/", "/projects/wall-patch-repair-logan-reserve/", "/projects/patch-and-paint-loganholme/", "/llms.txt"]
     rows = "\n".join(
-        f"<url><loc>{SITE}{p}</loc><lastmod>2026-12-23</lastmod></url>"
+        f"<url><loc>{SITE}{p}</loc><lastmod>{SITEMAP_LASTMOD.get(p, '2026-12-23')}</lastmod></url>"
         for p in paths
     )
     write(
@@ -880,6 +915,9 @@ Wall patching, ceiling patching, gyprock and plasterboard patching, and hole in 
 
 ### Water damage
 - Water-damaged and sagging ceiling repair, after the leak is fixed (sheet replacement, wet insulation, water stains)
+- Sagging ceilings from glue failure and popped nails, including cornice that has come away
+- Storm-damaged ceiling plasterboard and cornice replacement, once the roof is repaired
+- Mould-affected ceiling plasterboard cut out and replaced, once the leak or damp problem is fixed (no mould remediation or mould treatment)
 - Water damage wall repair, after the leak is fixed
 - Written quotes and invoices for insurance claims. The insurer decides whether a claim is covered.
 
