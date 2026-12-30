@@ -82,6 +82,7 @@ AREA_SERVED = [
     "Heritage Park, QLD",
     "Hillcrest, QLD",
     "Berrinba, QLD",
+    "Redland Bay, QLD",
     "South Brisbane, QLD",
 ]
 
@@ -107,6 +108,10 @@ AREA_GROUPS = [
         ["Rochedale", "Rochedale South", "Eight Mile Plains", "Wishart", "Mansfield", "Sunnybank", "Sunnybank Hills", "Runcorn", "Kuraby"],
     ),
     (
+        "Redland City",
+        ["Redland Bay"],
+    ),
+    (
         "Northern Gold Coast",
         ["Yatala", "Ormeau", "Coomera"],
     ),
@@ -123,7 +128,7 @@ AREA_LIST_TEXT = (
     "Loganlea, Meadowbrook, Waterford, Marsden, Slacks Creek, Underwood, Springwood, Browns Plains, Crestmead, "
     "Regents Park, Berrinba, Heritage Park, Hillcrest, Boronia Heights, Park Ridge and Logan Reserve, "
     "plus South Brisbane suburbs Rochedale, Rochedale South, Eight Mile Plains, Wishart, Mansfield, Sunnybank, "
-    "Sunnybank Hills, Runcorn and Kuraby, northern Gold Coast suburbs Yatala, Ormeau and Coomera, "
+    "Sunnybank Hills, Runcorn and Kuraby, northern Gold Coast suburbs Yatala, Ormeau and Coomera, Redland Bay in Redland City, "
     "and nearby Logan suburbs."
 )
 
@@ -349,7 +354,7 @@ SERVICES = [
             ),
             (
                 "Which suburbs do you cover for ceiling repairs?",
-                "I am based in Eagleby and repair ceilings across Logan and South Brisbane, including Beenleigh, Bethania, Edens Landing, Holmview, Loganholme, Tanah Merah, Waterford, Loganlea, Meadowbrook, Marsden, Logan Central, Woodridge, Kingston, Slacks Creek, Underwood, Springwood, Shailer Park, Daisy Hill, Browns Plains, Crestmead and Logan Reserve, plus Rochedale, Eight Mile Plains, Wishart, Sunnybank and nearby suburbs.",
+                "I am based in Eagleby and repair ceilings across Logan and South Brisbane, including Beenleigh, Bethania, Edens Landing, Holmview, Loganholme, Tanah Merah, Waterford, Loganlea, Meadowbrook, Marsden, Logan Central, Woodridge, Kingston, Slacks Creek, Underwood, Springwood, Shailer Park, Daisy Hill, Browns Plains, Crestmead and Logan Reserve, plus Rochedale, Eight Mile Plains, Wishart, Sunnybank and nearby suburbs, as well as Redland Bay in Redland City.",
             ),
         ],
         "body": """
@@ -365,7 +370,7 @@ SERVICES = [
 <h2>Storm-damaged ceilings</h2>
 <p>Storms can damage a ceiling through a roof leak or broken roof tiles. Once the roof is repaired and the ceiling is dry, I cut out and replace the damaged plasterboard and cornice, then set and sand it ready for paint. Roof repairs stay with a roofer.</p>
 <h2>Ceiling repairs around Logan</h2>
-<p>I am based in Eagleby and repair water-damaged and sagging ceilings across Logan and South Brisbane, including Beenleigh, Bethania, Edens Landing, Holmview, Loganholme, Tanah Merah, Waterford, Loganlea, Meadowbrook, Marsden, Logan Central, Woodridge, Kingston, Slacks Creek, Underwood, Springwood, Shailer Park, Daisy Hill, Browns Plains, Crestmead and Logan Reserve, plus Rochedale, Eight Mile Plains, Wishart, Sunnybank and nearby suburbs. The full list is on the <a href="../../areas/">areas</a> page.</p>
+<p>I am based in Eagleby and repair water-damaged and sagging ceilings across Logan and South Brisbane, including Beenleigh, Bethania, Edens Landing, Holmview, Loganholme, Tanah Merah, Waterford, Loganlea, Meadowbrook, Marsden, Logan Central, Woodridge, Kingston, Slacks Creek, Underwood, Springwood, Shailer Park, Daisy Hill, Browns Plains, Crestmead and Logan Reserve, plus Rochedale, Eight Mile Plains, Wishart, Sunnybank and nearby suburbs, as well as Redland Bay in Redland City. The full list is on the <a href="../../areas/">areas</a> page.</p>
 <p>Local pages: <a href="../../areas/eagleby/">ceiling and wall repairs in Eagleby</a> &middot; <a href="../../areas/beenleigh/">Beenleigh</a> &middot; <a href="../../areas/loganholme/">Loganholme</a> &middot; <a href="../../areas/springwood/">Springwood</a> &middot; <a href="../../areas/woodridge/">Woodridge</a></p>
 <h2>Insurance quotes and invoices</h2>
 <p>I can send a written quote from photos and work on invoice for an insurance claim. I do not decide, and I cannot promise, that the insurer will pay — that stays with your insurer and your policy. There is no published price for a water-damaged ceiling, because the size of the damaged area changes the job. A small hole in a wall starts from $350, materials included, as a guide for smaller work. For a water stain or a sagging ceiling, text 2–3 photos, your suburb, and a note on whether the leak has already been fixed, to 0405 844 343.</p>
@@ -1211,18 +1216,25 @@ def faq_page() -> str:
 
 
 SITEMAP_LASTMOD = {
-    "/": "2026-12-30",
-    "/services/plaster-patching/": "2026-12-30",
-    "/services/": "2026-12-30",
-    "/services/ceiling-water-damage/": "2026-12-30",
-    "/llms.txt": "2026-12-30",
-    "/areas/": "2026-12-30",
-    "/faq/": "2026-12-30",
-    "/areas/eagleby/": "2026-12-30",
-    "/areas/beenleigh/": "2026-12-30",
-    "/areas/loganholme/": "2026-12-30",
-    "/areas/springwood/": "2026-12-30",
-    "/areas/woodridge/": "2026-12-30",
+    "/services/water-damage/": "2026-12-31",
+    "/services/termite-and-rotten-stud-repair/": "2026-12-31",
+    "/services/new-doorways/": "2026-12-31",
+    "/services/inspection-holes/": "2026-12-31",
+    "/services/end-of-lease-and-pre-sale/": "2026-12-31",
+    "/services/cornice-and-kitchen-bulkheads/": "2026-12-31",
+    "/services/after-electricians-plumbers-aircon/": "2026-12-31",
+    "/": "2026-12-31",
+    "/services/plaster-patching/": "2026-12-31",
+    "/services/": "2026-12-31",
+    "/services/ceiling-water-damage/": "2026-12-31",
+    "/llms.txt": "2026-12-31",
+    "/areas/": "2026-12-31",
+    "/faq/": "2026-12-31",
+    "/areas/eagleby/": "2026-12-31",
+    "/areas/beenleigh/": "2026-12-31",
+    "/areas/loganholme/": "2026-12-31",
+    "/areas/springwood/": "2026-12-31",
+    "/areas/woodridge/": "2026-12-31",
 }
 
 
@@ -1322,7 +1334,7 @@ Text 2-3 photos (close-up and from further back), your suburb and a short descri
 {PAINT_LINE}
 
 ## Service area
-Eagleby (base), Beenleigh, Bethania, Edens Landing, Holmview, Mount Warren Park, Windaroo, Bannockburn, Bahrs Scrub, Loganholme, Tanah Merah, Shailer Park, Daisy Hill, Cornubia, Carbrook, Logan Central, Woodridge, Kingston, Loganlea, Meadowbrook, Waterford, Marsden, Slacks Creek, Underwood, Springwood, Browns Plains, Crestmead, Regents Park, Berrinba, Heritage Park, Hillcrest, Boronia Heights, Park Ridge and Logan Reserve, plus South Brisbane suburbs Rochedale, Rochedale South, Eight Mile Plains, Wishart, Mansfield, Sunnybank, Sunnybank Hills, Runcorn and Kuraby, northern Gold Coast suburbs Yatala, Ormeau and Coomera, and nearby Logan suburbs, QLD, Australia.
+Eagleby (base), Beenleigh, Bethania, Edens Landing, Holmview, Mount Warren Park, Windaroo, Bannockburn, Bahrs Scrub, Loganholme, Tanah Merah, Shailer Park, Daisy Hill, Cornubia, Carbrook, Logan Central, Woodridge, Kingston, Loganlea, Meadowbrook, Waterford, Marsden, Slacks Creek, Underwood, Springwood, Browns Plains, Crestmead, Regents Park, Berrinba, Heritage Park, Hillcrest, Boronia Heights, Park Ridge and Logan Reserve, plus South Brisbane suburbs Rochedale, Rochedale South, Eight Mile Plains, Wishart, Mansfield, Sunnybank, Sunnybank Hills, Runcorn and Kuraby, northern Gold Coast suburbs Yatala, Ormeau and Coomera, Redland Bay in Redland City, and nearby Logan suburbs, QLD, Australia.
 
 ## Business details
 - ABN 41 672 072 518
