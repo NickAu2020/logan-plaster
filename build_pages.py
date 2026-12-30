@@ -109,7 +109,7 @@ SERVICES = [
             "ld": {
                 "name": "Wall hole patch in Logan: plaster wall repair process",
                 "description": "28-second video of a plaster wall repair in Logan: a hole in a plaster wall is cut out, a new plasterboard piece is fitted, then base coat and tape, topcoat, hand sanding and vacuum clean-up, leaving a smooth finished wall.",
-                "uploadDate": "2026-12-08",
+                "uploadDate": "2026-12-08T17:49:58+10:00",
                 "duration": "PT28S",
             },
         },
