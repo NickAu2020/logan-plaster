@@ -68,14 +68,63 @@ AREA_SERVED = [
     "Kuraby, QLD",
     "Underwood, QLD",
     "Slacks Creek, QLD",
+    "Woodridge, QLD",
+    "Kingston, QLD",
+    "Meadowbrook, QLD",
+    "Tanah Merah, QLD",
+    "Carbrook, QLD",
+    "Bannockburn, QLD",
+    "Bahrs Scrub, QLD",
+    "Crestmead, QLD",
+    "Regents Park, QLD",
+    "Boronia Heights, QLD",
+    "Park Ridge, QLD",
+    "Heritage Park, QLD",
+    "Hillcrest, QLD",
+    "Berrinba, QLD",
     "South Brisbane, QLD",
 ]
 
+AREA_GROUPS = [
+    (
+        "Around Eagleby and Beenleigh",
+        ["Eagleby", "Beenleigh", "Bethania", "Edens Landing", "Holmview", "Mount Warren Park", "Windaroo", "Bannockburn", "Bahrs Scrub"],
+    ),
+    (
+        "Loganholme and eastern Logan",
+        ["Loganholme", "Tanah Merah", "Shailer Park", "Daisy Hill", "Cornubia", "Carbrook"],
+    ),
+    (
+        "Central and northern Logan",
+        ["Logan Central", "Woodridge", "Kingston", "Loganlea", "Meadowbrook", "Waterford", "Marsden", "Slacks Creek", "Underwood", "Springwood"],
+    ),
+    (
+        "Western and southern Logan",
+        ["Browns Plains", "Crestmead", "Regents Park", "Berrinba", "Heritage Park", "Hillcrest", "Boronia Heights", "Park Ridge", "Logan Reserve"],
+    ),
+    (
+        "South Brisbane",
+        ["Rochedale", "Rochedale South", "Eight Mile Plains", "Wishart", "Mansfield", "Sunnybank", "Sunnybank Hills", "Runcorn", "Kuraby"],
+    ),
+    (
+        "Northern Gold Coast",
+        ["Yatala", "Ormeau", "Coomera"],
+    ),
+]
+
+
+def join_names(names: list) -> str:
+    return ", ".join(names[:-1]) + " and " + names[-1]
+
+
 AREA_LIST_TEXT = (
-    "Eagleby, Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview, "
-    "Bethania, Loganholme, Yatala, Waterford, Loganlea, Marsden, Logan Central, "
-    "Springwood, Shailer Park, Daisy Hill, Cornubia, Ormeau, Coomera, Logan Reserve "
-    "and Browns Plains, plus South Brisbane suburbs Rochedale, Rochedale South, Eight Mile Plains, Wishart, Mansfield, Sunnybank, Sunnybank Hills, Runcorn, Kuraby, Underwood and Slacks Creek, and nearby Logan and northern Gold Coast suburbs."
+    "Eagleby, Beenleigh, Bethania, Edens Landing, Holmview, Mount Warren Park, Windaroo, Bannockburn, Bahrs Scrub, "
+    "Loganholme, Tanah Merah, Shailer Park, Daisy Hill, Cornubia, Carbrook, Logan Central, Woodridge, Kingston, "
+    "Loganlea, Meadowbrook, Waterford, Marsden, Slacks Creek, Underwood, Springwood, Browns Plains, Crestmead, "
+    "Regents Park, Berrinba, Heritage Park, Hillcrest, Boronia Heights, Park Ridge and Logan Reserve, "
+    "plus South Brisbane suburbs Rochedale, Rochedale South, Eight Mile Plains, Wishart, Mansfield, Sunnybank, "
+    "Sunnybank Hills, Runcorn and Kuraby, northern Gold Coast suburbs Yatala, Ormeau and Coomera, "
+    "and nearby Logan suburbs."
 )
 
 # Homepage and services index use this order (conversion first, then trade and property leads).
@@ -300,7 +349,7 @@ SERVICES = [
             ),
             (
                 "Which suburbs do you cover for ceiling repairs?",
-                "I am based in Eagleby and repair ceilings across Logan and South Brisbane, including Beenleigh, Loganholme, Bethania, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Logan Reserve and Browns Plains, plus Rochedale, Wishart, Sunnybank and nearby suburbs.",
+                "I am based in Eagleby and repair ceilings across Logan and South Brisbane, including Beenleigh, Bethania, Edens Landing, Holmview, Loganholme, Tanah Merah, Waterford, Loganlea, Meadowbrook, Marsden, Logan Central, Woodridge, Kingston, Slacks Creek, Underwood, Springwood, Shailer Park, Daisy Hill, Browns Plains, Crestmead and Logan Reserve, plus Rochedale, Eight Mile Plains, Wishart, Sunnybank and nearby suburbs.",
             ),
         ],
         "body": """
@@ -316,7 +365,8 @@ SERVICES = [
 <h2>Storm-damaged ceilings</h2>
 <p>Storms can damage a ceiling through a roof leak or broken roof tiles. Once the roof is repaired and the ceiling is dry, I cut out and replace the damaged plasterboard and cornice, then set and sand it ready for paint. Roof repairs stay with a roofer.</p>
 <h2>Ceiling repairs around Logan</h2>
-<p>I am based in Eagleby and repair water-damaged and sagging ceilings across Logan and South Brisbane, including Beenleigh, Loganholme, Bethania, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Logan Reserve and Browns Plains, plus Rochedale, Wishart, Sunnybank and nearby suburbs. The full list is on the <a href="../../areas/">areas</a> page.</p>
+<p>I am based in Eagleby and repair water-damaged and sagging ceilings across Logan and South Brisbane, including Beenleigh, Bethania, Edens Landing, Holmview, Loganholme, Tanah Merah, Waterford, Loganlea, Meadowbrook, Marsden, Logan Central, Woodridge, Kingston, Slacks Creek, Underwood, Springwood, Shailer Park, Daisy Hill, Browns Plains, Crestmead and Logan Reserve, plus Rochedale, Eight Mile Plains, Wishart, Sunnybank and nearby suburbs. The full list is on the <a href="../../areas/">areas</a> page.</p>
+<p>Local pages: <a href="../../areas/eagleby/">ceiling and wall repairs in Eagleby</a> &middot; <a href="../../areas/beenleigh/">Beenleigh</a> &middot; <a href="../../areas/loganholme/">Loganholme</a> &middot; <a href="../../areas/springwood/">Springwood</a> &middot; <a href="../../areas/woodridge/">Woodridge</a></p>
 <h2>Insurance quotes and invoices</h2>
 <p>I can send a written quote from photos and work on invoice for an insurance claim. I do not decide, and I cannot promise, that the insurer will pay — that stays with your insurer and your policy. There is no published price for a water-damaged ceiling, because the size of the damaged area changes the job. A small hole in a wall starts from $350, materials included, as a guide for smaller work. For a water stain or a sagging ceiling, text 2–3 photos, your suburb, and a note on whether the leak has already been fixed, to 0405 844 343.</p>
 """,
@@ -823,23 +873,314 @@ def service_index() -> str:
     )
 
 
+SUBURB_PAGES = [
+    {
+        "slug": "eagleby",
+        "name": "Eagleby",
+        "title": "Plasterer in Eagleby, QLD | Logan Plaster Repairs",
+        "description": "Plasterer based in Eagleby, QLD: holes, dents and cracks in walls and ceilings, water-damaged ceilings and cornice repair. Small hole from $350. Call 0405 844 343.",
+        "og": "Plasterer based in Eagleby, QLD. Text photos for a free quote: 0405 844 343.",
+        "h1": "Plasterer in Eagleby, QLD",
+        "photo": {
+            "src": "wall-sanding-work.jpg",
+            "alt": "Nick sanding a plastered wall section on a ladder, wearing a respirator",
+            "caption": "Sanding a plastered section so it is even and ready for paint.",
+            "w": 750,
+            "h": 1000,
+        },
+        "body": """
+<p>Logan Plaster Repairs is based right here in Eagleby, so a repair in Eagleby is a short trip for me. You deal with me, Nick, from the first photo to the finished job. I patch holes, dents and cracks in plasterboard walls and ceilings, repair water-damaged and sagging ceilings once the leak is fixed, and fix or replace cornice. Every repair is set and sanded, ready for paint.</p>
+<h2>Plaster repairs I do in Eagleby homes</h2>
+<ul>
+<li>Holes in walls from door handles, furniture and accidents, plus dents and cracks. See <a href="../../services/plaster-patching/">plaster patching and hole in wall repair</a>.</li>
+<li>Holes left by electricians, plumbers and aircon installers, and <a href="../../services/inspection-holes/">inspection holes</a> after building and pest inspections.</li>
+<li><a href="../../services/ceiling-water-damage/">Water-damaged and sagging ceilings</a>, including ceilings that have dropped because the glue holding the sheets to the timber has failed, and <a href="../../services/water-damage/">water-damaged walls</a>.</li>
+<li>Cracked, loose or damaged <a href="../../services/cornice-and-kitchen-bulkheads/">cornice</a>, and cornice on new bulkheads.</li>
+<li><a href="../../services/end-of-lease-and-pre-sale/">End of lease and pre-sale repairs</a> for tenants, landlords, property managers and owners getting ready to sell.</li>
+</ul>
+<h2>Price and quote</h2>
+<p>Small hole in a wall from $350, materials included. Other jobs are quoted from photos: text 2&ndash;3 photos (one close-up and one from further back), your suburb and a short description to 0405 844 343. I send a price back by text, usually the same evening. Straightforward patches can often be booked in the same week when the diary allows.</p>
+<h2>Nearby suburbs</h2>
+<p>From Eagleby I also work in <a href="../beenleigh/">Beenleigh</a>, Bethania, Edens Landing, Holmview, Mount Warren Park, Windaroo, Bannockburn and Bahrs Scrub, and across Logan. The full list is on the <a href="../">areas</a> page.</p>
+""",
+        "cases": [
+            ("wall-patch-repair-logan-reserve", "Wall patch repair in Logan Reserve (all 5 stages)"),
+            ("plaster-repair-wishart", "Plasterboard wall repair after plumbing work in Wishart (all 5 stages)"),
+        ],
+        "faqs": [
+            ("Are you based in Eagleby?", "Yes. Logan Plaster Repairs is based in Eagleby, QLD 4207, and I work across Logan and South Brisbane."),
+            ("How much does it cost to fix a small hole in a wall in Eagleby?", "A small hole in a wall starts from $350, materials included. For other jobs, text photos to 0405 844 343 and I will send a price back by text."),
+            ("Can you repair a sagging ceiling in Eagleby?", "Yes. Once any leak is fixed, I check whether the sheets can be fixed back or need replacing, and I can replace cornice that has come away. Send photos of the sagging area first."),
+            ("Do you paint after the repair?", "Need painting after the repair? I can pass on the number of a local painter I trust."),
+        ],
+    },
+    {
+        "slug": "beenleigh",
+        "name": "Beenleigh",
+        "title": "Plasterer in Beenleigh for wall and ceiling repairs | Logan Plaster Repairs",
+        "description": "Plaster repairs in Beenleigh, QLD: holes, dents and cracks in walls, water-damaged ceilings, cornice and end of lease repairs. Small hole from $350. Call 0405 844 343.",
+        "og": "Plasterer for wall and ceiling repairs in Beenleigh, QLD. Text photos: 0405 844 343.",
+        "h1": "Plasterer in Beenleigh, QLD",
+        "photo": {
+            "src": "ceiling-patch-after.jpg",
+            "alt": "A plasterboard ceiling patch set and sanded smooth",
+            "caption": "A ceiling patch set and sanded, ready for paint.",
+            "w": 750,
+            "h": 1000,
+        },
+        "body": """
+<p>Beenleigh is right next to Eagleby, where I am based, so it is one of the easiest suburbs for me to get to. I repair plasterboard walls and ceilings in Beenleigh houses, townhouses and rental properties: holes, dents and cracks, patches after other trades, water-damaged ceilings and cornice. You deal with me, Nick, and the repair is left set and sanded, ready for paint.</p>
+<h2>Common plaster repairs in Beenleigh</h2>
+<ul>
+<li>Door handle holes, dents and cracks in walls and ceilings. See <a href="../../services/plaster-patching/">plaster patching</a>.</li>
+<li>Ceilings with water stains, soft patches or sagging, repaired after the leak is fixed. See <a href="../../services/ceiling-water-damage/">water-damaged and sagging ceilings</a>.</li>
+<li>Holes cut for downlights, power points, pipes and aircon lines. See <a href="../../services/after-electricians-plumbers-aircon/">patching after electricians, plumbers and aircon</a>.</li>
+<li>Walls and ceilings before a lease ends or a sale. See <a href="../../services/end-of-lease-and-pre-sale/">end of lease and pre-sale repairs</a>.</li>
+<li>Small non-load-bearing wall sections damaged by termites or rot, repaired after treatment. See <a href="../../services/termite-and-rotten-stud-repair/">termite and rotten stud repair</a>.</li>
+</ul>
+<h2>Price and quote</h2>
+<p>Small hole in a wall from $350, materials included. For anything else, text 2&ndash;3 photos, your suburb and a short description to 0405 844 343, and I send a price back by text, usually the same evening.</p>
+<h2>Nearby suburbs</h2>
+<p>Near Beenleigh I also work in <a href="../eagleby/">Eagleby</a>, Bethania, Edens Landing, Holmview, Mount Warren Park, Windaroo, Bannockburn and Bahrs Scrub, and in <a href="../loganholme/">Loganholme</a>. The full list is on the <a href="../">areas</a> page.</p>
+""",
+        "cases": [
+            ("wall-patch-repair-logan-reserve", "Wall patch repair in Logan Reserve (all 5 stages)"),
+            ("patch-and-paint-loganholme", "Patch and paint repair in Loganholme (all 5 stages)"),
+        ],
+        "faqs": [
+            ("Do you come to Beenleigh?", "Yes. I am based in Eagleby, next to Beenleigh, and Beenleigh is one of the suburbs I cover."),
+            ("How much is a plaster repair in Beenleigh?", "A small hole in a wall starts from $350, materials included. Other jobs are quoted from photos sent to 0405 844 343."),
+            ("Can you fix holes before a rental inspection or sale in Beenleigh?", "Yes. I patch holes, dents and cracks in walls and ceilings and leave them set and sanded, ready for paint."),
+            ("Can you give a quote for an insurance claim?", "Yes. I can send a written quote from photos and work on invoice for an insurance claim. The insurer decides whether a claim is covered."),
+        ],
+    },
+    {
+        "slug": "loganholme",
+        "name": "Loganholme",
+        "title": "Plasterer in Loganholme, QLD | Wall and ceiling repairs",
+        "description": "Plasterer in Loganholme, QLD: wall patching, holes and cracks, water-damaged ceilings and cornice. See a real Loganholme wall repair in 5 stages. From $350. Call 0405 844 343.",
+        "og": "Plasterer in Loganholme, QLD, with a real Loganholme wall repair shown in 5 stages. Text photos: 0405 844 343.",
+        "h1": "Plasterer in Loganholme, QLD",
+        "photo": {
+            "src": "patch-and-paint-loganholme-sanded.webp",
+            "alt": "A patched plasterboard wall in Loganholme sanded smooth, before painting",
+            "caption": "A wall patch in Loganholme, sanded smooth.",
+            "w": 900,
+            "h": 1200,
+        },
+        "body": """
+<p>I repair plasterboard walls and ceilings in Loganholme, a short drive north of Eagleby, where I am based. One recent job was a damaged section of plasterboard wall in a Loganholme home: I cut out the damaged section, fitted a new plasterboard patch, set it and sanded it smooth. You can see all 5 stages in the <a href="../../projects/patch-and-paint-loganholme/">Loganholme wall repair case study</a>.</p>
+<h2>Plaster repairs I do in Loganholme</h2>
+<ul>
+<li>Damaged sections of wall, like the Loganholme job above, plus holes, dents and cracks. See <a href="../../services/plaster-patching/">plaster patching</a>.</li>
+<li>Water-stained or sagging ceilings and water-damaged walls, once the leak is fixed. See <a href="../../services/ceiling-water-damage/">water-damaged and sagging ceilings</a> and <a href="../../services/water-damage/">water damage wall repair</a>.</li>
+<li>Cornice that is cracked, loose or damaged. See <a href="../../services/cornice-and-kitchen-bulkheads/">cornice and kitchen bulkheads</a>.</li>
+<li>Old doorways closed up, and new doorways and openings. See <a href="../../services/new-doorways/">new doorways and old openings</a>.</li>
+<li>Holes left after inspections, and repairs before the end of a lease or a sale.</li>
+</ul>
+<h2>Price and quote</h2>
+<p>Small hole in a wall from $350, materials included. Other jobs are quoted from photos: text 2&ndash;3 photos, your suburb and a short description to 0405 844 343. I reply by text, usually the same evening.</p>
+<h2>Nearby suburbs</h2>
+<p>Near Loganholme I also work in Tanah Merah, Shailer Park, Daisy Hill, Cornubia and Carbrook, and in <a href="../beenleigh/">Beenleigh</a> and <a href="../eagleby/">Eagleby</a>. The full list is on the <a href="../">areas</a> page.</p>
+""",
+        "cases": [
+            ("patch-and-paint-loganholme", "Patch and paint repair in Loganholme (all 5 stages)"),
+            ("wall-patch-repair-logan-reserve", "Wall patch repair in Logan Reserve (all 5 stages)"),
+        ],
+        "faqs": [
+            ("Have you done plaster repairs in Loganholme?", "Yes. A recent job was a damaged section of plasterboard wall in a Loganholme home, shown in 5 stages on this website."),
+            ("How much does a wall patch cost in Loganholme?", "A small hole in a wall starts from $350, materials included. Larger patches and other jobs are quoted from photos sent to 0405 844 343."),
+            ("Can you repair a water-damaged ceiling in Loganholme?", "Yes, once the leak is fixed. I cut out the damaged plasterboard, fit a new sheet, and set and sand the ceiling ready for paint."),
+            ("Do you paint after the repair?", "Need painting after the repair? I can pass on the number of a local painter I trust."),
+        ],
+    },
+    {
+        "slug": "springwood",
+        "name": "Springwood",
+        "title": "Plasterer in Springwood, Logan | Logan Plaster Repairs",
+        "description": "Plaster repairs in Springwood, QLD: holes, dents and cracks, patches after trades, water-damaged ceilings, cornice and pre-sale repairs. Small hole from $350. Call 0405 844 343.",
+        "og": "Plasterer for wall and ceiling repairs in Springwood, Logan. Text photos: 0405 844 343.",
+        "h1": "Plasterer in Springwood, QLD",
+        "photo": {
+            "src": "plasterboard-wall-repair-wishart-sheeting.webp",
+            "alt": "New gyprock screwed to the studs to close a cut-out in a plasterboard wall",
+            "caption": "New gyprock screwed to the studs to close a cut-out in a wall.",
+            "w": 900,
+            "h": 1200,
+        },
+        "body": """
+<p>I take plaster repair jobs in Springwood, in northern Logan, from my base in Eagleby. Springwood has plenty of established houses, townhouses and units, and the jobs I get asked about are usually holes and cracks in walls, patches after plumbers or electricians, and ceilings with water stains. You deal with me, Nick, and I leave the repair set and sanded, ready for paint.</p>
+<h2>Plaster repairs I do in Springwood</h2>
+<ul>
+<li>Holes, dents and cracks in walls and ceilings, including door handle holes. See <a href="../../services/plaster-patching/">plaster patching</a>.</li>
+<li>Cut-outs made to reach pipes or wiring, like the <a href="../../projects/plaster-repair-wishart/">Wishart wall repair after plumbing work</a>. See <a href="../../services/after-electricians-plumbers-aircon/">patching after electricians, plumbers and aircon</a>.</li>
+<li>Water-damaged and sagging ceilings, after the leak is fixed. See <a href="../../services/ceiling-water-damage/">water-damaged and sagging ceilings</a>.</li>
+<li>Repairs before a sale or at the end of a lease, for owners, agents and property managers. See <a href="../../services/end-of-lease-and-pre-sale/">end of lease and pre-sale repairs</a>.</li>
+<li>Cornice repair and replacement, and kitchen bulkheads. See <a href="../../services/cornice-and-kitchen-bulkheads/">cornice and kitchen bulkheads</a>.</li>
+</ul>
+<h2>Price and quote</h2>
+<p>Small hole in a wall from $350, materials included. For other jobs, text 2&ndash;3 photos, your suburb and a short description to 0405 844 343, and I send a price back by text, usually the same evening.</p>
+<h2>Nearby suburbs</h2>
+<p>Near Springwood I also work in Slacks Creek, Underwood, Shailer Park, Daisy Hill and Logan Central, in <a href="../woodridge/">Woodridge</a>, and in South Brisbane suburbs such as Rochedale South, Eight Mile Plains and <a href="../../projects/plaster-repair-wishart/">Wishart</a>. The full list is on the <a href="../">areas</a> page.</p>
+""",
+        "cases": [
+            ("plaster-repair-wishart", "Plasterboard wall repair after plumbing work in Wishart (all 5 stages)"),
+            ("wall-patch-repair-logan-reserve", "Wall patch repair in Logan Reserve (all 5 stages)"),
+        ],
+        "faqs": [
+            ("Do you work in Springwood?", "Yes. I am based in Eagleby and take plaster repair jobs in Springwood and nearby northern Logan and South Brisbane suburbs."),
+            ("How much does a plaster repair cost in Springwood?", "A small hole in a wall starts from $350, materials included. Other jobs are quoted from photos sent to 0405 844 343."),
+            ("Can you patch a wall after a plumber or electrician?", "Yes. I close cut-outs and holes left for pipes, wiring, downlights and power points, then set and sand them ready for paint."),
+            ("Do you do same-day urgent call-outs?", "No same-day urgent call-outs. Send photos and you will get a reply, usually the same evening."),
+        ],
+    },
+    {
+        "slug": "woodridge",
+        "name": "Woodridge",
+        "title": "Plasterer in Woodridge, QLD | Ceiling and wall repairs",
+        "description": "Plasterer in Woodridge, QLD: sagging ceilings, cracked ceiling joints, holes and cracks in walls, and cornice repair. Small hole from $350. Call 0405 844 343.",
+        "og": "Plasterer for sagging ceilings and wall repairs in Woodridge, QLD. Text photos: 0405 844 343.",
+        "h1": "Plasterer in Woodridge, QLD",
+        "photo": {
+            "src": "living-room-ceiling-resheeted.jpg",
+            "alt": "A living room ceiling resheeted with new plasterboard and set at the joints and screws",
+            "caption": "A living room ceiling resheeted and set, the usual finish after damaged sheets are replaced.",
+            "w": 912,
+            "h": 1200,
+        },
+        "body": """
+<p>I repair plasterboard ceilings and walls in Woodridge, in central Logan, from my base in Eagleby. If a building inspection has noted a sagging ceiling, cracked ceiling joints or popped nails, send me the report and photos. I can look at the ceilings in person and tell you what I see before you decide on the repair.</p>
+<h2>Sagging ceilings and cracked ceiling joints</h2>
+<p>Older plasterboard ceilings were often glued to the underside of the ceiling joists or roof trusses, and over time that glue can fail, so the sheet drops away from the timber. When a ceiling sags, the joints between sheets can become more visible, and popped nails can show at the fixing points. If the sheets are still sound, they may be able to be fixed back with screws and the joints set again. If they are soft, broken or will not hold, the sheets are replaced. Cornice that has cracked or pulled away from the wall is replaced as well. More detail is on the <a href="../../services/ceiling-water-damage/">water-damaged and sagging ceilings</a> page.</p>
+<p>If a ceiling is visibly sagging or bulging, keep people out from under it and send photos first.</p>
+<h2>Other plaster repairs in Woodridge</h2>
+<ul>
+<li>Holes, dents and cracks in walls and ceilings. See <a href="../../services/plaster-patching/">plaster patching</a>.</li>
+<li>Water-stained ceilings and walls, once the leak is fixed. See <a href="../../services/water-damage/">water damage wall repair</a>.</li>
+<li>Holes left by inspectors. See <a href="../../services/inspection-holes/">inspection holes</a>.</li>
+<li>Repairs before a sale or at the end of a lease. See <a href="../../services/end-of-lease-and-pre-sale/">end of lease and pre-sale repairs</a>.</li>
+</ul>
+<h2>Price and quote</h2>
+<p>Small hole in a wall from $350, materials included. Ceiling repairs are quoted from photos, or after a look at the ceilings, because the size and condition of the area changes the job. Text 2&ndash;3 photos, your suburb and a short description to 0405 844 343.</p>
+<h2>Nearby suburbs</h2>
+<p>Near Woodridge I also work in Logan Central, Kingston, Loganlea, Meadowbrook, Marsden and Waterford, and in <a href="../springwood/">Springwood</a> and <a href="../eagleby/">Eagleby</a>. The full list is on the <a href="../">areas</a> page.</p>
+""",
+        "cases": [
+            ("wall-patch-repair-logan-reserve", "Wall patch repair in Logan Reserve (all 5 stages)"),
+            ("plaster-repair-wishart", "Plasterboard wall repair after plumbing work in Wishart (all 5 stages)"),
+        ],
+        "faqs": [
+            ("Can you look at a sagging ceiling in Woodridge before quoting?", "Yes. Send the photos and any inspection report to 0405 844 343, and I can arrange to look at the ceilings in person before you decide on the repair."),
+            ("Can a sagging ceiling be fixed without replacing the sheets?", "Sometimes. If the sheets are still sound, they may be able to be fixed back with screws and the joints set again. If they are soft, broken or will not hold, they are replaced."),
+            ("Why do ceiling joints become more visible?", "When a ceiling sheet sags away from the timber, the joints between sheets can show more. I check the cause and whether the joints can be set again or the sheets need replacing."),
+            ("How much does a plaster repair cost in Woodridge?", "A small hole in a wall starts from $350, materials included. Ceiling repairs are quoted from photos or after a look at the ceilings."),
+        ],
+    },
+]
+
+
+def suburb_links_html(prefix: str) -> str:
+    cards = "\n".join(
+        f'<a class="svccard" href="{prefix}{s["slug"]}/"><h3>{s["name"]}</h3><p>Plaster repairs in {s["name"]}</p></a>'
+        for s in SUBURB_PAGES
+    )
+    return f'<div class="svcgrid">\n{cards}\n</div>'
+
+
+def breadcrumb_ld(items: list) -> dict:
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": name, "item": url}
+            for i, (name, url) in enumerate(items)
+        ],
+    }
+
+
+def suburb_service_ld(s: dict, page_url: str) -> dict:
+    return {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": f"Plaster repairs in {s['name']}, QLD",
+        "serviceType": "Plaster repair",
+        "provider": {"@id": f"{SITE}/#business"},
+        "areaServed": {"@type": "Place", "name": f"{s['name']}, QLD"},
+        "url": page_url,
+        "description": s["description"],
+    }
+
+
+def suburb_page(s: dict) -> str:
+    path = f"/areas/{s['slug']}/"
+    url = SITE + path
+    cases = "\n".join(
+        f'<p class="recentexample">Recent example: <a href="../../projects/{slug}/">{label} &rarr;</a></p>'
+        for slug, label in s["cases"]
+    )
+    others = " &middot; ".join(
+        f'<a href="../{o["slug"]}/">{o["name"]}</a>' for o in SUBURB_PAGES if o["slug"] != s["slug"]
+    )
+    inner = (
+        s["body"].strip("\n")
+        + "\n<h2>Recent work</h2>\n"
+        + cases
+        + f"\n<p>{PAINT_LINE}</p>\n"
+        + "<h2>Questions</h2>\n"
+        + faq_html(s["faqs"])
+        + f'\n<p>Other local pages: {others} &middot; <a href="../">All suburbs</a> &middot; <a href="../../services/">All services</a></p>'
+    )
+    crumbs = f'<p class="crumbs"><a href="../../">Home</a> &rsaquo; <a href="../">Areas</a> &rsaquo; {s["name"]}</p>\n'
+    return page(
+        path,
+        s["title"],
+        s["description"],
+        s["og"],
+        2,
+        crumbs,
+        s["h1"],
+        inner,
+        [
+            business_ld(url),
+            suburb_service_ld(s, url),
+            faq_ld(s["faqs"]),
+            breadcrumb_ld([("Home", SITE + "/"), ("Areas", SITE + "/areas/"), (s["name"], url)]),
+        ],
+        photos=[s["photo"]],
+    )
+
+
 def areas_page() -> str:
     url = SITE + "/areas/"
-    names = [n.replace(", QLD", "") for n in AREA_SERVED if n != "South Brisbane, QLD"]
-    listed = ", ".join(names[:-1]) + " and " + names[-1]
     svc_links = " &middot; ".join(
         f'<a href="../services/{s["slug"]}/">{s["nav"]}</a>' for s in SERVICES
     )
+    groups = []
+    for heading, names in AREA_GROUPS:
+        items = []
+        for n in names:
+            slug = n.lower().replace(" ", "-")
+            if any(s["slug"] == slug for s in SUBURB_PAGES):
+                items.append(f'<li><a href="{slug}/">{n}</a></li>')
+            else:
+                items.append(f"<li>{n}</li>")
+        groups.append(f"<h3>{heading}</h3>\n<ul>\n" + "\n".join(items) + "\n</ul>")
+    groups_html = "\n".join(groups)
     inner = f"""<p>Looking for a plasterer near you in Logan or South Brisbane? Logan Plaster Repairs is based in Eagleby, south of Brisbane. I take jobs across Logan, South Brisbane and nearby northern Gold Coast suburbs, including Loganholme. You deal with me, Nick, and the work is the same wherever it is: plastering, then set and sanded.</p>
-<p>Suburbs I cover: {listed}. I also take nearby Logan and northern Gold Coast jobs when they are a sensible drive from Eagleby.</p>
 <p>{PRICE} Other jobs: free quote from photos, sent to {PHONE_SHOW}.</p>
+<h2>Local pages</h2>
+<p>These pages have more about plaster repairs in each suburb, with recent work and answers to common questions.</p>
+{suburb_links_html("")}
+<h2>Suburbs I cover</h2>
+{groups_html}
+<p>I also take nearby Logan and northern Gold Coast jobs when they are a sensible drive from Eagleby. If your suburb is not listed, text me and ask.</p>
 <p>Services: {svc_links}</p>
 """
     crumbs = '<p class="crumbs"><a href="../">Home</a> &rsaquo; Areas</p>\n'
     return page(
         "/areas/",
         "Plasterer in Logan and South Brisbane suburbs | Logan Plaster Repairs",
-        "Plasterer in Logan and South Brisbane, based in Eagleby, covering Beenleigh, Springwood, Browns Plains, Rochedale, Wishart, Sunnybank and nearby suburbs. Call 0405 844 343.",
+        "Plasterer in Logan and South Brisbane, based in Eagleby, covering Beenleigh, Loganholme, Woodridge, Springwood, Browns Plains, Wishart, Sunnybank and nearby suburbs. Call 0405 844 343.",
         "Plasterer in Logan and South Brisbane suburbs, based in Eagleby. Text photos: 0405 844 343.",
         1,
         crumbs,
@@ -875,11 +1216,18 @@ SITEMAP_LASTMOD = {
     "/services/": "2026-12-30",
     "/services/ceiling-water-damage/": "2026-12-30",
     "/llms.txt": "2026-12-30",
+    "/areas/": "2026-12-30",
+    "/faq/": "2026-12-30",
+    "/areas/eagleby/": "2026-12-30",
+    "/areas/beenleigh/": "2026-12-30",
+    "/areas/loganholme/": "2026-12-30",
+    "/areas/springwood/": "2026-12-30",
+    "/areas/woodridge/": "2026-12-30",
 }
 
 
 def write_sitemap() -> None:
-    paths = ["/", "/services/"] + [f"/services/{s['slug']}/" for s in SERVICES] + ["/areas/", "/faq/", "/projects/plaster-repair-wishart/", "/projects/wall-patch-repair-logan-reserve/", "/projects/patch-and-paint-loganholme/", "/llms.txt"]
+    paths = ["/", "/services/"] + [f"/services/{s['slug']}/" for s in SERVICES] + ["/areas/"] + [f"/areas/{s['slug']}/" for s in SUBURB_PAGES] + ["/faq/", "/projects/plaster-repair-wishart/", "/projects/wall-patch-repair-logan-reserve/", "/projects/patch-and-paint-loganholme/", "/llms.txt"]
     rows = "\n".join(
         f"<url><loc>{SITE}{p}</loc><lastmod>{SITEMAP_LASTMOD.get(p, '2026-12-23')}</lastmod></url>"
         for p in paths
@@ -896,6 +1244,9 @@ def write_sitemap() -> None:
 def write_llms() -> None:
     page_lines = "\n".join(
         f"- {s['nav']}: {SITE}/services/{s['slug']}/" for s in SERVICES
+    )
+    suburb_lines = "\n".join(
+        f"- Plasterer in {s['name']}: {SITE}/areas/{s['slug']}/" for s in SUBURB_PAGES
     )
     content = f"""# Logan Plaster Repairs
 
@@ -971,7 +1322,7 @@ Text 2-3 photos (close-up and from further back), your suburb and a short descri
 {PAINT_LINE}
 
 ## Service area
-Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview, Bethania, Loganholme, Yatala, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Cornubia, Ormeau, Coomera, Logan Reserve and Browns Plains, plus South Brisbane suburbs Rochedale, Rochedale South, Eight Mile Plains, Wishart, Mansfield, Sunnybank, Sunnybank Hills, Runcorn, Kuraby, Underwood and Slacks Creek, and nearby Logan and northern Gold Coast suburbs, QLD, Australia.
+Eagleby (base), Beenleigh, Bethania, Edens Landing, Holmview, Mount Warren Park, Windaroo, Bannockburn, Bahrs Scrub, Loganholme, Tanah Merah, Shailer Park, Daisy Hill, Cornubia, Carbrook, Logan Central, Woodridge, Kingston, Loganlea, Meadowbrook, Waterford, Marsden, Slacks Creek, Underwood, Springwood, Browns Plains, Crestmead, Regents Park, Berrinba, Heritage Park, Hillcrest, Boronia Heights, Park Ridge and Logan Reserve, plus South Brisbane suburbs Rochedale, Rochedale South, Eight Mile Plains, Wishart, Mansfield, Sunnybank, Sunnybank Hills, Runcorn and Kuraby, northern Gold Coast suburbs Yatala, Ormeau and Coomera, and nearby Logan suburbs, QLD, Australia.
 
 ## Business details
 - ABN 41 672 072 518
@@ -983,7 +1334,8 @@ Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview,
 - Home: {SITE}/
 - Services: {SITE}/services/
 {page_lines}
-- Areas (one list of suburbs): {SITE}/areas/
+- Areas (suburbs grouped by area): {SITE}/areas/
+{suburb_lines}
 - Questions and prices: {SITE}/faq/
 
 ## Contact
@@ -1015,6 +1367,8 @@ def main() -> None:
     cleanup_removed_services()
     write("services/index.html", service_index())
     write("areas/index.html", areas_page())
+    for s in SUBURB_PAGES:
+        write(f"areas/{s['slug']}/index.html", suburb_page(s))
     write("faq/index.html", faq_page())
     for s in SERVICES:
         url = f"{SITE}/services/{s['slug']}/"

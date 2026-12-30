@@ -72,7 +72,7 @@ Text 2-3 photos (close-up and from further back), your suburb and a short descri
 Need painting after the repair? I can pass on the number of a local painter I trust.
 
 ## Service area
-Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview, Bethania, Loganholme, Yatala, Waterford, Loganlea, Marsden, Logan Central, Springwood, Shailer Park, Daisy Hill, Cornubia, Ormeau, Coomera, Logan Reserve and Browns Plains, plus South Brisbane suburbs Rochedale, Rochedale South, Eight Mile Plains, Wishart, Mansfield, Sunnybank, Sunnybank Hills, Runcorn, Kuraby, Underwood and Slacks Creek, and nearby Logan and northern Gold Coast suburbs, QLD, Australia.
+Eagleby (base), Beenleigh, Bethania, Edens Landing, Holmview, Mount Warren Park, Windaroo, Bannockburn, Bahrs Scrub, Loganholme, Tanah Merah, Shailer Park, Daisy Hill, Cornubia, Carbrook, Logan Central, Woodridge, Kingston, Loganlea, Meadowbrook, Waterford, Marsden, Slacks Creek, Underwood, Springwood, Browns Plains, Crestmead, Regents Park, Berrinba, Heritage Park, Hillcrest, Boronia Heights, Park Ridge and Logan Reserve, plus South Brisbane suburbs Rochedale, Rochedale South, Eight Mile Plains, Wishart, Mansfield, Sunnybank, Sunnybank Hills, Runcorn and Kuraby, northern Gold Coast suburbs Yatala, Ormeau and Coomera, and nearby Logan suburbs, QLD, Australia.
 
 ## Business details
 - ABN 41 672 072 518
@@ -92,7 +92,12 @@ Eagleby (base), Beenleigh, Mount Warren Park, Windaroo, Edens Landing, Holmview,
 - Cornice and kitchen bulkheads: https://nickau2020.github.io/logan-plaster/services/cornice-and-kitchen-bulkheads/
 - New doorways and old openings: https://nickau2020.github.io/logan-plaster/services/new-doorways/
 - Termite and rotten stud repair: https://nickau2020.github.io/logan-plaster/services/termite-and-rotten-stud-repair/
-- Areas (one list of suburbs): https://nickau2020.github.io/logan-plaster/areas/
+- Areas (suburbs grouped by area): https://nickau2020.github.io/logan-plaster/areas/
+- Plasterer in Eagleby: https://nickau2020.github.io/logan-plaster/areas/eagleby/
+- Plasterer in Beenleigh: https://nickau2020.github.io/logan-plaster/areas/beenleigh/
+- Plasterer in Loganholme: https://nickau2020.github.io/logan-plaster/areas/loganholme/
+- Plasterer in Springwood: https://nickau2020.github.io/logan-plaster/areas/springwood/
+- Plasterer in Woodridge: https://nickau2020.github.io/logan-plaster/areas/woodridge/
 - Questions and prices: https://nickau2020.github.io/logan-plaster/faq/
 
 ## Contact
