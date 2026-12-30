@@ -1236,6 +1236,7 @@ def faq_page() -> str:
 
 
 SITEMAP_LASTMOD = {
+    "/projects/wall-ceiling-repair-after-wardrobe-removal/": "2026-12-31",
     "/services/water-damage/": "2026-12-31",
     "/services/termite-and-rotten-stud-repair/": "2026-12-31",
     "/services/new-doorways/": "2026-12-31",
@@ -1259,7 +1260,7 @@ SITEMAP_LASTMOD = {
 
 
 def write_sitemap() -> None:
-    paths = ["/", "/services/"] + [f"/services/{s['slug']}/" for s in SERVICES] + ["/areas/"] + [f"/areas/{s['slug']}/" for s in SUBURB_PAGES] + ["/faq/", "/projects/plaster-repair-wishart/", "/projects/wall-patch-repair-logan-reserve/", "/projects/patch-and-paint-loganholme/", "/llms.txt"]
+    paths = ["/", "/services/"] + [f"/services/{s['slug']}/" for s in SERVICES] + ["/areas/"] + [f"/areas/{s['slug']}/" for s in SUBURB_PAGES] + ["/faq/", "/projects/plaster-repair-wishart/", "/projects/wall-patch-repair-logan-reserve/", "/projects/patch-and-paint-loganholme/", "/projects/wall-ceiling-repair-after-wardrobe-removal/", "/llms.txt"]
     rows = "\n".join(
         f"<url><loc>{SITE}{p}</loc><lastmod>{SITEMAP_LASTMOD.get(p, '2026-12-23')}</lastmod></url>"
         for p in paths
