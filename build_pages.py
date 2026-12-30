@@ -167,6 +167,24 @@ SERVICES = [
                 "duration": "PT28S",
             },
         },
+        "extra_videos": [
+            {
+                "src": "wardrobe-removal-plaster-repair.mp4",
+                "poster": "wardrobe-removal-plaster-repair.jpg",
+                "caption": "Gyprock wall repair after built in wardrobe removal: new plasterboard on the wall and ceiling, top coat, sanding and the painted finish — 18 s.",
+                "title": "Plaster and Gyprock wall repair after built in wardrobe removal: wall and ceiling repairs (18 s video)",
+                "narrow": True,
+                "w": 720,
+                "h": 1280,
+                "sound": True,
+                "ld": {
+                    "name": "Gyprock repair after built in wardrobe removal: wall and ceiling repairs",
+                    "description": "18-second video of a Gyprock wall repair and Gyprock ceiling repair after built in wardrobe removal. The video shows the built-in wardrobe before removal, the exposed wall after the wardrobe was removed, new plasterboard, plaster repair with top coat, sanding and the painted finish.",
+                    "uploadDate": "2026-12-31T08:19:02+10:00",
+                    "duration": "PT18S"
+                }
+            },
+        ],
         "faqs": [
             (
                 "How much does a plaster repair cost?",
@@ -755,9 +773,10 @@ def video_block(video: dict | None, depth: int) -> str:
     p = "../" * depth
     title = f' title="{video["title"]}" aria-label="{video["title"]}"' if video.get("title") else ""
     cls = "pagephoto pagevideo" + (" narrow" if video.get("narrow") else "")
+    sound = "" if video.get("sound") else " muted"
     return (
         f'<figure class="{cls}">'
-        f'<video controls muted playsinline preload="none" poster="{p}assets/videos/{video["poster"]}"{title} '
+        f'<video controls{sound} playsinline preload="none" poster="{p}assets/videos/{video["poster"]}"{title} '
         f'width="{video["w"]}" height="{video["h"]}">'
         f'<source src="{p}assets/videos/{video["src"]}" type="video/mp4">'
         f'</video>'
@@ -772,7 +791,7 @@ def faq_html(items: list) -> str:
     )
 
 
-def page(path: str, title: str, description: str, og: str, depth: int, crumbs: str, h1: str, inner: str, ld_objs: list, photos=None, video=None) -> str:
+def page(path: str, title: str, description: str, og: str, depth: int, crumbs: str, h1: str, inner: str, ld_objs: list, photos=None, video=None, extra_videos=None) -> str:
     url = SITE + path
     return (
         head(title, description, url, og, depth, scripts(*ld_objs))
@@ -784,6 +803,7 @@ def page(path: str, title: str, description: str, og: str, depth: int, crumbs: s
         + f"<h1>{h1}</h1>\n"
         + figures(photos or [], depth)
         + video_block(video, depth)
+        + ''.join(video_block(v, depth) for v in (extra_videos or []))
         + ctas("../" * depth)
         + "</div></div>\n"
         + f'<section><div class="w prose">\n{inner}\n</div></section>\n'
@@ -1404,9 +1424,10 @@ def main() -> None:
             crumbs,
             s["h1"],
             inner,
-            [business_ld(url), service_ld(s, url), faq_ld(faqs)] + video_ld(s.get("video")),
+            [business_ld(url), service_ld(s, url), faq_ld(faqs)] + video_ld(s.get("video")) + [ld for v in s.get("extra_videos", []) for ld in video_ld(v)],
             photos=s["photos"],
             video=s.get("video"),
+            extra_videos=s.get("extra_videos"),
         )
         write(f"services/{s['slug']}/index.html", html)
     write_sitemap()
