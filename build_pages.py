@@ -162,7 +162,7 @@ SERVICES = [
             "h": 1280,
             "ld": {
                 "name": "Wall hole patch in Logan: plaster wall repair process",
-                "description": "28-second video of a plaster wall repair in Logan: a hole in a plaster wall is cut out, a new plasterboard piece is fitted, then base coat and tape, topcoat, hand sanding and vacuum clean-up, leaving a smooth finished wall.",
+                "description": "28-second video of a plaster wall repair in Logan: a hole in a plaster wall is cut out, a new plasterboard piece is fitted, then two base coats (first with FibaFuse tape over the joints, then a second base coat), topcoat, hand sanding and vacuum clean-up, leaving a smooth finished wall.",
                 "uploadDate": "2026-12-08T17:49:58+10:00",
                 "duration": "PT28S",
             },
@@ -192,7 +192,7 @@ SERVICES = [
             ),
             (
                 "Do you patch ceilings as well as walls?",
-                "Yes. Holes, cracks and damaged sections in ceilings are cut back, patched or have a new piece of plasterboard fitted, then set and sanded. If the ceiling is water-stained or sagging, that is a different job — see the water-damaged ceiling page.",
+                "Yes. Holes, cracks and damaged sections in ceilings are cut back, patched or have a new piece of plasterboard fitted. Then I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand. If the ceiling is water-stained or sagging, that is a different job — see the water-damaged ceiling page.",
             ),
             (
                 "How do I get a plaster repair quote?",
@@ -204,7 +204,7 @@ SERVICES = [
 <h2>How much does a plaster repair cost?</h2>
 <p>A small hole in a wall starts from $350, materials included. Several holes, a larger cut-out or a ceiling patch are quoted from photos — I do not publish one price for those, because the size of the damage changes the work. Text 2–3 photos, your suburb and a short description to 0405 844 343 and I will send a quote by text, usually the same evening. If the job is a straightforward patch, I can often book it in the same week when the diary allows. I do not do same-day urgent call-outs.</p>
 <h2>How the job runs</h2>
-<p>I protect the floor, cut back to a clean edge, fit a patch or a new piece of board if the hole is large, then set the joints and sand them flush. Small jobs are welcome: one hole, a few cracks, or a list of patches around the house in one visit. For holes left by an electrician, plumber or aircon installer, or for end of lease and pre-sale work, there are separate pages so you can send the right photos first time.</p>
+<p>I protect the floor, cut back to a clean edge, fit a patch or a new piece of board if the hole is large, then apply two base coats (first with FibaFuse tape over the joints, then a second base coat). After the top coat, I sand the repair flush. Small jobs are welcome: one hole, a few cracks, or a list of patches around the house in one visit. For holes left by an electrician, plumber or aircon installer, or for end of lease and pre-sale work, there are separate pages so you can send the right photos first time.</p>
 """,
     },
     {
@@ -249,7 +249,7 @@ SERVICES = [
         "body": """
 <p>When an electrician, plumber or aircon installer has been in, they often leave a hole that still needs a plasterer: a downlight hole in the wrong place, a downlight hole cut too big, a power point opening, a cable run, a pipe hole, or an aircon pipe and bracket hole. I patch those holes in Logan for the trades themselves and for their clients.</p>
 <h2>What I patch after other trades</h2>
-<p>For a ceiling opening I cut back to a sound edge, fit a backing piece or a new section of plasterboard, then set and sand so the surface is flat. Wall pipe holes and power point cut-outs are the same idea at a smaller scale. If the trade still has to finish a fitting, tell me when you send photos so I leave the right opening.</p>
+<p>For a ceiling opening I cut back to a sound edge and fit a backing piece or a new section of plasterboard. Then I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), followed by the top coat and sanding, so the surface is flat. Wall pipe holes and power point cut-outs are the same idea at a smaller scale. If the trade still has to finish a fitting, tell me when you send photos so I leave the right opening.</p>
 <h2>Quotes, call-outs and invoices for trades</h2>
 <p>Call or text photos to 0405 844 343. I reply quickly, usually the same evening, and I can work on invoice for trades. I do not promise same-day call-outs. A small hole in a wall starts from $350, materials included. Several holes or a larger ceiling opening are quoted from the photos you send.</p>
 """,
@@ -271,7 +271,7 @@ SERVICES = [
             ),
             (
                 "Can you make the wall look even again?",
-                "Yes. I back or frame the opening if needed, sheet it, set the joints and sand so the wall or ceiling is even and ready for paint.",
+                "Yes. I back or frame the opening if needed and sheet it. Then I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand so the wall or ceiling is even and ready for paint.",
             ),
             (
                 "What should I send for a quote?",
@@ -279,7 +279,7 @@ SERVICES = [
             ),
         ],
         "body": """
-<p>Building, pest and structural inspectors sometimes cut a hole to look at the frame, the subfloor or a wet area. Once they have finished, that inspection hole still needs a plasterer. I close those openings in Logan: back or frame the patch if needed, sheet it, set the joints and sand so the wall or ceiling is even again.</p>
+<p>Building, pest and structural inspectors sometimes cut a hole to look at the frame, the subfloor or a wet area. Once they have finished, that inspection hole still needs a plasterer. I close those openings in Logan: I back or frame the patch if needed and sheet it. Then I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand so the wall or ceiling is even again.</p>
 <h2>What I do, and what I do not do</h2>
 <p>I do not carry out the inspection, and I do not treat termites or write a pest report. If an inspector has opened a wall to check for termite or rot damage and the timber then needs a small repair, that is a separate page. This page is only the hole they left behind.</p>
 <h2>How to get a quote</h2>
@@ -322,7 +322,7 @@ SERVICES = [
         "body": """
 <p>End of lease repairs and pre-sale plaster work are usually a list of small jobs: picture-hook holes, a door-handle hole, dents, or a patch after a TV or shelf came off. Real estate agents, property managers, landlords, tenants moving out and owners preparing a house for sale all use this kind of work so the walls look tidy for an exit inspection or a viewing.</p>
 <h2>Who this is for</h2>
-<p>If you manage rentals in Logan, send photos and I will send a written quote you can keep on file. If you are a tenant getting the place ready to hand back, or an owner getting a house ready to sell, the same process applies. I patch the plaster and leave it set and sanded. I do not give advice on bonds or fair wear and tear — that stays between you, the agent and the tenancy rules.</p>
+<p>If you manage rentals in Logan, send photos and I will send a written quote you can keep on file. If you are a tenant getting the place ready to hand back, or an owner getting a house ready to sell, the same process applies. I patch the plaster. For plasterboard joints, I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), followed by the top coat. Then I sand the repair, ready for paint. I do not give advice on bonds or fair wear and tear — that stays between you, the agent and the tenancy rules.</p>
 <h2>Cost and timing</h2>
 <p>A small hole in a wall starts from $350, materials included. A list of patches around the house is quoted from photos, as one visit is usually cheaper than booking each hole on its own. Text 2–3 photos, your suburb and the handover or sale date to 0405 844 343. I reply by text, usually the same evening.</p>
 """,
@@ -348,7 +348,7 @@ SERVICES = [
         "faqs": [
             (
                 "Can you patch the ceiling if the leak is still going?",
-                "No. If water is still getting in, a new sheet will fail. The leak needs to be fixed first. Then I cut out the damaged plasterboard, replace it, and set and sand it.",
+                "No. If water is still getting in, a new sheet will fail. The leak needs to be fixed first. Then I cut out the damaged plasterboard and replace it. I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand it.",
             ),
             (
                 "Will insurance cover a water-damaged ceiling?",
@@ -364,11 +364,11 @@ SERVICES = [
             ),
             (
                 "Do you repair ceilings damaged by storms?",
-                "Yes, the plasterboard part. Once the roof is repaired and the ceiling is dry, I cut out and replace the storm-damaged plasterboard and cornice, then set and sand it ready for paint. Roof repairs stay with a roofer.",
+                "Yes, the plasterboard part. Once the roof is repaired and the ceiling is dry, I cut out and replace the storm-damaged plasterboard and cornice. Then I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand it ready for paint. Roof repairs stay with a roofer.",
             ),
             (
                 "Do you replace mould-affected ceiling plasterboard?",
-                "Yes, once the leak or damp problem is fixed. I cut out and replace the mould-affected plasterboard and leave it set and sanded, ready for paint. I do not do mould remediation, mould testing or mould treatment.",
+                "Yes, once the leak or damp problem is fixed. I cut out and replace the mould-affected plasterboard, apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand it, ready for paint. I do not do mould remediation, mould testing or mould treatment.",
             ),
             (
                 "Which suburbs do you cover for ceiling repairs?",
@@ -378,7 +378,7 @@ SERVICES = [
         "body": """
 <p>A brown water stain on the ceiling, a soft or bubbling patch, or a sagging ceiling usually means the plasterboard has taken on water. This is a different job from a water-damaged wall. A wet ceiling sheet can sag under its own weight, so it usually cannot just be filled. The damaged board is cut out and a new sheet is fitted, and wet insulation above often has to come out as well. A water stain can also show through paint if the damaged board is left in place.</p>
 <h2>How the repair runs, after the leak is fixed</h2>
-<p>I only start once the leak itself has been repaired. Then I cut back to a sound edge, replace the damaged plasterboard, set the joints and sand the ceiling flat. If the ceiling is visibly sagging or bulging, keep people out of the room and send photos first so I can tell you what I see.</p>
+<p>I only start once the leak itself has been repaired. Then I cut back to a sound edge and replace the damaged plasterboard. I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand the ceiling flat. If the ceiling is visibly sagging or bulging, keep people out of the room and send photos first so I can tell you what I see.</p>
 <h2>Where the water comes from</h2>
 <p>Water usually reaches a ceiling from a roof leak, often after a storm, from a leaking pipe or bathroom upstairs, or from an air conditioning unit. I do not repair roofs, plumbing or air conditioning. Once the leak is fixed, I replace the water-damaged plasterboard and any damaged cornice, and leave the ceiling set and sanded, ready for paint.</p>
 <h2>Sagging ceilings from glue failure and popped nails</h2>
@@ -386,7 +386,7 @@ SERVICES = [
 <h2>Mould-affected ceiling plasterboard</h2>
 <p>After a leak, plasterboard can show mould. Once the leak or damp problem is fixed, I cut out and replace the mould-affected plasterboard. I do not do mould remediation, mould testing or mould treatment.</p>
 <h2>Storm-damaged ceilings</h2>
-<p>Storms can damage a ceiling through a roof leak or broken roof tiles. Once the roof is repaired and the ceiling is dry, I cut out and replace the damaged plasterboard and cornice, then set and sand it ready for paint. Roof repairs stay with a roofer.</p>
+<p>Storms can damage a ceiling through a roof leak or broken roof tiles. Once the roof is repaired and the ceiling is dry, I cut out and replace the damaged plasterboard and cornice. Then I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand it ready for paint. Roof repairs stay with a roofer.</p>
 <h2>Ceiling repairs around Logan</h2>
 <p>I am based in Eagleby and repair water-damaged and sagging ceilings across Logan and South Brisbane, including Beenleigh, Bethania, Edens Landing, Holmview, Loganholme, Tanah Merah, Waterford, Loganlea, Meadowbrook, Marsden, Logan Central, Woodridge, Kingston, Slacks Creek, Underwood, Springwood, Shailer Park, Daisy Hill, Browns Plains, Crestmead and Logan Reserve, plus Rochedale, Eight Mile Plains, Wishart, Sunnybank and nearby suburbs, as well as Redland Bay in Redland City. The full list is on the <a href="../../areas/">areas</a> page.</p>
 <p>Local pages: <a href="../../areas/eagleby/">ceiling and wall repairs in Eagleby</a> &middot; <a href="../../areas/beenleigh/">Beenleigh</a> &middot; <a href="../../areas/loganholme/">Loganholme</a> &middot; <a href="../../areas/springwood/">Springwood</a> &middot; <a href="../../areas/woodridge/">Woodridge</a></p>
@@ -416,7 +416,7 @@ SERVICES = [
 "faqs": [
             (
                 "Can you patch the wall if the leak is still going?",
-                "No. If water is still getting in, a new patch will fail. The leak needs to be fixed first. Then I cut out the damaged plasterboard, replace it, and set and sand it.",
+                "No. If water is still getting in, a new patch will fail. The leak needs to be fixed first. Then I cut out the damaged plasterboard and replace it. I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand it.",
             ),
             (
                 "Can you invoice for an insurance claim?",
@@ -428,7 +428,7 @@ SERVICES = [
             ),
         ],
         "body": """
-<p>Bubbling paint, a soft or swollen patch, or a stain on a wall after a leak or a burst pipe usually means a section of plasterboard has to come out, not just be painted over. I repair water-damaged walls in Logan once the leak itself has been fixed: the damaged board is cut back to a sound edge, a new piece is fitted, and the joints are set and sanded.</p>
+<p>Bubbling paint, a soft or swollen patch, or a stain on a wall after a leak or a burst pipe usually means a section of plasterboard has to come out, not just be painted over. I repair water-damaged walls in Logan once the leak itself has been fixed: I cut the damaged board back to a sound edge and fit a new piece. Then I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand.</p>
 <p>This page is for walls. A water-stained, soft or sagging ceiling is a different repair, because a wet ceiling sheet can sag under its own weight and usually needs a new sheet, sometimes with the insulation replaced as well. That work is on the <a href="../ceiling-water-damage/">water-damaged and sagging ceiling</a> page.</p>
 <h2>Insurance quotes and invoices</h2>
 <p>I can send a written quote from photos and work on invoice for an insurance claim. I do not decide, and I cannot promise, that the insurer will pay. There is no published price for water damage, because the size of the damaged area changes the job. A small hole in a wall starts from $350, materials included. Text 2–3 photos, your suburb, and a note on whether the leak has already been fixed, to 0405 844 343. I reply by text, usually the same evening. No same-day urgent call-outs.</p>
@@ -480,7 +480,7 @@ SERVICES = [
             ),
             (
                 "Do you build kitchen bulkheads as well as fit cornice?",
-                "Yes. I can build the timber frame, sheet it with plasterboard, fit the cornice, then set and sand the whole thing, including bulkheads over kitchens, laundries and cupboards, and bulkheads around ducts.",
+                "Yes. I can build the timber frame, sheet it with plasterboard and fit the cornice, including bulkheads over kitchens, laundries and cupboards, and bulkheads around ducts. Then I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand the whole thing.",
             ),
             (
                 "Can you match existing cornice?",
@@ -492,7 +492,7 @@ SERVICES = [
 <h2>Cornice repair cost, and how to get a quote</h2>
 <p>There is no single published cornice repair cost, and no published price to replace a longer run, because the length, the profile and whether a frame has to be built all change the work. A small hole in a wall starts from $350, materials included, as a guide for smaller plaster jobs. For cornice or a kitchen bulkhead, text photos of the room, your suburb and a short description to 0405 844 343 and I will send a quote by text, usually the same evening.</p>
 <h2>How the job runs</h2>
-<p>On a new kitchen the bulkhead is built to the cupboards, the plasterboard is sheeted, the cornice is fitted, and the joints are set and sanded so a painter can go straight over it. A short damaged length of existing cornice can often be cut out and replaced if that profile is still available.</p>
+<p>On a new kitchen the bulkhead is built to the cupboards. I sheet the plasterboard and fit the cornice, then apply two base coats (first with FibaFuse tape over the joints, then a second base coat). After the top coat, I sand so a painter can go straight over it. A short damaged length of existing cornice can often be cut out and replaced if that profile is still available.</p>
 """,
     },
     {
@@ -527,7 +527,7 @@ SERVICES = [
             ),
             (
                 "Can you close up an old doorway?",
-                "Yes. I frame the old opening, sheet it, set and sand it so the wall reads as one surface, ready for paint.",
+                "Yes. I frame the old opening and sheet it, then apply two base coats (first with FibaFuse tape over the joints, then a second base coat). I apply the top coat and sand so the wall reads as one surface, ready for paint.",
             ),
             (
                 "What photos should I send?",
@@ -535,7 +535,7 @@ SERVICES = [
             ),
         ],
         "body": """
-<p>A new doorway, an old opening that needs to be closed, or a doorway that has to move is plaster and framing work, not a full renovation. I do this in non-load-bearing walls only, around Logan: frame the opening or close the old one, sheet it, set the joints and sand so the wall is ready for paint.</p>
+<p>A new doorway, an old opening that needs to be closed, or a doorway that has to move is plaster and framing work, not a full renovation. I do this in non-load-bearing walls only, around Logan: I frame the opening or close the old one and sheet it. Then I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand so the wall is ready for paint.</p>
 <p>That includes creating a new doorway, patching an old door opening so the wall is solid again, and moving a doorway along the same wall. I do not open or remove load-bearing walls. If you are not sure whether the wall is load-bearing, say so when you send photos and I will tell you honestly if it needs an engineer or a builder first.</p>
 <h2>How to get a quote</h2>
 <p>There is no single published price, because the size of the opening and whether an old doorway has to be closed as well all change the work. A small hole in a wall starts from $350, materials included. For a doorway job, text photos of both sides of the wall, your suburb and a short description to 0405 844 343. I send a quote by text, usually the same evening.</p>
@@ -558,7 +558,7 @@ SERVICES = [
             ),
             (
                 "Can termite damage in a wall be repaired?",
-                "Often yes, if the damage is in a small non-load-bearing section: the damaged lining comes off, damaged studs or a bottom plate are replaced as needed, then the wall is re-sheeted, set and sanded. If the wall is load-bearing, you need an engineer or a builder first.",
+                "Often yes, if the damage is in a small non-load-bearing section: I take off the damaged lining, replace damaged studs or a bottom plate as needed, then re-sheet the wall. I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand. If the wall is load-bearing, you need an engineer or a builder first.",
             ),
             (
                 "What photos should I send?",
@@ -566,7 +566,7 @@ SERVICES = [
             ),
         ],
         "body": """
-<p>If a wall feels soft, the bottom looks swollen, or a pest controller has already opened a section, the next job is often the lining and the timber behind it. I do termite damage wall repair and rotten stud repair in Logan on small non-load-bearing sections: the damaged plaster walls come off, damaged studs or a bottom plate are replaced as needed, then the wall is re-sheeted, set and sanded.</p>
+<p>If a wall feels soft, the bottom looks swollen, or a pest controller has already opened a section, the next job is often the lining and the timber behind it. I do termite damage wall repair and rotten stud repair in Logan on small non-load-bearing sections: I take off the damaged plaster walls, replace damaged studs or a bottom plate as needed, then re-sheet the wall. I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand.</p>
 <h2>What I repair, and what stays with a pest controller</h2>
 <p>I do not treat termites and I do not do pest inspections. That work stays with a pest controller. Once the timber is dry and the infestation has been treated, I open up a small section of the wall, replace the damaged timber as needed, then re-sheet and set so the wall is even again. This is small repair work, not a whole-house restump or a structural rebuild. If the wall is load-bearing, I will tell you to get an engineer or a builder before anyone opens it up.</p>
 <h2>How to get a quote</h2>
@@ -914,7 +914,7 @@ SUBURB_PAGES = [
             "h": 1000,
         },
         "body": """
-<p>Logan Plaster Repairs is based right here in Eagleby, so a repair in Eagleby is a short trip for me. You deal with me, Nick, from the first photo to the finished job. I patch holes, dents and cracks in plasterboard walls and ceilings, repair water-damaged and sagging ceilings once the leak is fixed, and fix or replace cornice. Every repair is set and sanded, ready for paint.</p>
+<p>Logan Plaster Repairs is based right here in Eagleby, so a repair in Eagleby is a short trip for me. You deal with me, Nick, from the first photo to the finished job. I patch holes, dents and cracks in plasterboard walls and ceilings, repair water-damaged and sagging ceilings once the leak is fixed, and fix or replace cornice. On every plasterboard repair I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand it, ready for paint.</p>
 <h2>Plaster repairs I do in Eagleby homes</h2>
 <ul>
 <li>Holes in walls from door handles, furniture and accidents, plus dents and cracks. See <a href="../../services/plaster-patching/">plaster patching and hole in wall repair</a>.</li>
@@ -954,7 +954,7 @@ SUBURB_PAGES = [
             "h": 1000,
         },
         "body": """
-<p>Beenleigh is right next to Eagleby, where I am based, so it is one of the easiest suburbs for me to get to. I repair plasterboard walls and ceilings in Beenleigh houses, townhouses and rental properties: holes, dents and cracks, patches after other trades, water-damaged ceilings and cornice. You deal with me, Nick, and the repair is left set and sanded, ready for paint.</p>
+<p>Beenleigh is right next to Eagleby, where I am based, so it is one of the easiest suburbs for me to get to. I repair plasterboard walls and ceilings in Beenleigh houses, townhouses and rental properties: holes, dents and cracks, patches after other trades, water-damaged ceilings and cornice. You deal with me, Nick. I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand the repair, ready for paint.</p>
 <h2>Common plaster repairs in Beenleigh</h2>
 <ul>
 <li>Door handle holes, dents and cracks in walls and ceilings. See <a href="../../services/plaster-patching/">plaster patching</a>.</li>
@@ -994,7 +994,7 @@ SUBURB_PAGES = [
             "h": 1200,
         },
         "body": """
-<p>I repair plasterboard walls and ceilings in Loganholme, a short drive north of Eagleby, where I am based. One recent job was a damaged section of plasterboard wall in a Loganholme home: I cut out the damaged section, fitted a new plasterboard patch, set it and sanded it smooth. You can see all 5 stages in the <a href="../../projects/patch-and-paint-loganholme/">Loganholme wall repair case study</a>.</p>
+<p>I repair plasterboard walls and ceilings in Loganholme, a short drive north of Eagleby, where I am based. One recent job was a damaged section of plasterboard wall in a Loganholme home: I cut out the damaged section and fitted a new plasterboard patch. I applied two base coats (first with FibaFuse tape over the joints, then a second base coat), applied the top coat and sanded it smooth. You can see all 5 stages in the <a href="../../projects/patch-and-paint-loganholme/">Loganholme wall repair case study</a>.</p>
 <h2>Plaster repairs I do in Loganholme</h2>
 <ul>
 <li>Damaged sections of wall, like the Loganholme job above, plus holes, dents and cracks. See <a href="../../services/plaster-patching/">plaster patching</a>.</li>
@@ -1015,7 +1015,7 @@ SUBURB_PAGES = [
         "faqs": [
             ("Have you done plaster repairs in Loganholme?", "Yes. A recent job was a damaged section of plasterboard wall in a Loganholme home, shown in 5 stages on this website."),
             ("How much does a wall patch cost in Loganholme?", "A small hole in a wall starts from $350, materials included. Larger patches and other jobs are quoted from photos sent to 0405 844 343."),
-            ("Can you repair a water-damaged ceiling in Loganholme?", "Yes, once the leak is fixed. I cut out the damaged plasterboard, fit a new sheet, and set and sand the ceiling ready for paint."),
+            ("Can you repair a water-damaged ceiling in Loganholme?", "Yes, once the leak is fixed. I cut out the damaged plasterboard and fit a new sheet. Then I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand the ceiling ready for paint."),
             ("Do you paint after the repair?", "Need painting after the repair? I can pass on the number of a local painter I trust."),
         ],
     },
@@ -1034,7 +1034,7 @@ SUBURB_PAGES = [
             "h": 1200,
         },
         "body": """
-<p>I take plaster repair jobs in Springwood, in northern Logan, from my base in Eagleby. Springwood has plenty of established houses, townhouses and units, and the jobs I get asked about are usually holes and cracks in walls, patches after plumbers or electricians, and ceilings with water stains. You deal with me, Nick, and I leave the repair set and sanded, ready for paint.</p>
+<p>I take plaster repair jobs in Springwood, in northern Logan, from my base in Eagleby. Springwood has plenty of established houses, townhouses and units, and the jobs I get asked about are usually holes and cracks in walls, patches after plumbers or electricians, and ceilings with water stains. You deal with me, Nick. I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand the repair, ready for paint.</p>
 <h2>Plaster repairs I do in Springwood</h2>
 <ul>
 <li>Holes, dents and cracks in walls and ceilings, including door handle holes. See <a href="../../services/plaster-patching/">plaster patching</a>.</li>
@@ -1055,7 +1055,7 @@ SUBURB_PAGES = [
         "faqs": [
             ("Do you work in Springwood?", "Yes. I am based in Eagleby and take plaster repair jobs in Springwood and nearby northern Logan and South Brisbane suburbs."),
             ("How much does a plaster repair cost in Springwood?", "A small hole in a wall starts from $350, materials included. Other jobs are quoted from photos sent to 0405 844 343."),
-            ("Can you patch a wall after a plumber or electrician?", "Yes. I close cut-outs and holes left for pipes, wiring, downlights and power points, then set and sand them ready for paint."),
+            ("Can you patch a wall after a plumber or electrician?", "Yes. I close cut-outs and holes left for pipes, wiring, downlights and power points. Then I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand them ready for paint."),
             ("Do you do same-day urgent call-outs?", "No same-day urgent call-outs. Send photos and you will get a reply, usually the same evening."),
         ],
     },
@@ -1076,7 +1076,7 @@ SUBURB_PAGES = [
         "body": """
 <p>I repair plasterboard ceilings and walls in Woodridge, in central Logan, from my base in Eagleby. If a building inspection has noted a sagging ceiling, cracked ceiling joints or popped nails, send me the report and photos. I can look at the ceilings in person and tell you what I see before you decide on the repair.</p>
 <h2>Sagging ceilings and cracked ceiling joints</h2>
-<p>Older plasterboard ceilings were often glued to the underside of the ceiling joists or roof trusses, and over time that glue can fail, so the sheet drops away from the timber. When a ceiling sags, the joints between sheets can become more visible, and popped nails can show at the fixing points. If the sheets are still sound, they may be able to be fixed back with screws and the joints set again. If they are soft, broken or will not hold, the sheets are replaced. Cornice that has cracked or pulled away from the wall is replaced as well. More detail is on the <a href="../../services/ceiling-water-damage/">water-damaged and sagging ceilings</a> page.</p>
+<p>Older plasterboard ceilings were often glued to the underside of the ceiling joists or roof trusses, and over time that glue can fail, so the sheet drops away from the timber. When a ceiling sags, the joints between sheets can become more visible, and popped nails can show at the fixing points. If the sheets are still sound, they may be able to be fixed back with screws and the joints set again. If they are soft, broken or will not hold, the sheets are replaced. To finish plasterboard joints, I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), then apply the top coat. Cornice that has cracked or pulled away from the wall is replaced as well. More detail is on the <a href="../../services/ceiling-water-damage/">water-damaged and sagging ceilings</a> page.</p>
 <p>If a ceiling is visibly sagging or bulging, keep people out from under it and send photos first.</p>
 <h2>Other plaster repairs in Woodridge</h2>
 <ul>
@@ -1191,7 +1191,7 @@ def areas_page() -> str:
                 items.append(f"<li>{n}</li>")
         groups.append(f"<h3>{heading}</h3>\n<ul>\n" + "\n".join(items) + "\n</ul>")
     groups_html = "\n".join(groups)
-    inner = f"""<p>Looking for a plasterer near you in Logan or South Brisbane? Logan Plaster Repairs is based in Eagleby, south of Brisbane. I take jobs across Logan, South Brisbane and nearby northern Gold Coast suburbs, including Loganholme. You deal with me, Nick, and the work is the same wherever it is: plastering, then set and sanded.</p>
+    inner = f"""<p>Looking for a plasterer near you in Logan or South Brisbane? Logan Plaster Repairs is based in Eagleby, south of Brisbane. I take jobs across Logan, South Brisbane and nearby northern Gold Coast suburbs, including Loganholme. You deal with me, Nick, and the work is the same wherever it is: I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand.</p>
 <p>{PRICE} Other jobs: free quote from photos, sent to {PHONE_SHOW}.</p>
 <h2>Local pages</h2>
 <p>These pages have more about plaster repairs in each suburb, with recent work and answers to common questions.</p>
@@ -1335,7 +1335,7 @@ Wall patching, ceiling patching, gyprock and plasterboard patching, and hole in 
 - VJ boards (VJ panelling) installed or replaced
 
 ### Finishing
-- Setting (stopping) and sanding, ready for paint
+- Setting (stopping): two base coats (first with FibaFuse tape over the joints, then a second base coat), followed by top coat and sanding, ready for paint
 - Prep for painters
 - Help with renovations and layout changes for homeowners, renovators, builders and property managers
 
