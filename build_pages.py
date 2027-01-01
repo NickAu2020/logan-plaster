@@ -1237,7 +1237,7 @@ def faq_page() -> str:
 
 SITEMAP_LASTMOD = {
     "/projects/wall-ceiling-repair-after-wardrobe-removal/": "2026-12-31",
-    "/projects/patio-ceiling-water-damage-repair/": "2026-12-31",
+    "/projects/patio-ceiling-water-damage-repair/": "2027-01-01",
     "/services/water-damage/": "2026-12-31",
     "/services/termite-and-rotten-stud-repair/": "2026-12-31",
     "/services/new-doorways/": "2026-12-31",
@@ -1245,7 +1245,7 @@ SITEMAP_LASTMOD = {
     "/services/end-of-lease-and-pre-sale/": "2026-12-31",
     "/services/cornice-and-kitchen-bulkheads/": "2026-12-31",
     "/services/after-electricians-plumbers-aircon/": "2026-12-31",
-    "/": "2026-12-31",
+    "/": "2027-01-01",
     "/services/plaster-patching/": "2026-12-31",
     "/services/": "2026-12-31",
     "/services/ceiling-water-damage/": "2026-12-31",
