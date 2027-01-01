@@ -1378,7 +1378,7 @@ Eagleby (base), Beenleigh, Bethania, Edens Landing, Holmview, Mount Warren Park,
 - Google Business Profile: {MAPS}
 
 ## Reviews
-- Google Business Profile: 5.0 rating from 12 Google reviews (as of 7 December 2026)
+- Google Business Profile: 5.0 rating from 16 Google reviews (as of 1 January 2027)
 
 ## Other listings
 - Localsearch: https://www.localsearch.com.au/profile/logan-plaster-repairs/cmvxg36dh000102jmg88w4phr
