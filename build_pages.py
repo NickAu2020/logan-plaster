@@ -1361,7 +1361,7 @@ Eagleby (base), Beenleigh, Bethania, Edens Landing, Holmview, Mount Warren Park,
 ## Business details
 - ABN 41 672 072 518
 - Insured
-- About 15 years construction experience
+- Over 10 years of experience
 - Google Business Profile opening date: 3 March 2020
 
 ## Website pages
