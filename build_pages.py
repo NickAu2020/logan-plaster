@@ -970,7 +970,7 @@ SUBURB_PAGES = [
         "photo": {
             "src": "ceiling-patch-after.jpg",
             "alt": "A plasterboard ceiling patch set and sanded smooth",
-            "caption": "A ceiling patch set and sanded, ready for paint.",
+            "caption": "Ceiling patches set, ready for sanding.",
             "w": 750,
             "h": 1000,
         },
