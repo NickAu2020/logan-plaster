@@ -213,6 +213,7 @@ I do plasterboard repair around Logan. A hole from a door handle, a punched hole
 <figure class="pagephoto"><img src="../../assets/wall-patch-repair-logan-reserve-before.webp" width="900" height="1200" loading="lazy" alt="Before: damaged plasterboard wall marked out for a patch repair in Logan Reserve, QLD"><figcaption>Before: damaged plasterboard wall in Logan Reserve.</figcaption></figure>
 <figure class="pagephoto"><img src="../../assets/wall-patch-repair-logan-reserve-after.webp" width="900" height="1200" loading="lazy" alt="After: plasterboard wall patch repair in Logan Reserve sanded smooth"><figcaption>After: the same wall patch, sanded smooth.</figcaption></figure>
 </div>
+<figure class="pagephoto" style="max-width:720px;margin:18px auto"><img src="../../assets/plasterboard-repair-wishart-before-after.webp" width="1200" height="1200" loading="lazy" alt="Plasterboard repair in Wishart: wall opening behind a toilet after plumbing work, before and after"><figcaption>Wishart: wall behind the toilet after plumbing work, before and after the plasterboard repair.</figcaption></figure>
 <h2>How much does a plaster repair cost?</h2>
 <p>A small hole in a wall starts from $350, materials included. Several holes, a larger cut-out or a ceiling patch are quoted from photos — I do not publish one price for those, because the size of the damage changes the work. Text 2–3 photos, your suburb and a short description to 0405 844 343 and I will send a quote by text, usually the same evening. If the job is a straightforward patch, I can often book it in the same week when the diary allows. I do not do same-day urgent call-outs.</p>
 <h2>How the job runs</h2>
@@ -1317,9 +1318,20 @@ SERVICES.insert(1, {'slug': 'ceiling-repairs',
          '<p class="recentexample"><a href="../../projects/patio-ceiling-water-damage-repair/">Patio ceiling '
          'water damage repair in Meadowbrook &rarr;</a> I replaced a water-damaged section of the patio '
          'ceiling with new plasterboard.</p>\n'
+         '<figure class="pagephoto" style="max-width:720px;margin:18px auto"><img '
+         'src="../../assets/ceiling-repair-meadowbrook-patio-water-damage.webp" width="1200" height="1598" '
+         'loading="lazy" alt="Ceiling repair in Meadowbrook: water-damaged patio ceiling with new '
+         'plasterboard, followed by plastering and the finished ceiling"><figcaption>Meadowbrook: '
+         'water-damaged patio ceiling — new plasterboard fitted in the corner, top coat and finished '
+         'ceiling.</figcaption></figure>\n'
          '<p class="recentexample"><a href="../../projects/wall-ceiling-repair-after-wardrobe-removal/">Wall '
          'and ceiling repair after wardrobe removal &rarr;</a> I fitted new plasterboard to the wall and '
          'ceiling after a built-in wardrobe was removed.</p>\n'
+         '<figure class="pagephoto" style="max-width:720px;margin:18px auto"><img '
+         'src="../../assets/ceiling-repair-after-wardrobe-removal.webp" width="780" height="1407" '
+         'loading="lazy" alt="Ceiling repair after wardrobe removal: original built-in wardrobe, open wall '
+         'and ceiling, new plasterboard with top coat, and finished room"><figcaption>Wall and ceiling '
+         'repair after a built-in wardrobe was removed.</figcaption></figure>\n'
          '<h2>Wall repairs</h2>\n'
          '<p>For damage from a door handle or holes left after a TV bracket was removed, see <a '
          'href="../plaster-patching/">plasterboard repair and hole in wall repair</a>.</p>\n'
