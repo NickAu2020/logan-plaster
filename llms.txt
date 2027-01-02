@@ -84,6 +84,7 @@ Eagleby (base), Beenleigh, Bethania, Edens Landing, Holmview, Mount Warren Park,
 - Home: https://nickau2020.github.io/logan-plaster/
 - Services: https://nickau2020.github.io/logan-plaster/services/
 - Plaster patching: https://nickau2020.github.io/logan-plaster/services/plaster-patching/
+- Ceiling repairs: https://nickau2020.github.io/logan-plaster/services/ceiling-repairs/
 - After electricians, plumbers and aircon: https://nickau2020.github.io/logan-plaster/services/after-electricians-plumbers-aircon/
 - Inspection holes: https://nickau2020.github.io/logan-plaster/services/inspection-holes/
 - End of lease and pre-sale: https://nickau2020.github.io/logan-plaster/services/end-of-lease-and-pre-sale/

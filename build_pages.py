@@ -138,9 +138,9 @@ SERVICES = [
         "slug": "plaster-patching",
         "nav": "Plaster patching",
         "card_blurb": "Holes, cracks and dents in walls and ceilings, set and sanded. From $350.",
-        "h1": "Plaster patching and hole in wall repair in Logan",
-        "title": "Plaster patching and hole in wall repair in Logan | Logan Plaster Repairs",
-        "description": "Plaster patching and hole in wall repair in Logan. A small hole starts from $350, materials included. Other jobs: free quote from photos. Call 0405 844 343.",
+        "h1": "Plasterboard Repair and Hole in Wall Repair in Logan",
+        "title": "Plasterboard Repair and Hole in Wall Repair in Logan | Logan Plaster Repairs",
+        "description": "Plasterboard repair and hole in wall repair in Logan, including door handle and punched holes. Small hole from $350, materials included. Call 0405 844 343.",
         "service_name": "Plaster patching and hole in wall repair",
         "og": "Plaster patching and hole in wall repair in Logan. Quote from photos: 0405 844 343.",
         "photos": [
@@ -200,7 +200,19 @@ SERVICES = [
             ),
         ],
         "body": """
-<p>A hole from a door handle, a crack in a corner, a dent, or a plaster patch after a shelf came off: this is the plaster repair I do most often around Logan. I cut back to sound plasterboard (also called gyprock), patch the hole, then set and sand so the wall or ceiling is even.</p>
+I do plasterboard repair around Logan. A hole from a door handle, a punched hole, a crack in a corner, a dent, or a plaster patch after a shelf came off: this is the plaster repair I do most often. Every hole in wall repair starts with cutting back to sound plasterboard (also called gyprock). Then I patch the hole, set and sand so the wall or ceiling is even.
+<h2>Common jobs</h2>
+<ul>
+<li>Door handle holes: a door swings open and the handle goes into or through the plasterboard.</li>
+<li>Punched or knocked holes: plasterboard broken by a knock from furniture or by an accidental impact.</li>
+<li>Holes after an electrician: openings left after fitting or moving power points, switches or cables. See also <a href="../after-electricians-plumbers-aircon/">patching after electricians, plumbers and aircon</a>.</li>
+<li>Holes after TV bracket removal: screw holes or damaged plasterboard left when a TV bracket comes off the wall.</li>
+</ul>
+<p>Below is one of my wall patch repairs in <a href="../../projects/wall-patch-repair-logan-reserve/">Logan Reserve</a>, before the repair and after sanding.</p>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 18px">
+<figure class="pagephoto"><img src="../../assets/wall-patch-repair-logan-reserve-before.webp" width="900" height="1200" loading="lazy" alt="Before: damaged plasterboard wall marked out for a patch repair in Logan Reserve, QLD"><figcaption>Before: damaged plasterboard wall in Logan Reserve.</figcaption></figure>
+<figure class="pagephoto"><img src="../../assets/wall-patch-repair-logan-reserve-after.webp" width="900" height="1200" loading="lazy" alt="After: plasterboard wall patch repair in Logan Reserve sanded smooth"><figcaption>After: the same wall patch, sanded smooth.</figcaption></figure>
+</div>
 <h2>How much does a plaster repair cost?</h2>
 <p>A small hole in a wall starts from $350, materials included. Several holes, a larger cut-out or a ceiling patch are quoted from photos — I do not publish one price for those, because the size of the damage changes the work. Text 2–3 photos, your suburb and a short description to 0405 844 343 and I will send a quote by text, usually the same evening. If the job is a straightforward patch, I can often book it in the same week when the diary allows. I do not do same-day urgent call-outs.</p>
 <h2>How the job runs</h2>
@@ -379,6 +391,7 @@ SERVICES = [
 <p>A brown water stain on the ceiling, a soft or bubbling patch, or a sagging ceiling usually means the plasterboard has taken on water. This is a different job from a water-damaged wall. A wet ceiling sheet can sag under its own weight, so it usually cannot just be filled. The damaged board is cut out and a new sheet is fitted, and wet insulation above often has to come out as well. A water stain can also show through paint if the damaged board is left in place.</p>
 <h2>How the repair runs, after the leak is fixed</h2>
 <p>I only start once the leak itself has been repaired. Then I cut back to a sound edge and replace the damaged plasterboard. I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), apply the top coat and sand the ceiling flat. If the ceiling is visibly sagging or bulging, keep people out of the room and send photos first so I can tell you what I see.</p>
+<p>For other ceiling problems, see <a href="../ceiling-repairs/">ceiling repairs in Logan and Brisbane's southside</a>, including ceiling cracks, joint re-taping and sagging ceilings.</p>
 <h2>Where the water comes from</h2>
 <p>Water usually reaches a ceiling from a roof leak, often after a storm, from a leaking pipe or bathroom upstairs, or from an air conditioning unit. I do not repair roofs, plumbing or air conditioning. Once the leak is fixed, I replace the water-damaged plasterboard and any damaged cornice, and leave the ceiling set and sanded, ready for paint.</p>
 <h2>Sagging ceilings from glue failure and popped nails</h2>
@@ -669,7 +682,7 @@ def service_ld(svc: dict, page_url: str) -> dict:
         "@type": "Service",
         "name": svc["service_name"],
         "provider": {"@id": f"{SITE}/#business"},
-        "areaServed": "Logan, QLD",
+        "areaServed": ["Logan, QLD", "Brisbane Southside, QLD"] if svc["slug"] == "ceiling-repairs" else "Logan, QLD",
         "url": page_url,
         "description": svc["description"],
     }
@@ -1235,9 +1248,98 @@ def faq_page() -> str:
     )
 
 
+SERVICES.insert(1, {'slug': 'ceiling-repairs',
+ 'nav': 'Ceiling repairs',
+ 'card_blurb': 'Ceiling cracks, joint re-taping, sagging ceilings and water-damaged ceilings. Quotes from '
+               'photos.',
+ 'h1': 'Ceiling Repairs Logan & Brisbane Southside',
+ 'title': 'Ceiling Repairs Logan & Brisbane Southside | Logan Plaster Repairs',
+ 'description': "Ceiling repairs in Logan and Brisbane's southside: ceiling crack repair, joint re-taping, "
+                'sagging ceilings and water-damaged plasterboard. Quotes from photos. Call 0405 844 343.',
+ 'service_name': 'Ceiling repairs',
+ 'og': "Ceiling repairs in Logan and Brisbane's southside: cracks, joints, sagging and water-damaged "
+       'ceilings. Quote from photos: 0405 844 343.',
+ 'photos': [{'src': 'living-room-ceiling-resheeted.jpg',
+             'alt': 'A living room ceiling resheeted with new plasterboard and set at the joints and screws',
+             'caption': 'A living room ceiling resheeted and set at the joints and screws.',
+             'w': 912,
+             'h': 1200}],
+ 'faqs': [('How much does ceiling repair cost?',
+           'I quote ceiling repairs from photos. Send 2–3 photos (one close-up, one from further back), your '
+           'suburb and a short description to 0405 844 343. Small hole in a wall from $350, materials '
+           'included.'),
+          ('How many visits does a plasterboard ceiling repair take?',
+           'Two visits. On the first visit I replace damaged plasterboard where needed, put FibaFuse tape on '
+           'the joins, and apply the base coat, second coat and top coat on the same day. On the second '
+           'visit, once the plaster is fully dry, I sand the repair.'),
+          ('How do you repair ceiling joints where the paper tape has failed?',
+           'On the first visit I remove the failed paper tape, apply new FibaFuse tape, then apply the base '
+           'coat, second coat and top coat. The next day, once dry, I sand the repair.'),
+          ('Can a sagging ceiling be re-fixed?',
+           'If the ceiling sheets are still sound, I can re-fix and re-screw them. If sections are soft, '
+           'broken or damaged, I cut them out and replace them with new plasterboard.'),
+          ('Which areas do you cover for ceiling repairs?',
+           "I am based in Eagleby and service Logan and Brisbane's southside.")],
+ 'omit_paint_line': True,
+ 'body': '\n'
+         "<p>I'm Nick from Logan Plaster Repairs. I do ceiling repairs in Logan and Brisbane's southside: "
+         'ceiling crack repair, re-taping ceiling joints, sagging ceiling repair and water-damaged ceilings. '
+         'For plasterboard ceiling repair, I replace damaged sections where needed. I am based in Eagleby, '
+         "servicing Logan and Brisbane's southside.</p>\n"
+         '<p>Over 10 years of experience · 16 five-star Google reviews.</p>\n'
+         '<h2>Ceiling crack repair</h2>\n'
+         '<p>I repair cracks in plasterboard ceilings, including cracks along ceiling joints. Cracks that '
+         'form a zigzag pattern can be a sign that the house is moving, and sometimes it is better to see '
+         'the ceiling on site before deciding on the repair. An expansion joint may be needed, for example '
+         'where a hallway opens into the living room.</p>\n'
+         '<h2>Ceiling joint re-taping</h2>\n'
+         '<p>When the paper tape on a ceiling joint has failed, I remove the failed paper tape and apply new '
+         'FibaFuse tape. On the same visit I apply the base coat, second coat and top coat. The next day, '
+         'once dry, I sand the joint.</p>\n'
+         '<h2>Sagging ceiling repair</h2>\n'
+         '<p>A ceiling can sag after water damage, or because the glue holding older plasterboard to the '
+         'ceiling framing has failed. I check the ceiling to see which sheets can be kept. Where the '
+         'plasterboard is still sound, I re-fix and re-screw the sheets. Where sections are damaged, I cut '
+         'them out and replace them with new plasterboard.</p>\n'
+         '<h2>Water-damaged ceiling repair</h2>\n'
+         '<p>If a leak has damaged the ceiling, I cut out and replace the damaged plasterboard once the leak '
+         'is fixed and the ceiling is dry. Read more about <a href="../ceiling-water-damage/">water-damaged '
+         'ceiling repair</a>.</p>\n'
+         '<h2>Cornice repair and installation</h2>\n'
+         '<p>I also repair, replace and install cornice where the ceiling meets the wall. See <a '
+         'href="../cornice-and-kitchen-bulkheads/">cornice repair and installation</a> for details.</p>\n'
+         '<h2>How the job runs</h2>\n'
+         '<p><strong>Visit 1:</strong> I cut out and replace damaged plasterboard where needed, apply '
+         'FibaFuse tape on the joins, then apply the base coat, second coat and top coat on the same '
+         'day.</p>\n'
+         '<p><strong>Visit 2:</strong> Once the plaster is fully dry, I sand the repair.</p>\n'
+         '<h2>Recent ceiling repairs</h2>\n'
+         '<p class="recentexample"><a href="../../projects/patio-ceiling-water-damage-repair/">Patio ceiling '
+         'water damage repair in Meadowbrook &rarr;</a> I replaced a water-damaged section of the patio '
+         'ceiling with new plasterboard.</p>\n'
+         '<p class="recentexample"><a href="../../projects/wall-ceiling-repair-after-wardrobe-removal/">Wall '
+         'and ceiling repair after wardrobe removal &rarr;</a> I fitted new plasterboard to the wall and '
+         'ceiling after a built-in wardrobe was removed.</p>\n'
+         '<h2>Wall repairs</h2>\n'
+         '<p>For damage from a door handle or holes left after a TV bracket was removed, see <a '
+         'href="../plaster-patching/">plasterboard repair and hole in wall repair</a>.</p>\n'
+         '<h2>Ceiling repair quotes</h2>\n'
+         '<p>Ceiling repairs are quoted from photos. Text 2–3 photos (one close-up, one from further back), '
+         'your suburb and a short description to 0405 844 343 and I will send a quote by text.</p>\n'
+         '<p>Small hole in a wall from $350, materials included.</p>\n'
+         "<h2>Ceiling repairs across Logan and Brisbane's southside</h2>\n"
+         "<p>I am based in Eagleby and service Logan and Brisbane's southside, including Springwood, "
+         'Rochedale, Wishart, Carina Heights and Salisbury. See the full list on the <a '
+         'href="../../areas/">areas page</a>.</p>\n'
+         '<div class="ctas"><a class="btn p" href="tel:+61405844343">&#9742; Call 0405 844 343</a></div>\n'})
+
 SITEMAP_LASTMOD = {
-    "/projects/wall-ceiling-repair-after-wardrobe-removal/": "2026-12-31",
-    "/projects/patio-ceiling-water-damage-repair/": "2027-01-01",
+    "/projects/patch-and-paint-loganholme/": "2027-01-02",
+    "/projects/plaster-repair-wishart/": "2027-01-02",
+    "/projects/wall-patch-repair-logan-reserve/": "2027-01-02",
+    "/services/ceiling-repairs/": "2027-01-02",
+    "/projects/wall-ceiling-repair-after-wardrobe-removal/": "2027-01-02",
+    "/projects/patio-ceiling-water-damage-repair/": "2027-01-02",
     "/services/water-damage/": "2026-12-31",
     "/services/termite-and-rotten-stud-repair/": "2026-12-31",
     "/services/new-doorways/": "2026-12-31",
@@ -1245,10 +1347,10 @@ SITEMAP_LASTMOD = {
     "/services/end-of-lease-and-pre-sale/": "2026-12-31",
     "/services/cornice-and-kitchen-bulkheads/": "2026-12-31",
     "/services/after-electricians-plumbers-aircon/": "2026-12-31",
-    "/": "2027-01-01",
-    "/services/plaster-patching/": "2026-12-31",
-    "/services/": "2026-12-31",
-    "/services/ceiling-water-damage/": "2026-12-31",
+    "/": "2027-01-02",
+    "/services/plaster-patching/": "2027-01-02",
+    "/services/": "2027-01-02",
+    "/services/ceiling-water-damage/": "2027-01-02",
     "/llms.txt": "2026-12-31",
     "/areas/": "2026-12-31",
     "/faq/": "2026-12-31",
@@ -1411,7 +1513,7 @@ def main() -> None:
         inner = (
             s["body"]
             + wishart_link(s["slug"], "../../")
-            + f"<p>{PAINT_LINE}</p>\n"
+            + ("" if s.get("omit_paint_line") else f"<p>{PAINT_LINE}</p>\n")
             + "<h2>Questions</h2>\n"
             + faq_html(faqs)
             + "\n"
