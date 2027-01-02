@@ -232,18 +232,11 @@ I do plasterboard repair around Logan. A hole from a door handle, a punched hole
         "og": "Downlight holes, pipe holes and aircon openings patched in Logan. Call or text photos: 0405 844 343.",
         "photos": [
             {
-                "src": "ceiling-hole-before.jpg",
-                "alt": "Open hole in a plasterboard ceiling with timber, wiring and ducting visible above",
-                "caption": "A ceiling opened for access to wiring and ducting, before it is patched.",
-                "w": 750,
-                "h": 1000,
-            },
-            {
-                "src": "ceiling-patch-after.jpg",
-                "alt": "Ceiling patches set with compound, ready for sanding",
-                "caption": "Ceiling patches set and ready for sanding.",
-                "w": 750,
-                "h": 1000,
+                "src": "ceiling-repair-access-opening-before-after.webp",
+                "alt": "Ceiling repair after trades – access opening before and after",
+                "caption": "Ceiling opened for access to wiring and ducting – before and after patching.",
+                "w": 1080,
+                "h": 1080,
             },
         ],
         "faqs": [
