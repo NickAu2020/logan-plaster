@@ -214,6 +214,7 @@ I do plasterboard repair around Logan. A hole from a door handle, a punched hole
 <figure class="pagephoto"><img src="../../assets/wall-patch-repair-logan-reserve-after.webp" width="900" height="1200" loading="lazy" alt="After: plasterboard wall patch repair in Logan Reserve sanded smooth"><figcaption>After: the same wall patch, sanded smooth.</figcaption></figure>
 </div>
 <figure class="pagephoto" style="max-width:720px;margin:18px auto"><img src="../../assets/plasterboard-repair-wishart-before-after.webp" width="1200" height="1200" loading="lazy" alt="Plasterboard repair in Wishart: wall opening behind a toilet after plumbing work, before and after"><figcaption>Wishart: wall behind the toilet after plumbing work, before and after the plasterboard repair.</figcaption></figure>
+<figure class="pagephoto" style="max-width:720px;margin:18px auto"><img src="../../assets/hole-in-wall-repair-before-after.webp" width="1200" height="1200" loading="lazy" alt="Hole in Wall Repair in Logan – before and after plasterboard patch"><figcaption>Hole in wall repair – before and after.</figcaption></figure>
 <h2>How much does a plaster repair cost?</h2>
 <p>A small hole in a wall starts from $350, materials included. Several holes, a larger cut-out or a ceiling patch are quoted from photos — I do not publish one price for those, because the size of the damage changes the work. Text 2–3 photos, your suburb and a short description to 0405 844 343 and I will send a quote by text, usually the same evening. If the job is a straightforward patch, I can often book it in the same week when the diary allows. I do not do same-day urgent call-outs.</p>
 <h2>How the job runs</h2>
@@ -263,6 +264,19 @@ I do plasterboard repair around Logan. A hole from a door handle, a punched hole
 <p>When an electrician, plumber or aircon installer has been in, they often leave a hole that still needs a plasterer: a downlight hole in the wrong place, a downlight hole cut too big, a power point opening, a cable run, a pipe hole, or an aircon pipe and bracket hole. I patch those holes in Logan for the trades themselves and for their clients.</p>
 <h2>What I patch after other trades</h2>
 <p>For a ceiling opening I cut back to a sound edge and fit a backing piece or a new section of plasterboard. Then I apply two base coats (first with FibaFuse tape over the joints, then a second base coat), followed by the top coat and sanding, so the surface is flat. Wall pipe holes and power point cut-outs are the same idea at a smaller scale. If the trade still has to finish a fitting, tell me when you send photos so I leave the right opening.</p>
+<h2>Typical damage I repair after other trades</h2>
+<p>These photos show typical examples of damage before repair.</p>
+<h3>Patching after electricians</h3>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 18px">
+<figure class="pagephoto"><img src="../../assets/ceiling-damage-after-electrician-downlight-hole-1.webp" width="750" height="1000" loading="lazy" alt="Patching after electricians – downlight hole in ceiling with exposed cables, next to another circular opening"><figcaption>Typical damage after an electrician: downlight hole cut in the wrong place – I patch holes like this.</figcaption></figure>
+<figure class="pagephoto"><img src="../../assets/ceiling-damage-after-electrician-downlight-hole-2.webp" width="750" height="1000" loading="lazy" alt="Patching after electricians – downlight hole in ceiling above a window, next to a second circular cut-out"><figcaption>Typical damage after an electrician: downlight hole cut in the wrong place – I patch holes like this.</figcaption></figure>
+</div>
+<h3>Patching after plumbers</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:0 0 18px">
+<figure class="pagephoto"><img src="../../assets/wall-damage-after-plumber-1.webp" width="750" height="1000" loading="lazy" alt="Patching after plumbers – plasterboard wall cut-outs around plumbing pipes near the floor"><figcaption>Typical damage after a plumber: plasterboard cut out around pipes – I repair these.</figcaption></figure>
+<figure class="pagephoto"><img src="../../assets/wall-damage-after-plumber-2.webp" width="750" height="1000" loading="lazy" alt="Patching after plumbers – wider view of holes in a plasterboard wall around three plumbing pipes"><figcaption>Typical damage after a plumber: plasterboard cut out around pipes – I repair these.</figcaption></figure>
+<figure class="pagephoto"><img src="../../assets/wall-damage-after-plumber-3.webp" width="750" height="1000" loading="lazy" alt="Patching after plumbers – rectangular opening in a plasterboard wall exposing plumbing pipes and hoses"><figcaption>Typical damage after a plumber: plasterboard cut out around pipes – I repair these.</figcaption></figure>
+</div>
 <h2>Quotes, call-outs and invoices for trades</h2>
 <p>Call or text photos to 0405 844 343. I reply quickly, usually the same evening, and I can work on invoice for trades. I do not promise same-day call-outs. A small hole in a wall starts from $350, materials included. Several holes or a larger ceiling opening are quoted from the photos you send.</p>
 """,
